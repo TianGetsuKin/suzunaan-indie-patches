@@ -11999,59 +11999,6 @@
     "build_checked": "2026-12-20"
   },
   {
-    "id": "steam:1635500",
-    "appid": 1635500,
-    "title": "Elements Destiny",
-    "english": "Elements Destiny",
-    "aliases": [
-      "Elements Destiny"
-    ],
-    "year": 2026,
-    "status": "局部或旧版",
-    "checked": "2026-12-19",
-    "published": "2026-12-12",
-    "build_date": "2026-12-11",
-    "author": "",
-    "note": "中文覆盖版 0.4 对应 Steam Build 27300167。视频发布于 2026-12-09，资源记录日期为 2026-12-12。其他构建的兼容性待核。",
-    "sources": [
-      {
-        "url": "https://www.bilibili.com/video/BV1y2ChzWEJC/",
-        "label": "B 站",
-        "title": "汉化发布或项目说明",
-        "by": "aaaewawea",
-        "role": "投稿",
-        "source_date": "2026-12-09",
-        "link": "视频说明"
-      }
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/1635500/",
-    "thumbnail": "covers/steam-1635500.webp",
-    "thumbnail_width": 216,
-    "thumbnail_height": 101,
-    "chinese": "",
-    "name_basis": "中文名待核",
-    "build_id": "27300167",
-    "scope": "Build 27300167 · 中文覆盖版 0.4",
-    "date_type": "资料日期",
-    "section": "局部或旧版",
-    "credit": "",
-    "changelog_url": "https://store.steampowered.com/news/app/1635500/",
-    "build_checked": "2026-12-20",
-    "release_date": "2026-12-09",
-    "target_build": "27300167",
-    "patch_version": "0.4",
-    "build_match": true,
-    "patch_date": null,
-    "patch_date_type": null,
-    "reference_date": "2026-12-12",
-    "reference_type": "资源记录",
-    "date_url": "https://www.bilibili.com/video/BV1y2ChzWEJC/",
-    "version_checked": "2026-12-20",
-    "timing": "reference",
-    "timing_label": "仅有资料日期"
-  },
-  {
     "id": "steam:4130560",
     "appid": 4130560,
     "title": "Forgotten Blood",
@@ -12258,6 +12205,157 @@
     "chinese": "",
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/5575920/",
+    "build_checked": "2026-12-20"
+  },
+  {
+    "id": "steam:1635500",
+    "appid": 1635500,
+    "title": "元素命运",
+    "english": "Elements Destiny",
+    "year": 2026,
+    "aliases": [
+      "Elements Destiny",
+      "元素命运"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1635500/",
+    "build_date": "2026-12-11",
+    "build_id": "27300167",
+    "release_date": "2026-12-09",
+    "official": "",
+    "projects": [
+      {
+        "id": "steam:1635500",
+        "appid": 1635500,
+        "title": "Elements Destiny",
+        "english": "Elements Destiny",
+        "aliases": [
+          "Elements Destiny"
+        ],
+        "year": 2026,
+        "status": "民间汉化",
+        "checked": "2026-12-20",
+        "published": "2026-12-12",
+        "build_date": null,
+        "author": "",
+        "note": "aaaewawea 的 0.4 中文覆盖版对应 Steam Build 27300167，和 12 月 11 日的默认公开分支一致。原视频发布于 12 月 9 日，资源记录日期为 12 月 12 日。",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/video/BV1y2ChzWEJC/",
+            "label": "B 站",
+            "title": "汉化发布或项目说明",
+            "by": "aaaewawea",
+            "role": "投稿",
+            "source_date": "2026-12-09",
+            "link": "视频说明"
+          }
+        ],
+        "platform": "Steam",
+        "store_url": "https://store.steampowered.com/app/1635500/",
+        "kind": "本体汉化",
+        "name": "aaaewawea · 中文覆盖版 0.4",
+        "scope": "Build 27300167 · 中文覆盖版 0.4",
+        "credit": "aaaewawea",
+        "source_review": "作者原帖",
+        "date_type": "资料日期",
+        "section": "民间汉化",
+        "target_build": "27300167",
+        "patch_version": "0.4",
+        "build_match": true,
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-12-12",
+        "reference_type": "资源记录",
+        "date_url": "https://www.bilibili.com/video/BV1y2ChzWEJC/",
+        "version_checked": "2026-12-20",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      },
+      {
+        "name": "元素命运 · 简中修订版 r22",
+        "kind": "译文修订",
+        "status": "译文修订",
+        "note": "中文覆盖版 0.4 对应 Steam Build 27300167，其他构建未核。",
+        "author": "TianGetsuKin",
+        "original": "元素命运 · 简中修订版 r22",
+        "sources": [
+          {
+            "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
+            "label": "GitHub",
+            "title": "元素命运 · 简中修订版 r22",
+            "link": "发布页",
+            "by": "TianGetsuKin",
+            "role": "仓库"
+          },
+          {
+            "url": "https://github.com/TianGetsuKin/elements-destiny-zh",
+            "label": "GitHub",
+            "title": "合成与安装说明、原作者入口",
+            "link": "项目仓库",
+            "by": "TianGetsuKin",
+            "role": "仓库"
+          }
+        ],
+        "id": "elements-destiny-zh-r22",
+        "checked": "2026-12-20",
+        "scope": "Steam Windows 64 位，Build 27300167，需 0.4 覆盖版",
+        "credit": "aaaewawea（原汉化）／TianGetsuKin（修订）",
+        "source_review": "作者原帖",
+        "section": "译文修订",
+        "target_build": "27300167",
+        "patch_version": "r22",
+        "build_match": true,
+        "patch_date": "2026-12-20",
+        "patch_date_type": "补丁发布",
+        "reference_date": null,
+        "reference_type": null,
+        "published": "2026-12-20",
+        "date_type": "GitHub Release",
+        "date_url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
+        "version_checked": "2026-12-20",
+        "version_source": "先从 aaaewawea 的原视频获取 0.4 覆盖版 ZIP，再在本机合成修订包。校订 5,725 条文本并补字，可选中文覆盖版或中英德三语言测试版。两种安装包已比对文件，尚未实机验证。",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "局部或旧版",
+    "note": "aaaewawea 的 0.4 中文覆盖版对应 Steam Build 27300167，和 12 月 11 日的默认公开分支一致。原视频发布于 12 月 9 日，资源记录日期为 12 月 12 日。",
+    "checked": "2026-12-20",
+    "published": "2026-12-12",
+    "author": "TianGetsuKin",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/video/BV1y2ChzWEJC/",
+        "label": "B 站",
+        "title": "汉化发布或项目说明",
+        "by": "aaaewawea",
+        "role": "投稿",
+        "source_date": "2026-12-09",
+        "link": "视频说明"
+      },
+      {
+        "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
+        "label": "GitHub",
+        "title": "元素命运 · 简中修订版 r22",
+        "link": "发布页",
+        "by": "TianGetsuKin",
+        "role": "仓库"
+      },
+      {
+        "url": "https://github.com/TianGetsuKin/elements-destiny-zh",
+        "label": "GitHub",
+        "title": "合成与安装说明、原作者入口",
+        "link": "项目仓库",
+        "by": "TianGetsuKin",
+        "role": "仓库"
+      }
+    ],
+    "thumbnail": "covers/steam-1635500.webp",
+    "thumbnail_width": 216,
+    "thumbnail_height": 101,
+    "chinese": "元素命运",
+    "name_basis": "参考译名",
+    "changelog_url": "https://store.steampowered.com/news/app/1635500/",
     "build_checked": "2026-12-20"
   },
   {
