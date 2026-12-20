@@ -8,6 +8,7 @@ const empty = document.querySelector('#empty');
 const reset = document.querySelector('#reset');
 const picks = document.querySelector('#picks');
 const buttons = [...picks.querySelectorAll('[data-pick]')];
+const publishers = new Set(buttons.filter(b => b.hasAttribute('data-publisher')).map(b => b.dataset.pick));
 const normalize = value => value.normalize('NFKC').toLocaleLowerCase().replace(/[\p{P}\p{S}\s]+/gu, '');
 const entries = Array.from(document.querySelectorAll('.entry'), element => ({
   element,
@@ -19,9 +20,10 @@ const entries = Array.from(document.querySelectorAll('.entry'), element => ({
     match: project.dataset.match,
     target: project.hasAttribute('data-target'),
     source: project.dataset.index,
+    publishers: JSON.parse(project.dataset.publishers || '[]'),
   })),
 }));
-let picked = buttons.some(b => b.dataset.pick === location.hash.slice(1)) ? location.hash.slice(1) : '';
+let picked = buttons.find(b => encodeURIComponent(b.dataset.pick) === location.hash.slice(1))?.dataset.pick || '';
 
 // A store URL or a complete identifier selects a specific edition. Do not
 // match another edition just because it mentions the same ID in a note.
@@ -51,7 +53,8 @@ function filter() {
   for (const entry of entries) {
     let matches = 0;
     for (const item of entry.projects) {
-      const selected = !picked || (picked === 'feel' ? item.source === picked : item.search.includes(wanted));
+      const selected = !picked || (picked === 'feel' ? item.source === picked
+        : publishers.has(picked) ? item.publishers.includes(picked) : item.search.includes(wanted));
       const visible = selected && matchesTime(item, timeFilter.value)
         && (!statusFilter.value || item.status === statusFilter.value)
         && (edition ? entry.element.id === edition : words.every(word => item.search.includes(word)));
