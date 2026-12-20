@@ -12272,17 +12272,17 @@
         "timing_label": "仅有资料日期"
       },
       {
-        "name": "元素命运 · 简中修订版 r22",
+        "name": "元素命运 · 简中直接覆盖版 r22",
         "kind": "译文修订",
         "status": "译文修订",
         "note": "中文覆盖版 0.4 对应 Steam Build 27300167，其他构建未核。",
         "author": "TianGetsuKin",
-        "original": "元素命运 · 简中修订版 r22",
+        "original": "元素命运 · 简中直接覆盖版 r22",
         "sources": [
           {
             "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
             "label": "GitHub",
-            "title": "元素命运 · 简中修订版 r22",
+            "title": "元素命运 · 简中直接覆盖版 r22",
             "link": "发布页",
             "by": "TianGetsuKin",
             "role": "仓库"
@@ -12290,7 +12290,7 @@
           {
             "url": "https://github.com/TianGetsuKin/elements-destiny-zh",
             "label": "GitHub",
-            "title": "合成与安装说明、原作者入口",
+            "title": "安装说明、三语言工具和原作者入口",
             "link": "项目仓库",
             "by": "TianGetsuKin",
             "role": "仓库"
@@ -12298,7 +12298,7 @@
         ],
         "id": "elements-destiny-zh-r22",
         "checked": "2026-12-20",
-        "scope": "Steam Windows 64 位，Build 27300167，需 0.4 覆盖版",
+        "scope": "Steam Windows 64 位，Build 27300167，直接覆盖版",
         "credit": "aaaewawea（原汉化）／TianGetsuKin（修订）",
         "source_review": "作者原帖",
         "section": "译文修订",
@@ -12313,7 +12313,7 @@
         "date_type": "GitHub Release",
         "date_url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
         "version_checked": "2026-12-20",
-        "version_source": "先从 aaaewawea 的原视频获取 0.4 覆盖版 ZIP，再在本机合成修订包。校订 5,725 条文本并补字，可选中文覆盖版或中英德三语言测试版。两种安装包已比对文件，尚未实机验证。",
+        "version_source": "下载发布页最上方的 Chinese_Overlay 压缩包，解压覆盖后在游戏中选 English。无需另下 0.4。基于 aaaewawea 的译文校订 5,725 条并补字。40 个文件已在副本验证安装和还原，尚未实机验证。",
         "timing": "newer_patch",
         "timing_label": "汉化更新较晚"
       }
@@ -12336,7 +12336,7 @@
       {
         "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
         "label": "GitHub",
-        "title": "元素命运 · 简中修订版 r22",
+        "title": "元素命运 · 简中直接覆盖版 r22",
         "link": "发布页",
         "by": "TianGetsuKin",
         "role": "仓库"
@@ -12344,7 +12344,7 @@
       {
         "url": "https://github.com/TianGetsuKin/elements-destiny-zh",
         "label": "GitHub",
-        "title": "合成与安装说明、原作者入口",
+        "title": "安装说明、三语言工具和原作者入口",
         "link": "项目仓库",
         "by": "TianGetsuKin",
         "role": "仓库"
