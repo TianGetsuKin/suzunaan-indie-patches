@@ -116,6 +116,14 @@
         "link": "项目仓库",
         "by": "etetet94",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/etetet94/just-volleyball-zh-tw/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "etetet94",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -146,11 +154,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/etetet94/just-volleyball-zh-tw/releases/tag/v1.3.0",
+    "date_url": "https://github.com/etetet94/just-volleyball-zh-tw/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.3.0",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "entry_url": "https://github.com/etetet94/just-volleyball-zh-tw/releases"
   },
   {
     "id": "steam:3495730",
@@ -200,7 +209,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/MILK-FOR-FREE/Lucid-Blocks-Chinese-Localization/releases/tag/lucid_blocks_5.1.0%E6%B1%89%E5%8C%96",
+    "date_url": "https://github.com/MILK-FOR-FREE/Lucid-Blocks-Chinese-Localization/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · lucid_blocks_5.1.0汉化",
     "timing": "newer_game",
@@ -588,10 +597,10 @@
     "note": "Cokepoetry 的简中覆盖包附原版资源哈希。安装前请核对哈希值，更新日志的版本号无法代替文件校验。",
     "sources": [
       {
-        "url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/endacopia-cn-20260806",
+        "url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
         "label": "GitHub",
         "title": "Endacopia 简体中文覆盖包原发布",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Linbin-Lai",
         "role": "仓库"
       },
@@ -628,7 +637,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/endacopia-cn-20260806",
+    "date_url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · endacopia-cn-20260806",
     "timing": "newer_patch",
@@ -668,10 +677,10 @@
             "role": "发布"
           },
           {
-            "url": "https://github.com/Boolean137/Quest-Quest-CHS/releases/tag/v1.1.0",
+            "url": "https://github.com/Boolean137/Quest-Quest-CHS/releases",
             "label": "GitHub",
             "title": "Boolean137 发布的 v1.1.0",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "Boolean137",
             "role": "仓库"
           }
@@ -689,7 +698,7 @@
         "reference_type": null,
         "published": "2026-12-13",
         "date_type": "GitHub Release",
-        "date_url": "https://github.com/Boolean137/Quest-Quest-CHS/releases/tag/v1.1.0",
+        "date_url": "https://github.com/Boolean137/Quest-Quest-CHS/releases",
         "version_checked": "2026-12-20",
         "version_source": "小黑盒原帖有操作说明，GitHub 版本页可下载独立补丁。巨魔桥支持汉字、拼音和英文输入。Steam 在补丁发布后又有更新，适配情况待核。",
         "timing": "newer_game",
@@ -711,10 +720,10 @@
         "role": "发布"
       },
       {
-        "url": "https://github.com/Boolean137/Quest-Quest-CHS/releases/tag/v1.1.0",
+        "url": "https://github.com/Boolean137/Quest-Quest-CHS/releases",
         "label": "GitHub",
         "title": "Boolean137 发布的 v1.1.0",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Boolean137",
         "role": "仓库"
       }
@@ -1140,7 +1149,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/yunxiu0621/TangyTD-ChinesePatch/releases/tag/v1.0.393",
+    "date_url": "https://github.com/yunxiu0621/TangyTD-ChinesePatch/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0.393",
     "timing": "newer_patch",
@@ -1345,10 +1354,10 @@
         "original": "Esoteric Ebb 简体中文汉化补丁",
         "sources": [
           {
-            "url": "https://github.com/RandolphVI/EsotericEbb_Chinese/releases/tag/v2.3.8",
+            "url": "https://github.com/RandolphVI/EsotericEbb_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v2.3.8",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "RandolphVI",
             "role": "仓库"
           },
@@ -1357,14 +1366,6 @@
             "label": "GitHub",
             "title": "项目说明",
             "link": "项目仓库",
-            "by": "RandolphVI",
-            "role": "仓库"
-          },
-          {
-            "url": "https://github.com/RandolphVI/EsotericEbb_Chinese/releases/tag/v2.3",
-            "label": "GitHub",
-            "title": "RandolphVI 简中补丁 v2.3 原发布",
-            "link": "版本页",
             "by": "RandolphVI",
             "role": "仓库"
           },
@@ -1415,10 +1416,10 @@
     "author": "RandolphVI",
     "sources": [
       {
-        "url": "https://github.com/RandolphVI/EsotericEbb_Chinese/releases/tag/v2.3.8",
+        "url": "https://github.com/RandolphVI/EsotericEbb_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v2.3.8",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "RandolphVI",
         "role": "仓库"
       },
@@ -1427,14 +1428,6 @@
         "label": "GitHub",
         "title": "项目说明",
         "link": "项目仓库",
-        "by": "RandolphVI",
-        "role": "仓库"
-      },
-      {
-        "url": "https://github.com/RandolphVI/EsotericEbb_Chinese/releases/tag/v2.3",
-        "label": "GitHub",
-        "title": "RandolphVI 简中补丁 v2.3 原发布",
-        "link": "版本页",
         "by": "RandolphVI",
         "role": "仓库"
       },
@@ -2440,10 +2433,10 @@
         "note": "Boolean137 简中补丁 v1.1 涵盖剧情对话、选项和词卡，少量设置项仍为英文。",
         "sources": [
           {
-            "url": "https://github.com/Boolean137/Am-I-Nima-CHS/releases/tag/v1.1",
+            "url": "https://github.com/Boolean137/Am-I-Nima-CHS/releases",
             "label": "GitHub",
             "title": "Boolean137/Am-I-Nima-CHS",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "Boolean137",
             "role": "仓库"
           }
@@ -2461,7 +2454,7 @@
         "reference_date": null,
         "reference_type": null,
         "date_type": "GitHub Release",
-        "date_url": "https://github.com/Boolean137/Am-I-Nima-CHS/releases/tag/v1.1",
+        "date_url": "https://github.com/Boolean137/Am-I-Nima-CHS/releases",
         "version_checked": "2026-12-20",
         "version_source": "GitHub Release · v1.1",
         "timing": "newer_game",
@@ -2520,10 +2513,10 @@
     "author": "我的无神论",
     "sources": [
       {
-        "url": "https://github.com/Boolean137/Am-I-Nima-CHS/releases/tag/v1.1",
+        "url": "https://github.com/Boolean137/Am-I-Nima-CHS/releases",
         "label": "GitHub",
         "title": "Boolean137/Am-I-Nima-CHS",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Boolean137",
         "role": "仓库"
       },
@@ -3157,10 +3150,10 @@
     "note": "bmlee9527 的繁中补丁适配抢先体验版 v0.11.8-alpha.1。提供 Windows 覆盖说明，作者注明 Mac 未实测。",
     "sources": [
       {
-        "url": "https://github.com/bmlee9527/melvor-idle-2-zh-tw/releases/tag/v0.11.8-alpha.1-zh1",
+        "url": "https://github.com/bmlee9527/melvor-idle-2-zh-tw/releases",
         "label": "GitHub",
         "title": "bmlee9527/melvor-idle-2-zh-tw",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "bmlee9527",
         "role": "仓库"
       }
@@ -3192,7 +3185,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/bmlee9527/melvor-idle-2-zh-tw/releases/tag/v0.11.8-alpha.1-zh1",
+    "date_url": "https://github.com/bmlee9527/melvor-idle-2-zh-tw/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.11.8-alpha.1-zh1",
     "timing": "newer_game",
@@ -3390,10 +3383,10 @@
     "note": "作者按 Steam 英文原版制作差分补丁，覆盖剧情、任务、技能和系统提示。AI 初译后经人工校对，少量界面仍为英文。核查时作者指定的构建号与记录一致。",
     "sources": [
       {
-        "url": "https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases/tag/v1.04",
+        "url": "https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases",
         "label": "GitHub",
         "title": "版本页",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "bluephoenix-cloud",
         "role": "仓库",
         "source_date": "2026-12-13"
@@ -3424,7 +3417,7 @@
     "scope": "Build 26578620 · Windows 英文原版 · 简中 v1.04",
     "credit": "bluephoenix-cloud",
     "source_review": "作者发布",
-    "entry_url": "https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases/tag/v1.04",
+    "entry_url": "https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases",
     "citation_url": "https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch",
     "date_type": "GitHub Release",
     "updated": null,
@@ -4233,10 +4226,10 @@
         "original": "Dead in Antares 简体中文汉化补丁",
         "sources": [
           {
-            "url": "https://github.com/RandolphVI/DeadInAntares_Chinese/releases/tag/v1.3",
+            "url": "https://github.com/RandolphVI/DeadInAntares_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.3",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "RandolphVI",
             "role": "仓库"
           },
@@ -4283,10 +4276,10 @@
     "author": "RandolphVI",
     "sources": [
       {
-        "url": "https://github.com/RandolphVI/DeadInAntares_Chinese/releases/tag/v1.3",
+        "url": "https://github.com/RandolphVI/DeadInAntares_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.3",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "RandolphVI",
         "role": "仓库"
       },
@@ -6825,10 +6818,10 @@
         "original": "of the Devil 简体中文汉化补丁",
         "sources": [
           {
-            "url": "https://github.com/RandolphVI/oftheDevil_Chinese/releases/tag/v1.0",
+            "url": "https://github.com/RandolphVI/oftheDevil_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.0",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "RandolphVI",
             "role": "仓库"
           },
@@ -6911,10 +6904,10 @@
     "author": "RandolphVI、我的无神论",
     "sources": [
       {
-        "url": "https://github.com/RandolphVI/oftheDevil_Chinese/releases/tag/v1.0",
+        "url": "https://github.com/RandolphVI/oftheDevil_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.0",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "RandolphVI",
         "role": "仓库"
       },
@@ -7138,6 +7131,14 @@
         "link": "项目仓库",
         "by": "oneness629",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/oneness629/My_Summer_Car_Chinese_Text/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "oneness629",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -7165,11 +7166,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/oneness629/My_Summer_Car_Chinese_Text/releases/tag/v2.9",
+    "date_url": "https://github.com/oneness629/My_Summer_Car_Chinese_Text/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v2.9",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "entry_url": "https://github.com/oneness629/My_Summer_Car_Chinese_Text/releases"
   },
   {
     "id": "steam:2479740",
@@ -8960,6 +8962,14 @@
         "link": "项目仓库",
         "by": "hxdnshx",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/hxdnshx/DungeonArtifactLocalization/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "hxdnshx",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -8987,11 +8997,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/hxdnshx/DungeonArtifactLocalization/releases/tag/v0.0.24",
+    "date_url": "https://github.com/hxdnshx/DungeonArtifactLocalization/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.0.24",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "entry_url": "https://github.com/hxdnshx/DungeonArtifactLocalization/releases"
   },
   {
     "id": "steam:3030260",
@@ -9143,10 +9154,10 @@
     "note": "简中 v0.9.3 明确对应 Windows 游戏 v1.0.7e。安装范围和游戏版本以原发布为准。",
     "sources": [
       {
-        "url": "https://github.com/FriedEggNing/skald-zh/releases/tag/v0.9.3",
+        "url": "https://github.com/FriedEggNing/skald-zh/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "FriedEggNing",
         "role": "仓库"
       },
@@ -9183,7 +9194,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/FriedEggNing/skald-zh/releases/tag/v0.9.3",
+    "date_url": "https://github.com/FriedEggNing/skald-zh/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.9.3",
     "timing": "newer_patch",
@@ -9291,6 +9302,14 @@
         "link": "项目仓库",
         "by": "skeyep",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/skeyep/UFO50-CHS/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "skeyep",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -9318,11 +9337,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/skeyep/UFO50-CHS/releases/tag/v1.2.10",
+    "date_url": "https://github.com/skeyep/UFO50-CHS/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.2.10",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/skeyep/UFO50-CHS/releases"
   },
   {
     "id": "steam:2006140",
@@ -11473,10 +11493,10 @@
     "note": "升雾代课老湿的 GitHub 版附件为 felcn2.zip。另附 tt_君于 2024-06-07 发布的润色版，两份补丁的适配范围请分别核对。",
     "sources": [
       {
-        "url": "https://github.com/MILK-FOR-FREE/Felvidek-SimplifiedChinese-localization./releases/tag/Felvidek_CN2",
+        "url": "https://github.com/MILK-FOR-FREE/Felvidek-SimplifiedChinese-localization./releases",
         "label": "GitHub",
         "title": "MILK-FOR-FREE/Felvidek-SimplifiedChinese-localization.",
-        "link": "简中发布",
+        "link": "发布列表",
         "by": "MILK-FOR-FREE",
         "role": "仓库"
       },
@@ -11515,7 +11535,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": "2024-06-07",
     "reference_type": "资料日期",
-    "date_url": "https://github.com/MILK-FOR-FREE/Felvidek-SimplifiedChinese-localization./releases/tag/Felvidek_CN2",
+    "date_url": "https://github.com/MILK-FOR-FREE/Felvidek-SimplifiedChinese-localization./releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · Felvidek_CN2",
     "timing": "newer_patch",
@@ -11791,10 +11811,10 @@
     "note": "game-zh-tw 的繁中补丁 v1.0.0 要求 Windows 原版 1.4.4。Steam 这篇日志标为 1.4.3，安装前请按作者说明核对 PathofAchra.pck。安装程序提示版本不符时请停止。",
     "sources": [
       {
-        "url": "https://github.com/game-zh-tw/PathofAchra-zh-TW/releases/tag/v1.0.0",
+        "url": "https://github.com/game-zh-tw/PathofAchra-zh-TW/releases",
         "label": "GitHub",
         "title": "game-zh-tw/PathofAchra-zh-TW",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "game-zh-tw",
         "role": "仓库"
       },
@@ -11833,7 +11853,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/game-zh-tw/PathofAchra-zh-TW/releases/tag/v1.0.0",
+    "date_url": "https://github.com/game-zh-tw/PathofAchra-zh-TW/releases",
     "version_checked": "2026-12-20",
     "version_source": "作者 README 以原版游戏文件校验值识别 1.4.4，Steam 更新日志沿用开发者的标题编号。",
     "timing": "newer_patch",
@@ -11971,10 +11991,10 @@
     "note": "r697 是预发布版，适用于 Windows 版 Steam Build 24685658。安装前请核对游戏构建号。",
     "sources": [
       {
-        "url": "https://github.com/TianGetsuKin/8bit-adventures-2-zh-cn/releases/tag/2026-08-build24685658-zh-r697",
+        "url": "https://github.com/TianGetsuKin/8bit-adventures-2-zh-cn/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "TianGetsuKin",
         "role": "仓库"
       },
@@ -12012,7 +12032,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/TianGetsuKin/8bit-adventures-2-zh-cn/releases/tag/2026-08-build24685658-zh-r697",
+    "date_url": "https://github.com/TianGetsuKin/8bit-adventures-2-zh-cn/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 2026-08-build24685658-zh-r697",
     "timing": "newer_patch",
@@ -12631,10 +12651,10 @@
     "note": "NeKoOuO 发布繁中模组 v1.5，修正对话、提示和地图显示。原版游戏具体适配版本未注明。",
     "sources": [
       {
-        "url": "https://github.com/NeKoOuO/Pseudoregalia-Translation-ZHT/releases/tag/1.5",
+        "url": "https://github.com/NeKoOuO/Pseudoregalia-Translation-ZHT/releases",
         "label": "GitHub",
         "title": "NeKoOuO/Pseudoregalia-Translation-ZHT",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "NeKoOuO",
         "role": "仓库"
       }
@@ -12664,7 +12684,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/NeKoOuO/Pseudoregalia-Translation-ZHT/releases/tag/1.5",
+    "date_url": "https://github.com/NeKoOuO/Pseudoregalia-Translation-ZHT/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 1.5",
     "timing": "newer_patch",
@@ -13312,10 +13332,10 @@
         "original": "The Pale Beyond 简体中文汉化补丁",
         "sources": [
           {
-            "url": "https://github.com/RandolphVI/ThePaleBeyond_Chinese/releases/tag/v1.2",
+            "url": "https://github.com/RandolphVI/ThePaleBeyond_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.2",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "RandolphVI",
             "role": "仓库"
           },
@@ -13354,10 +13374,10 @@
     "author": "RandolphVI",
     "sources": [
       {
-        "url": "https://github.com/RandolphVI/ThePaleBeyond_Chinese/releases/tag/v1.2",
+        "url": "https://github.com/RandolphVI/ThePaleBeyond_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.2",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "RandolphVI",
         "role": "仓库"
       },
@@ -13395,10 +13415,10 @@
     "note": "原项目 v2.5.4 有独立简中安装包，发布记录在 0.35 更新后持续维护。当前配置以作者适配说明为准。",
     "sources": [
       {
-        "url": "https://github.com/pjhhans/NuclearOptionChineseLocalizationPatch/releases/tag/v2.5.4",
+        "url": "https://github.com/pjhhans/NuclearOptionChineseLocalizationPatch/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "pjhhans",
         "role": "仓库"
       },
@@ -13434,7 +13454,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/pjhhans/NuclearOptionChineseLocalizationPatch/releases/tag/v2.5.4",
+    "date_url": "https://github.com/pjhhans/NuclearOptionChineseLocalizationPatch/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v2.5.4",
     "timing": "same_day",
@@ -14351,10 +14371,10 @@
     "note": "Project Moon 的 Limbus Company 社区中文，GitHub Release 提供中文资源。开发者公告确认 2026-12-17 进行了计划更新。补丁发行晚于该次更新。",
     "sources": [
       {
-        "url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026121801",
+        "url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "LocalizeLimbusCompany",
         "role": "仓库"
       }
@@ -14379,7 +14399,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026121801",
+    "date_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 2026121801",
     "timing": "newer_patch",
@@ -14505,10 +14525,10 @@
         "original": "Athanasy 简体中文汉化补丁",
         "sources": [
           {
-            "url": "https://github.com/RandolphVI/Athanasy_Chinese/releases/tag/v1.0",
+            "url": "https://github.com/RandolphVI/Athanasy_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.0",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "RandolphVI",
             "role": "仓库"
           },
@@ -14547,10 +14567,10 @@
     "author": "RandolphVI",
     "sources": [
       {
-        "url": "https://github.com/RandolphVI/Athanasy_Chinese/releases/tag/v1.0",
+        "url": "https://github.com/RandolphVI/Athanasy_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.0",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "RandolphVI",
         "role": "仓库"
       },
@@ -15021,6 +15041,14 @@
         "link": "项目仓库",
         "by": "zfyu222",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/zfyu222/betrayal-at-club-low/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "zfyu222",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -15032,8 +15060,8 @@
     "name_basis": "目录别名",
     "build_id": "10850944",
     "scope": "适用 v1.07 · Windows · AI 简中 v1.0",
+    "credit": "子非鱼",
     "section": "民间汉化",
-    "credit": "",
     "changelog_url": "https://store.steampowered.com/news/app/1885750/",
     "build_checked": "2026-12-20",
     "release_date": "2022-09-09",
@@ -15049,11 +15077,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/zfyu222/betrayal-at-club-low/releases/tag/v1.0",
+    "date_url": "https://github.com/zfyu222/betrayal-at-club-low/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/zfyu222/betrayal-at-club-low/releases"
   },
   {
     "id": "steam:1755030",
@@ -15151,10 +15180,10 @@
     "note": "mugenexus 发布 Steam 版简中内核汉化 v1.6.1，须匹配原版文件哈希，少数动态文本可能显示英文。",
     "sources": [
       {
-        "url": "https://github.com/mugenexus/TinyRogues-zh-CN/releases/tag/v1.6.1",
+        "url": "https://github.com/mugenexus/TinyRogues-zh-CN/releases",
         "label": "GitHub",
         "title": "mugenexus/TinyRogues-zh-CN",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "mugenexus",
         "role": "仓库"
       },
@@ -15192,7 +15221,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/mugenexus/TinyRogues-zh-CN/releases/tag/v1.6.1",
+    "date_url": "https://github.com/mugenexus/TinyRogues-zh-CN/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.6.1",
     "timing": "newer_patch",
@@ -15621,6 +15650,14 @@
         "link": "项目仓库",
         "by": "newbility",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/newbility/This_Way_Madness_Lies_CN/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "newbility",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -15648,11 +15685,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/newbility/This_Way_Madness_Lies_CN/releases/tag/v0.1.0-rc.1",
+    "date_url": "https://github.com/newbility/This_Way_Madness_Lies_CN/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.1.0-rc.1",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/newbility/This_Way_Madness_Lies_CN/releases"
   },
   {
     "id": "steam:1522080",
@@ -16293,7 +16331,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/byayoi-org/dfcn/releases/tag/v53.18-20261220",
+    "date_url": "https://github.com/byayoi-org/dfcn/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v53.18-20261220",
     "timing": "newer_patch",
@@ -16658,6 +16696,14 @@
         "link": "项目仓库",
         "by": "rosabelll",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/rosabelll/GardenGalaxy-CN/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "rosabelll",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -16685,11 +16731,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/rosabelll/GardenGalaxy-CN/releases/tag/v0.4.0",
+    "date_url": "https://github.com/rosabelll/GardenGalaxy-CN/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.4.0",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/rosabelll/GardenGalaxy-CN/releases"
   },
   {
     "id": "steam:1171320",
@@ -17226,10 +17273,10 @@
     "note": "适用 Windows x64 Steam 版 Build 7077400，核查时构建号一致。基于 UU9i 的词典模组补译，另改存档、暂停、死亡掉落等玩法。联机须全员使用同版。基础模组是翻译工具，需另配词典。",
     "sources": [
       {
-        "url": "https://github.com/muzhouyi/muck-zh-session/releases/tag/v1.5.1",
+        "url": "https://github.com/muzhouyi/muck-zh-session/releases",
         "label": "GitHub",
         "title": "版本页",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "muzhouyi",
         "role": "仓库",
         "source_date": "2026-10-05"
@@ -17268,7 +17315,7 @@
     "scope": "适用 v1.3 · Build 7077400 · 另含存档、暂停及死亡保留物品",
     "credit": "muzhouyi",
     "source_review": "作者发布",
-    "entry_url": "https://github.com/muzhouyi/muck-zh-session/releases/tag/v1.5.1",
+    "entry_url": "https://github.com/muzhouyi/muck-zh-session/releases",
     "citation_url": "https://github.com/muzhouyi/muck-zh-session",
     "date_type": "GitHub Release",
     "updated": null,
@@ -17979,10 +18026,10 @@
     "note": "7D3718 发布简中补丁 v1.1.0，提供保留或替换章节标题图的两个版本。",
     "sources": [
       {
-        "url": "https://github.com/7D3718/If-On-A-Winter-s-Night-Four-Travelers-Chinese/releases/tag/1.1.0",
+        "url": "https://github.com/7D3718/If-On-A-Winter-s-Night-Four-Travelers-Chinese/releases",
         "label": "GitHub",
         "title": "7D3718/If-On-A-Winter-s-Night-Four-Travelers-Chinese",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "7D3718",
         "role": "仓库"
       }
@@ -18007,7 +18054,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/7D3718/If-On-A-Winter-s-Night-Four-Travelers-Chinese/releases/tag/1.1.0",
+    "date_url": "https://github.com/7D3718/If-On-A-Winter-s-Night-Four-Travelers-Chinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 1.1.0",
     "timing": "newer_patch",
@@ -18035,6 +18082,14 @@
         "label": "GitHub",
         "title": "newbility/Rainbow_Billy_Chinese",
         "link": "项目仓库",
+        "by": "newbility",
+        "role": "仓库"
+      },
+      {
+        "url": "https://github.com/newbility/Rainbow_Billy_Chinese/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
         "by": "newbility",
         "role": "仓库"
       }
@@ -18066,11 +18121,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/newbility/Rainbow_Billy_Chinese/releases/tag/v1.2.0",
+    "date_url": "https://github.com/newbility/Rainbow_Billy_Chinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.2.0",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/newbility/Rainbow_Billy_Chinese/releases"
   },
   {
     "id": "steam:1187840",
@@ -18198,10 +18254,10 @@
         "original": "AlanWake Remastered Simplified Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/AlanWakeRemastered_Simplified_Chinese/releases/tag/v1.1",
+            "url": "https://github.com/intergra/AlanWakeRemastered_Simplified_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.1",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -18245,10 +18301,10 @@
     "author": "NoWindNoMoon / intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/AlanWakeRemastered_Simplified_Chinese/releases/tag/v1.1",
+        "url": "https://github.com/intergra/AlanWakeRemastered_Simplified_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.1",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -18388,10 +18444,10 @@
     "note": "使用游戏自带的语言模组系统。作者标注已覆盖 v0.14.6.1 的对话、任务、书籍、物品和界面，个别简体字可能缺字，尤其要留意 Steam Deck 字体。后续版本请核对更新说明。",
     "sources": [
       {
-        "url": "https://github.com/droid7396/death-trash-chinese/releases/tag/v0.1.0",
+        "url": "https://github.com/droid7396/death-trash-chinese/releases",
         "label": "GitHub",
         "title": "版本页",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "droid7396",
         "role": "仓库",
         "source_date": "2026-10-04"
@@ -18422,7 +18478,7 @@
     "scope": "适用 v0.14.6.1 · 简中语言模组 v0.1.0",
     "credit": "droid7396",
     "source_review": "作者发布",
-    "entry_url": "https://github.com/droid7396/death-trash-chinese/releases/tag/v0.1.0",
+    "entry_url": "https://github.com/droid7396/death-trash-chinese/releases",
     "citation_url": "https://github.com/droid7396/death-trash-chinese",
     "date_type": "GitHub Release",
     "updated": null,
@@ -18479,10 +18535,10 @@
         "note": "发布页确认简中 v3g 与补丁附件，包含译文和字体。后续构建兼容性待核。",
         "sources": [
           {
-            "url": "https://github.com/Cyclin15/dead-estate-chs/releases/tag/v3g",
+            "url": "https://github.com/Cyclin15/dead-estate-chs/releases",
             "label": "GitHub",
             "title": "汉化发布或项目说明",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "Cyclin15",
             "role": "仓库"
           },
@@ -18506,7 +18562,7 @@
         "patch_date_type": "补丁发布",
         "reference_date": null,
         "reference_type": null,
-        "date_url": "https://github.com/Cyclin15/dead-estate-chs/releases/tag/v3g",
+        "date_url": "https://github.com/Cyclin15/dead-estate-chs/releases",
         "version_checked": "2026-12-20",
         "version_source": "GitHub Release · v3g",
         "timing": "newer_patch",
@@ -18561,10 +18617,10 @@
         "original": "TG-Twilight 简繁中文补丁",
         "sources": [
           {
-            "url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases/tag/v1.2.8",
+            "url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases",
             "label": "GitHub",
             "title": "《死亡庄园》简繁体汉化 v1.2.8 发布与安装说明",
-            "link": "版本发布",
+            "link": "发布列表",
             "source_date": "2026-11-25",
             "by": "TG-Twilight",
             "role": "仓库"
@@ -18584,7 +18640,7 @@
         "patch_date_type": "补丁发布",
         "reference_date": null,
         "reference_type": null,
-        "date_url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases/tag/v1.2.8",
+        "date_url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases",
         "version_checked": "2026-12-21",
         "version_source": "作者与 Claude 协作完成。只想看中文，安装时选「纯中文版」即可。先恢复英文原版，保留安装程序生成的备份，不与 Cyclin15 或其他汉化叠加。",
         "timing": "newer_patch",
@@ -18598,10 +18654,10 @@
     "author": "Cyclin15、我的无神论、TG-Twilight",
     "sources": [
       {
-        "url": "https://github.com/Cyclin15/dead-estate-chs/releases/tag/v3g",
+        "url": "https://github.com/Cyclin15/dead-estate-chs/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Cyclin15",
         "role": "仓库"
       },
@@ -18621,10 +18677,10 @@
         "role": "发布"
       },
       {
-        "url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases/tag/v1.2.8",
+        "url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases",
         "label": "GitHub",
         "title": "《死亡庄园》简繁体汉化 v1.2.8 发布与安装说明",
-        "link": "版本发布",
+        "link": "发布列表",
         "source_date": "2026-11-25",
         "by": "TG-Twilight",
         "role": "仓库"
@@ -19366,6 +19422,14 @@
         "link": "项目仓库",
         "by": "Xchiliarch",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/Xchiliarch/Highfleet-Chinese-localization/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "Xchiliarch",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -19393,11 +19457,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/Xchiliarch/Highfleet-Chinese-localization/releases/tag/v1.2.1-manual-install-addition",
+    "date_url": "https://github.com/Xchiliarch/Highfleet-Chinese-localization/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.2.1-manual-install-addition",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/Xchiliarch/Highfleet-Chinese-localization/releases"
   },
   {
     "id": "steam:1258590",
@@ -20238,6 +20303,14 @@
         "link": "项目仓库",
         "by": "Donald30498",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/Donald30498/9thDawnIII_Mods/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "Donald30498",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -20265,11 +20338,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/Donald30498/9thDawnIII_Mods/releases/tag/v1.0.0",
+    "date_url": "https://github.com/Donald30498/9thDawnIII_Mods/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0.0",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/Donald30498/9thDawnIII_Mods/releases"
   },
   {
     "id": "steam:1140270",
@@ -20348,10 +20422,10 @@
     "note": "HalfCarrot5 的 BirdGut 简繁补丁 v1.0，基于 XUnity，涵盖剧情文本。",
     "sources": [
       {
-        "url": "https://github.com/HalfCarrot5/BirdGut-Chinese-Patch/releases/tag/v1.0",
+        "url": "https://github.com/HalfCarrot5/BirdGut-Chinese-Patch/releases",
         "label": "GitHub",
         "title": "HalfCarrot5/BirdGut-Chinese-Patch",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "HalfCarrot5",
         "role": "仓库"
       }
@@ -20381,7 +20455,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/HalfCarrot5/BirdGut-Chinese-Patch/releases/tag/v1.0",
+    "date_url": "https://github.com/HalfCarrot5/BirdGut-Chinese-Patch/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0",
     "timing": "newer_game",
@@ -20579,10 +20653,10 @@
     "note": "月见鸟、qsefthuopq 的汉化见 5050 发布记录，另附作品说明及署名。适配当前构建的情况待核。",
     "sources": [
       {
-        "url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/2025-11-29",
+        "url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
         "label": "GitHub",
         "title": "补丁发布页",
-        "link": "补丁发布页",
+        "link": "发布列表",
         "source_date": "2025-11-29",
         "by": "5050ResearchCenter",
         "role": "仓库"
@@ -20615,10 +20689,10 @@
     "build_id": "4395050",
     "scope": "Steam 版，适配构建待核",
     "credit": "月见鸟、qsefthuopq",
-    "entry_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/2025-11-29",
+    "entry_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
     "date_type": "原帖发布",
     "updated": null,
-    "citation_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/2025-11-29",
+    "citation_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
     "section": "民间汉化",
     "changelog_url": "https://store.steampowered.com/news/app/611760/",
     "build_checked": "2026-12-20",
@@ -21087,12 +21161,12 @@
             "role": "仓库"
           },
           {
-            "url": "https://github.com/Chains-Z/ElsinoreHan/releases/tag/v1.0.0",
+            "url": "https://github.com/Chains-Z/ElsinoreHan/releases",
             "label": "GitHub",
             "title": "Chains-Z · ElsinoreHan v1.0.0",
             "by": "Chains-Z",
             "role": "仓库",
-            "link": "版本页",
+            "link": "发布列表",
             "source_date": "2026-10-19"
           }
         ],
@@ -21172,12 +21246,12 @@
         "role": "仓库"
       },
       {
-        "url": "https://github.com/Chains-Z/ElsinoreHan/releases/tag/v1.0.0",
+        "url": "https://github.com/Chains-Z/ElsinoreHan/releases",
         "label": "GitHub",
         "title": "Chains-Z · ElsinoreHan v1.0.0",
         "by": "Chains-Z",
         "role": "仓库",
-        "link": "版本页",
+        "link": "发布列表",
         "source_date": "2026-10-19"
       },
       {
@@ -21950,10 +22024,10 @@
         "role": "仓库"
       },
       {
-        "url": "https://github.com/Auros/SiraLocalizer/releases/tag/v2.1.0",
+        "url": "https://github.com/Auros/SiraLocalizer/releases",
         "label": "GitHub",
         "title": "SiraLocalizer 2.1.0 发布页",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Auros",
         "role": "仓库"
       },
@@ -21990,7 +22064,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/Auros/SiraLocalizer/releases/tag/v2.1.0",
+    "date_url": "https://github.com/Auros/SiraLocalizer/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v2.1.0",
     "timing": "newer_game",
@@ -23233,10 +23307,10 @@
     "note": "Steam 简中 v0.41，Windows 可用，Linux 通过 Proton 属实验支持。未验证后续构建。",
     "sources": [
       {
-        "url": "https://github.com/AnXing233/wandersong-chs/releases/tag/v0.41-20250812",
+        "url": "https://github.com/AnXing233/wandersong-chs/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "AnXing233",
         "role": "仓库"
       },
@@ -23267,7 +23341,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/AnXing233/wandersong-chs/releases/tag/v0.41-20250812",
+    "date_url": "https://github.com/AnXing233/wandersong-chs/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.41-20250812",
     "timing": "newer_patch",
@@ -23903,6 +23977,14 @@
         "link": "项目仓库",
         "by": "Know-Team",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/Know-Team/NITW_zh-Hans-CN_l10n/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "Know-Team",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -23925,11 +24007,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/Know-Team/NITW_zh-Hans-CN_l10n/releases/tag/v1.1",
+    "date_url": "https://github.com/Know-Team/NITW_zh-Hans-CN_l10n/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.1",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/Know-Team/NITW_zh-Hans-CN_l10n/releases"
   },
   {
     "id": "steam:268990",
@@ -24248,10 +24331,10 @@
         "original": "Simplified Chinese Translation for Dishonored: Death of the Outsider",
         "sources": [
           {
-            "url": "https://github.com/intergra/Dishonored_DOTO_Simplified_Chinese_Translation/releases/tag/v1.3",
+            "url": "https://github.com/intergra/Dishonored_DOTO_Simplified_Chinese_Translation/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.3",
-            "link": "发布页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -24289,10 +24372,10 @@
     "author": "intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/Dishonored_DOTO_Simplified_Chinese_Translation/releases/tag/v1.3",
+        "url": "https://github.com/intergra/Dishonored_DOTO_Simplified_Chinese_Translation/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.3",
-        "link": "发布页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -24865,6 +24948,14 @@
         "link": "项目仓库",
         "by": "K717112",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/K717112/ClusterTruck-ZH/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "K717112",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -24887,11 +24978,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/K717112/ClusterTruck-ZH/releases/tag/v1.0.0",
+    "date_url": "https://github.com/K717112/ClusterTruck-ZH/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0.0",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/K717112/ClusterTruck-ZH/releases"
   },
   {
     "id": "steam:438130",
@@ -24970,10 +25062,10 @@
     "note": "GitHub 提供简体中文补丁，2024-11-05 UTC 发布，北京时间 11 月 6 日。当前构建和本补丁的实际兼容性待核。",
     "sources": [
       {
-        "url": "https://github.com/sffxzzp/Starbound-Chinese/releases/tag/UTC-241105-1953",
+        "url": "https://github.com/sffxzzp/Starbound-Chinese/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "sffxzzp",
         "role": "仓库"
       },
@@ -25009,7 +25101,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/sffxzzp/Starbound-Chinese/releases/tag/UTC-241105-1953",
+    "date_url": "https://github.com/sffxzzp/Starbound-Chinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · UTC-241105-1953",
     "timing": "newer_game",
@@ -25106,10 +25198,10 @@
         "original": "DOOM_2016_Simplified_Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/DOOM_2016_Simplified_Chinese/releases/tag/v1.1",
+            "url": "https://github.com/intergra/DOOM_2016_Simplified_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.1",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -25153,10 +25245,10 @@
     "author": "NoWindNoMoon / intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/DOOM_2016_Simplified_Chinese/releases/tag/v1.1",
+        "url": "https://github.com/intergra/DOOM_2016_Simplified_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.1",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -25224,8 +25316,8 @@
     "name_basis": "目录用名",
     "build_id": "4624467",
     "scope": "适用 Windows 683 · Build 4624467 · 简中 v1.1，Epic 对应 Build 691",
+    "credit": "子非鱼",
     "section": "民间汉化",
-    "credit": "",
     "changelog_url": "https://store.steampowered.com/news/app/437160/",
     "build_checked": "2026-12-20",
     "release_date": "2016-07-07",
@@ -25243,7 +25335,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/zfyu222/the-lions-song/releases/tag/v1.1",
+    "date_url": "https://github.com/zfyu222/the-lions-song/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.1",
     "timing": "newer_patch",
@@ -25472,10 +25564,10 @@
         "original": "Simplified Chinese Translation",
         "sources": [
           {
-            "url": "https://github.com/intergra/Dishonored_2_Simplified_Chinese_Translation/releases/tag/v1.7",
+            "url": "https://github.com/intergra/Dishonored_2_Simplified_Chinese_Translation/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.7",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -25519,10 +25611,10 @@
     "author": "NoWindNoMoon / intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/Dishonored_2_Simplified_Chinese_Translation/releases/tag/v1.7",
+        "url": "https://github.com/intergra/Dishonored_2_Simplified_Chinese_Translation/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.7",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -25917,10 +26009,10 @@
         "original": "QuantumBreak Simplified Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/QuantumBreak_Simplified_Chinese/releases/tag/v1.3",
+            "url": "https://github.com/intergra/QuantumBreak_Simplified_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.3",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -25964,10 +26056,10 @@
     "author": "NoWindNoMoon / intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/QuantumBreak_Simplified_Chinese/releases/tag/v1.3",
+        "url": "https://github.com/intergra/QuantumBreak_Simplified_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.3",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -26395,10 +26487,10 @@
         "original": "Life is Strange Simplified Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/Life_is_Strange_Simplified_Chinese/releases/tag/v1.4",
+            "url": "https://github.com/intergra/Life_is_Strange_Simplified_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.4",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -26442,10 +26534,10 @@
     "author": "NoWindNoMoon / intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/Life_is_Strange_Simplified_Chinese/releases/tag/v1.4",
+        "url": "https://github.com/intergra/Life_is_Strange_Simplified_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.4",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -26556,6 +26648,14 @@
         "link": "项目仓库",
         "by": "hsjx945",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/hsjx945/SunlessSeaCN-Reborn/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "hsjx945",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -26583,11 +26683,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/hsjx945/SunlessSeaCN-Reborn/releases/tag/v1.0",
+    "date_url": "https://github.com/hsjx945/SunlessSeaCN-Reborn/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "entry_url": "https://github.com/hsjx945/SunlessSeaCN-Reborn/releases"
   },
   {
     "id": "steam:346940",
@@ -26611,6 +26712,14 @@
         "label": "GitHub",
         "title": "toooofu/Shadowrun-Hong-Kong-CN-localization",
         "link": "项目仓库",
+        "by": "toooofu",
+        "role": "仓库"
+      },
+      {
+        "url": "https://github.com/toooofu/Shadowrun-Hong-Kong-CN-localization/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
         "by": "toooofu",
         "role": "仓库"
       }
@@ -26641,11 +26750,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/toooofu/Shadowrun-Hong-Kong-CN-localization/releases/tag/v1.0.3",
+    "date_url": "https://github.com/toooofu/Shadowrun-Hong-Kong-CN-localization/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0.3",
     "timing": "incomplete",
-    "timing_label": "日期不足"
+    "timing_label": "日期不足",
+    "entry_url": "https://github.com/toooofu/Shadowrun-Hong-Kong-CN-localization/releases"
   },
   {
     "id": "steam:314410",
@@ -26735,10 +26845,10 @@
     "note": "GitHub Release 有可单独安装的 v1.1.0 ZIP，面向 Steam Windows 版，按项目标注适用 2610 版。支持汉化，可选加速及第 10 章卡关修复。",
     "sources": [
       {
-        "url": "https://github.com/LCAR979/thesilentage-2610-patch/releases/tag/v1.1.0",
+        "url": "https://github.com/LCAR979/thesilentage-2610-patch/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "LCAR979",
         "role": "仓库"
       }
@@ -26764,7 +26874,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/LCAR979/thesilentage-2610-patch/releases/tag/v1.1.0",
+    "date_url": "https://github.com/LCAR979/thesilentage-2610-patch/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.1.0",
     "timing": "newer_patch",
@@ -26908,6 +27018,14 @@
         "link": "项目仓库",
         "by": "LnGXi",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "LnGXi",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -26930,11 +27048,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases/tag/v1.0",
+    "date_url": "https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "entry_url": "https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases"
   },
   {
     "id": "steam:298630",
@@ -27257,6 +27376,14 @@
         "link": "项目仓库",
         "by": "fmwizard",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/fmwizard/shadowrun-dragonfall-zh/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "fmwizard",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -27284,11 +27411,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/fmwizard/shadowrun-dragonfall-zh/releases/tag/v1.0.0",
+    "date_url": "https://github.com/fmwizard/shadowrun-dragonfall-zh/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0.0",
     "timing": "incomplete",
-    "timing_label": "日期不足"
+    "timing_label": "日期不足",
+    "entry_url": "https://github.com/fmwizard/shadowrun-dragonfall-zh/releases"
   },
   {
     "id": "steam:203160",
@@ -27320,10 +27448,10 @@
         "original": "TR2013 - Simplified Chinese Translation",
         "sources": [
           {
-            "url": "https://github.com/intergra/TR2013-Simplified-Chinese/releases/tag/v8.1",
+            "url": "https://github.com/intergra/TR2013-Simplified-Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v8.1",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -27367,10 +27495,10 @@
     "author": "NoWindNoMoon / intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/TR2013-Simplified-Chinese/releases/tag/v8.1",
+        "url": "https://github.com/intergra/TR2013-Simplified-Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v8.1",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -27993,10 +28121,10 @@
         "original": "Alan Wake Simplified Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/AlanWake_Simplified_Chinese/releases/tag/v1.2",
+            "url": "https://github.com/intergra/AlanWake_Simplified_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.2",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -28034,10 +28162,10 @@
     "author": "intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/AlanWake_Simplified_Chinese/releases/tag/v1.2",
+        "url": "https://github.com/intergra/AlanWake_Simplified_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.2",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -28091,10 +28219,10 @@
         "original": "Alan Wake's American Nightmare Simplified Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese/releases/tag/v1.0",
+            "url": "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.0",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -28132,10 +28260,10 @@
     "author": "intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese/releases/tag/v1.0",
+        "url": "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.0",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
@@ -28423,7 +28551,10 @@
     "appid": 98800,
     "title": "德雷德莫尔的地下城",
     "english": "Dungeons of Dredmor",
-    "aliases": [],
+    "aliases": [
+      "Dungeons of Dredmor",
+      "地下城冒险"
+    ],
     "year": 2011,
     "status": "民间汉化",
     "checked": "2026-12-19",
@@ -28433,10 +28564,10 @@
     "note": "Steam 简体中文补丁首个发行版 v0.1.0，保留原帖写明的存读档限制。",
     "sources": [
       {
-        "url": "https://github.com/spacemeowx2/dod-translate/releases/tag/v0.1.0",
+        "url": "https://github.com/spacemeowx2/dod-translate/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "spacemeowx2",
         "role": "仓库"
       }
@@ -28461,7 +28592,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/spacemeowx2/dod-translate/releases/tag/v0.1.0",
+    "date_url": "https://github.com/spacemeowx2/dod-translate/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.1.0",
     "timing": "incomplete",
@@ -29178,10 +29309,10 @@
         "original": "元素命运 · 简中直接覆盖版 r22",
         "sources": [
           {
-            "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
+            "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases",
             "label": "GitHub",
             "title": "元素命运 · 简中直接覆盖版 r22",
-            "link": "r22 覆盖版",
+            "link": "发布列表",
             "by": "TianGetsuKin",
             "role": "仓库"
           },
@@ -29209,7 +29340,7 @@
         "reference_type": null,
         "published": "2026-12-20",
         "date_type": "GitHub Release",
-        "date_url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
+        "date_url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases",
         "version_checked": "2026-12-20",
         "version_source": "下载发布页最上方的 Chinese_Overlay 压缩包，解压覆盖后在游戏中选 English。无需另下 0.4。基于 aaaewawea 的译文校订 5,725 条并补字。40 个文件已在副本验证安装和还原，尚未实机验证。",
         "timing": "newer_patch",
@@ -29232,10 +29363,10 @@
         "link": "0.4 原版"
       },
       {
-        "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases/tag/r22",
+        "url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases",
         "label": "GitHub",
         "title": "元素命运 · 简中直接覆盖版 r22",
-        "link": "r22 覆盖版",
+        "link": "发布列表",
         "by": "TianGetsuKin",
         "role": "仓库"
       },
@@ -29300,10 +29431,10 @@
             "link": "图文动态"
           },
           {
-            "url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/withering-realms-cn-v0.8-20260916",
+            "url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
             "label": "GitHub",
             "title": "v0.8 中文资源补丁",
-            "link": "v0.8",
+            "link": "发布列表",
             "by": "Linbin-Lai",
             "role": "仓库"
           }
@@ -29388,10 +29519,10 @@
         "link": "图文动态"
       },
       {
-        "url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/withering-realms-cn-v0.8-20260916",
+        "url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
         "label": "GitHub",
         "title": "v0.8 中文资源补丁",
-        "link": "v0.8",
+        "link": "发布列表",
         "by": "Linbin-Lai",
         "role": "仓库"
       },
@@ -30281,10 +30412,10 @@
         "note": "仅核实原发布所列的简中资源，当前构建兼容性待核。",
         "sources": [
           {
-            "url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/tenebris-somnia-cn-20261017",
+            "url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
             "label": "GitHub",
             "title": "汉化发布或项目说明",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "Linbin-Lai",
             "role": "仓库"
           },
@@ -30308,7 +30439,7 @@
         "patch_date_type": "补丁发布",
         "reference_date": null,
         "reference_type": null,
-        "date_url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/tenebris-somnia-cn-20261017",
+        "date_url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
         "version_checked": "2026-12-20",
         "version_source": "GitHub Release · tenebris-somnia-cn-20261017",
         "timing": "newer_game",
@@ -30367,10 +30498,10 @@
     "author": "Cokepoetry、我的无神论",
     "sources": [
       {
-        "url": "https://github.com/Linbin-Lai/5050-hanhua/releases/tag/tenebris-somnia-cn-20261017",
+        "url": "https://github.com/Linbin-Lai/5050-hanhua/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Linbin-Lai",
         "role": "仓库"
       },
@@ -31883,10 +32014,10 @@
     "note": "月见鸟与 qsefthuopq 发布的 v2.2 是 2026 年版，另附 qsefthuopq 于 2024-11-08 发布的 v2.9。两次发布的修订号不同，选用时请结合各自说明。",
     "sources": [
       {
-        "url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/2026-05-08",
+        "url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
         "label": "GitHub",
         "title": "White Knuckle 2026-05-08 原发布",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "5050ResearchCenter",
         "role": "仓库"
       },
@@ -31924,7 +32055,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/2026-05-08",
+    "date_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 2026-05-08",
     "timing": "newer_game",
@@ -32198,10 +32329,10 @@
     "note": "莎莉小店发布的简中语言包 v2.2.2 标明适配 82025.a1，依赖 Localyssation。新版游戏需另确认语言包。",
     "sources": [
       {
-        "url": "https://github.com/sallys-workshop/LocalyssationZHCN/releases/tag/v2.2.2",
+        "url": "https://github.com/sallys-workshop/LocalyssationZHCN/releases",
         "label": "GitHub",
         "title": "sallys-workshop/LocalyssationZHCN",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "sallys-workshop",
         "role": "仓库"
       },
@@ -32252,7 +32383,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/sallys-workshop/LocalyssationZHCN/releases/tag/v2.2.2",
+    "date_url": "https://github.com/sallys-workshop/LocalyssationZHCN/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v2.2.2",
     "timing": "newer_game",
@@ -33211,7 +33342,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/Dragonrster/The-Powder-Toy-Chinese/releases/tag/v99.5.394",
+    "date_url": "https://github.com/Dragonrster/The-Powder-Toy-Chinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v99.5.394",
     "timing": "external",
@@ -33692,10 +33823,10 @@
     "note": "GitHub 有可下载的正式汉化发布，标为游戏 v1.0，作者注明仍有部分译文问题。新版适配待核。",
     "sources": [
       {
-        "url": "https://github.com/OXeu/vcb_cn/releases/tag/v1.0_231016",
+        "url": "https://github.com/OXeu/vcb_cn/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "OXeu",
         "role": "仓库"
       }
@@ -33725,7 +33856,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/OXeu/vcb_cn/releases/tag/v1.0_231016",
+    "date_url": "https://github.com/OXeu/vcb_cn/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.0_231016",
     "timing": "newer_game",
@@ -33877,10 +34008,10 @@
     "note": "奥秘通译事务所 v1.2.0 已发布，覆盖五章。游戏在 2026 年推出 2.3x 更新与工坊功能，旧安装包的适配需另核。",
     "sources": [
       {
-        "url": "https://github.com/kurikomoe/TCAA_CHS/releases/tag/v1.2.0",
+        "url": "https://github.com/kurikomoe/TCAA_CHS/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "kurikomoe",
         "role": "仓库"
       },
@@ -33916,7 +34047,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/kurikomoe/TCAA_CHS/releases/tag/v1.2.0",
+    "date_url": "https://github.com/kurikomoe/TCAA_CHS/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.2.0",
     "timing": "newer_game",
@@ -33959,10 +34090,10 @@
         "note": "初代 Lone Fungus 1.1.14 的预览补丁。作者注明部分方框字和烘焙文字仍待处理。",
         "sources": [
           {
-            "url": "https://github.com/TutuchanXD/Lone-Fungus-Simplified-Chinese-Patch/releases/tag/v0.1.0-preview.2",
+            "url": "https://github.com/TutuchanXD/Lone-Fungus-Simplified-Chinese-Patch/releases",
             "label": "GitHub",
             "title": "汉化发布或项目说明",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "TutuchanXD",
             "role": "仓库"
           },
@@ -33987,7 +34118,7 @@
         "patch_date_type": "补丁发布",
         "reference_date": null,
         "reference_type": null,
-        "date_url": "https://github.com/TutuchanXD/Lone-Fungus-Simplified-Chinese-Patch/releases/tag/v0.1.0-preview.2",
+        "date_url": "https://github.com/TutuchanXD/Lone-Fungus-Simplified-Chinese-Patch/releases",
         "version_checked": "2026-12-20",
         "version_source": "GitHub Release · v0.1.0-preview.2",
         "timing": "newer_patch",
@@ -34045,10 +34176,10 @@
     "author": "TutuchanXD、不是福瑞我不玩",
     "sources": [
       {
-        "url": "https://github.com/TutuchanXD/Lone-Fungus-Simplified-Chinese-Patch/releases/tag/v0.1.0-preview.2",
+        "url": "https://github.com/TutuchanXD/Lone-Fungus-Simplified-Chinese-Patch/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "TutuchanXD",
         "role": "仓库"
       },
@@ -34171,10 +34302,10 @@
     "note": "宵夜97 发布 Steam 中文模组公开测试版 0.9.0。当前版本兼容性待核。",
     "sources": [
       {
-        "url": "https://github.com/xiaoye97/LittleGoodyTwoShoesChinese/releases/tag/0.9.0",
+        "url": "https://github.com/xiaoye97/LittleGoodyTwoShoesChinese/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "xiaoye97",
         "role": "仓库"
       },
@@ -34210,7 +34341,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/xiaoye97/LittleGoodyTwoShoesChinese/releases/tag/0.9.0",
+    "date_url": "https://github.com/xiaoye97/LittleGoodyTwoShoesChinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 0.9.0",
     "timing": "newer_game",
@@ -34291,6 +34422,14 @@
         "link": "项目仓库",
         "by": "QianLieXian",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/QianLieXian/Juice-Galaxy-Chinese-Patch/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "QianLieXian",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -34320,11 +34459,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/QianLieXian/Juice-Galaxy-Chinese-Patch/releases/tag/v1.1.0",
+    "date_url": "https://github.com/QianLieXian/Juice-Galaxy-Chinese-Patch/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v1.1.0",
     "timing": "external",
-    "timing_label": "其他平台版本"
+    "timing_label": "其他平台版本",
+    "entry_url": "https://github.com/QianLieXian/Juice-Galaxy-Chinese-Patch/releases"
   },
   {
     "id": "steam:2334730",
@@ -34919,10 +35059,10 @@
     "note": "Djude1 提供对应 The Booster Pack Update Beta 12 的繁中 PAK，部分设置值仍为英文。与旧简中包分属不同译本。Steam 后续构建的新增文字和兼容性待核。",
     "sources": [
       {
-        "url": "https://github.com/Djude1/CrabChampions-zh-tw-translation/releases/tag/V2434",
+        "url": "https://github.com/Djude1/CrabChampions-zh-tw-translation/releases",
         "label": "GitHub",
         "title": "版本页",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Djude1",
         "role": "仓库",
         "source_date": "2026-08-23"
@@ -34947,7 +35087,7 @@
     "scope": "适用 Beta 12（V2434） · 繁中测试包，部分设置保留英文",
     "credit": "Djude1",
     "source_review": "作者发布",
-    "entry_url": "https://github.com/Djude1/CrabChampions-zh-tw-translation/releases/tag/V2434",
+    "entry_url": "https://github.com/Djude1/CrabChampions-zh-tw-translation/releases",
     "citation_url": "https://github.com/Djude1/CrabChampions-zh-tw-translation",
     "date_type": "GitHub Release",
     "updated": null,
@@ -35014,8 +35154,8 @@
     "changelog_url": "https://store.steampowered.com/news/app/1932680/",
     "build_checked": "2026-12-20",
     "release_date": "2023-09-25",
-    "log_date": "2024-07-30",
-    "log_timezone": "UTC",
+    "log_date": "2024-07-31",
+    "log_timezone": "UTC+8",
     "log_title": "v1.37 Patch Notes",
     "log_version": "1.37",
     "log_same_day": false,
@@ -36456,10 +36596,10 @@
     "note": "v1.2 包含插曲和第二章，覆盖不完整。项目另列 v1.9，细节待核。",
     "sources": [
       {
-        "url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/CULTIC",
+        "url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "5050ResearchCenter",
         "role": "仓库"
       },
@@ -36495,7 +36635,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases/tag/CULTIC",
+    "date_url": "https://github.com/5050ResearchCenter/5050-Localization-Collections/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · CULTIC",
     "timing": "newer_game",
@@ -36669,10 +36809,10 @@
     "note": "作者按 Steam Build 26757044 制作，并提示其他版本可能不兼容。请先核对本机游戏构建号。",
     "sources": [
       {
-        "url": "https://github.com/yanfei0725/Sprocket-CHS-Patch/releases/tag/v1.0.0",
+        "url": "https://github.com/yanfei0725/Sprocket-CHS-Patch/releases",
         "label": "GitHub",
         "title": "版本页",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "yanfei0725",
         "role": "仓库",
         "source_date": "2026-12-12"
@@ -36703,7 +36843,7 @@
     "scope": "Build 26757044 · 简中 v1.0.0，须先核对构建号",
     "credit": "yanfei0725",
     "source_review": "作者发布",
-    "entry_url": "https://github.com/yanfei0725/Sprocket-CHS-Patch/releases/tag/v1.0.0",
+    "entry_url": "https://github.com/yanfei0725/Sprocket-CHS-Patch/releases",
     "citation_url": "https://github.com/yanfei0725/Sprocket-CHS-Patch",
     "date_type": "GitHub Release",
     "updated": null,
@@ -37636,10 +37776,10 @@
     "note": "核到初代 Rift Wizard 的旧简中 Release，文件为 rift_wizard_cn_0.2.0.zip。北京时间 2022-11-21 发布，当前构建及覆盖范围待核。",
     "sources": [
       {
-        "url": "https://github.com/wangyi041228/rift_wizard_cn/releases/tag/v0.2.0",
+        "url": "https://github.com/wangyi041228/rift_wizard_cn/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "wangyi041228",
         "role": "仓库"
       },
@@ -37674,7 +37814,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/wangyi041228/rift_wizard_cn/releases/tag/v0.2.0",
+    "date_url": "https://github.com/wangyi041228/rift_wizard_cn/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.2.0",
     "timing": "newer_patch",
@@ -37872,10 +38012,10 @@
     "note": "Lowae 发布的 v1.2 对应游戏 1.5.87，玩家反馈部分文字仍是英文。新版本适配待核。",
     "sources": [
       {
-        "url": "https://github.com/Lowae/Horizon-s-Gate-Content/releases/tag/1.2",
+        "url": "https://github.com/Lowae/Horizon-s-Gate-Content/releases",
         "label": "GitHub",
         "title": "Lowae · 地平线之门汉化 v1.2",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "Lowae",
         "role": "仓库"
       },
@@ -37912,7 +38052,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/Lowae/Horizon-s-Gate-Content/releases/tag/1.2",
+    "date_url": "https://github.com/Lowae/Horizon-s-Gate-Content/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · 1.2",
     "timing": "newer_game",
@@ -38318,6 +38458,14 @@
         "label": "Steam",
         "title": "ULTRAKILL Steam 商店",
         "link": "商店页"
+      },
+      {
+        "url": "https://github.com/ClearwaterUK/UltrakULL/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "ClearwaterUK",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -38343,11 +38491,12 @@
     "patch_date_type": null,
     "reference_date": "2026-06-12",
     "reference_type": "框架发布",
-    "date_url": "https://github.com/ClearwaterUK/UltrakULL/releases/tag/v1.3.1-beta.3",
+    "date_url": "https://github.com/ClearwaterUK/UltrakULL/releases",
     "version_checked": "2026-12-20",
     "version_source": "UltrakULL 框架 v1.3.1-beta.3",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "entry_url": "https://github.com/ClearwaterUK/UltrakULL/releases"
   },
   {
     "id": "steam:414160",
@@ -38445,10 +38594,10 @@
     "note": "GitHub 的 v0.1.0-rc.1 标签下实有独立汉化 ZIP。作者标为公开测试版，部分图字及音视频覆盖、存读档完整流程仍待验。",
     "sources": [
       {
-        "url": "https://github.com/newbility/Murder_House_CN/releases/tag/v0.1.0-rc.1",
+        "url": "https://github.com/newbility/Murder_House_CN/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "newbility",
         "role": "仓库"
       },
@@ -38479,7 +38628,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/newbility/Murder_House_CN/releases/tag/v0.1.0-rc.1",
+    "date_url": "https://github.com/newbility/Murder_House_CN/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.1.0-rc.1",
     "timing": "newer_patch",
@@ -38940,7 +39089,7 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/noword/EXAPUNKS-Localize/releases/tag/Chinese_Preview_v0.4",
+    "date_url": "https://github.com/noword/EXAPUNKS-Localize/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · Chinese_Preview_v0.4",
     "timing": "newer_patch",
@@ -39781,10 +39930,10 @@
     "note": "GitHub 提供 v0.9.0 预发行安装包，明确适配 Windows Steam Build 3033430。作者标注常规 Steam 启动和存档联动待验。",
     "sources": [
       {
-        "url": "https://github.com/newbility/Cosmic_Star_Heroine_CN/releases/tag/v0.9.0",
+        "url": "https://github.com/newbility/Cosmic_Star_Heroine_CN/releases",
         "label": "GitHub",
         "title": "汉化发布或项目说明",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "newbility",
         "role": "仓库"
       },
@@ -39822,7 +39971,7 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://github.com/newbility/Cosmic_Star_Heroine_CN/releases/tag/v0.9.0",
+    "date_url": "https://github.com/newbility/Cosmic_Star_Heroine_CN/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v0.9.0",
     "timing": "newer_patch",
@@ -41998,6 +42147,14 @@
         "link": "项目仓库",
         "by": "seagoat",
         "role": "仓库"
+      },
+      {
+        "url": "https://github.com/seagoat/pillars_of_eternity_Chinese/releases",
+        "title": "GitHub Releases",
+        "label": "GitHub",
+        "link": "发布列表",
+        "by": "seagoat",
+        "role": "仓库"
       }
     ],
     "platform": "Steam",
@@ -42025,11 +42182,12 @@
     "reference_date": null,
     "reference_type": null,
     "date_type": "GitHub Release",
-    "date_url": "https://github.com/seagoat/pillars_of_eternity_Chinese/releases/tag/v3.01.799",
+    "date_url": "https://github.com/seagoat/pillars_of_eternity_Chinese/releases",
     "version_checked": "2026-12-20",
     "version_source": "GitHub Release · v3.01.799",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "entry_url": "https://github.com/seagoat/pillars_of_eternity_Chinese/releases"
   },
   {
     "id": "steam:371970",
@@ -44039,10 +44197,10 @@
         "original": "007 First Light Simplified Chinese",
         "sources": [
           {
-            "url": "https://github.com/intergra/007FirstLight_SimplifiedChinese/releases/tag/v1.0",
+            "url": "https://github.com/intergra/007FirstLight_SimplifiedChinese/releases",
             "label": "GitHub",
             "title": "GitHub 发布 v1.0",
-            "link": "版本页",
+            "link": "发布列表",
             "by": "intergra",
             "role": "仓库"
           },
@@ -44080,10 +44238,10 @@
     "author": "intergra",
     "sources": [
       {
-        "url": "https://github.com/intergra/007FirstLight_SimplifiedChinese/releases/tag/v1.0",
+        "url": "https://github.com/intergra/007FirstLight_SimplifiedChinese/releases",
         "label": "GitHub",
         "title": "GitHub 发布 v1.0",
-        "link": "版本页",
+        "link": "发布列表",
         "by": "intergra",
         "role": "仓库"
       },
