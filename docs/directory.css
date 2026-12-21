@@ -80,6 +80,10 @@ footer p { font-size:.85rem; }
 @media (max-width:740px) { .project {grid-template-columns:minmax(0,1fr); gap:5px;} }
 @media (max-width:650px) { .entry { grid-template-columns:1fr; gap:6px; padding:14px; } .filters { grid-template-columns:minmax(0,1fr) 7.6rem; } .links a { padding-block:7px; } }
 
+@media (max-width:610px) {
+  .quick { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .quick button { min-width:0; padding-inline:4px; }
+}
 @media (max-width:480px) {
   .frame { width:calc(100% - 22px); }
   header p { font-size:.87rem; }
@@ -89,16 +93,15 @@ footer p { font-size:.85rem; }
   .entry { padding:14px 12px; gap:10px; }
   .edition small { display:inline; margin-right:8px; }
   #picks button { padding-inline:9px; font-size:.83rem; }
-  #picks .quick { gap:4px; justify-content:space-between; }
-  #picks .quick button { padding-inline:clamp(5px,2vw,10px); }
+  #picks .quick { gap:5px; }
+  #picks .quick button { padding-inline:3px; }
   #picks #expand { padding-inline:3px; }
   #more-picks { padding:10px; }
   #author-home { font-size:.82rem; }
   .result-line { padding-top:7px; }
 }
 @media (max-width:379px) {
-  #picks .quick { gap:2px; }
-  #picks .quick button { padding-inline:clamp(4px,10vw - 28px,7px); font-size:.8rem; }
+  #picks .quick button { font-size:.8rem; }
   #expand::after { margin-left:.28em; }
 }
 
