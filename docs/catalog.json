@@ -319,6 +319,106 @@
     "build_checked": "2026-12-21"
   },
   {
+    "id": "steam:3369150",
+    "appid": 3369150,
+    "title": "Destiny Spire",
+    "english": "Destiny Spire",
+    "year": 2026,
+    "aliases": [
+      "Destiny Spire"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3369150/",
+    "build_date": "2026-12-17",
+    "build_id": "27466109",
+    "release_date": "2026-09-10",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "下载「汉化包」，先备份游戏根目录的 data.win，再替换同名文件。作者为中文重排了界面，文字溢出、漏译和原版存档兼容性仍在测试。文中另附的试玩视频仅作游戏介绍。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1284219037163716645",
+            "label": "B 站",
+            "title": "关于Destiny Spire的AI汉化（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-12-21"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/200452139",
+            "label": "小黑盒",
+            "title": "Destiny Spire的AI汉化测试版",
+            "by": "岳晨曦",
+            "link": "发布原帖",
+            "role": "发布",
+            "source_date": "2026-12-21"
+          }
+        ],
+        "entry_url": "https://www.bilibili.com/opus/1284219037163716645",
+        "citation_url": "https://www.xiaoheihe.cn/app/bbs/link/200452139",
+        "id": "bili-opus-3369150-1284219037163716645",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，AI 汉化早期测试版",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-12-21",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-12-21",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1284219037163716645",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "下载「汉化包」，先备份游戏根目录的 data.win，再替换同名文件。作者为中文重排了界面，文字溢出、漏译和原版存档兼容性仍在测试。文中另附的试玩视频仅作游戏介绍。",
+    "checked": "2026-12-22",
+    "published": "2026-12-21",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1284219037163716645",
+        "label": "B 站",
+        "title": "关于Destiny Spire的AI汉化（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-12-21"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/200452139",
+        "label": "小黑盒",
+        "title": "Destiny Spire的AI汉化测试版",
+        "by": "岳晨曦",
+        "link": "发布原帖",
+        "role": "发布",
+        "source_date": "2026-12-21"
+      }
+    ],
+    "thumbnail": "covers/steam-3369150.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/3369150/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-12-17",
+    "log_timezone": "UTC+8",
+    "log_title": "Free Update: New Game Modes!",
+    "log_version": null,
+    "log_same_day": true
+  },
+  {
     "id": "steam:2755260",
     "appid": 2755260,
     "title": "Dome RPG",
@@ -737,6 +837,106 @@
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/4220830/",
     "build_checked": "2026-12-20"
+  },
+  {
+    "id": "steam:3525870",
+    "appid": 3525870,
+    "title": "Silent Paradise Anthology",
+    "english": "Silent Paradise Anthology",
+    "year": 2026,
+    "aliases": [
+      "Silent Paradise Anthology"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3525870/",
+    "build_date": "2026-06-16",
+    "build_id": "23757473",
+    "release_date": "2026-05-13",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "玩家请选择「汉化包」，「工程包」供修改译文使用。作者在同一篇图文里写了四款游戏的全收集提示，想避开剧透可在下载说明处停下。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1280806891789746212",
+            "label": "B 站",
+            "title": "关于Silent Paradise Anthology的AI汉化的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-12-12"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/199186612",
+            "label": "小黑盒",
+            "title": "Silent Paradise Anthology的AI汉化",
+            "by": "岳晨曦",
+            "link": "发布原帖",
+            "role": "发布",
+            "source_date": "2026-12-12"
+          }
+        ],
+        "entry_url": "https://www.bilibili.com/opus/1280806891789746212",
+        "citation_url": "https://www.xiaoheihe.cn/app/bbs/link/199186612",
+        "id": "bili-opus-3525870-1280806891789746212",
+        "checked": "2026-12-22",
+        "scope": "Steam 合集，含四款游戏",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-12-12",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-12-12",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1280806891789746212",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "玩家请选择「汉化包」，「工程包」供修改译文使用。作者在同一篇图文里写了四款游戏的全收集提示，想避开剧透可在下载说明处停下。",
+    "checked": "2026-12-22",
+    "published": "2026-12-12",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1280806891789746212",
+        "label": "B 站",
+        "title": "关于Silent Paradise Anthology的AI汉化的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-12-12"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/199186612",
+        "label": "小黑盒",
+        "title": "Silent Paradise Anthology的AI汉化",
+        "by": "岳晨曦",
+        "link": "发布原帖",
+        "role": "发布",
+        "source_date": "2026-12-12"
+      }
+    ],
+    "thumbnail": "covers/steam-3525870.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/3525870/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-06-16",
+    "log_timezone": "UTC+8",
+    "log_title": "Small update",
+    "log_version": null,
+    "log_same_day": true
   },
   {
     "id": "steam:4924360",
@@ -3324,6 +3524,112 @@
     "name_basis": "参考译名",
     "changelog_url": "https://store.steampowered.com/news/app/4969200/",
     "build_checked": "2026-12-20"
+  },
+  {
+    "id": "steam:4084400",
+    "appid": 4084400,
+    "title": "星界王座2：凤凰纪元",
+    "english": "Astral Throne II: Age of the Phoenix",
+    "year": 2026,
+    "aliases": [
+      "Astral Throne II: Age of the Phoenix",
+      "星界王座2：凤凰纪元",
+      "Astral Throne 2",
+      "Astral Throne 2: Age of the Phoenix",
+      "Astral Throne II",
+      "星界王座Ⅱ：凤凰纪元",
+      "星界王座二代"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/4084400/",
+    "build_date": "2026-12-12",
+    "build_id": "27290025",
+    "release_date": "2026-11-27",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "此补丁只适用于二代。游戏在发帖后有过更新，请对照文件名里的游戏版本和 Build ID 选择「汉化包」。按作者说明，更新游戏前先卸载旧汉化，以免更新后无法通过卸载校验。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1276339597508345856",
+            "label": "B 站",
+            "title": "关于Astral Throne 2的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-11-30"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/198188182",
+            "label": "小黑盒",
+            "title": "做了这游戏的AI汉化补丁，感兴趣的自取",
+            "by": "岳晨曦",
+            "link": "发布原帖",
+            "role": "发布",
+            "source_date": "2026-11-30"
+          }
+        ],
+        "entry_url": "https://www.bilibili.com/opus/1276339597508345856",
+        "citation_url": "https://www.xiaoheihe.cn/app/bbs/link/198188182",
+        "id": "bili-opus-4084400-1276339597508345856",
+        "checked": "2026-12-22",
+        "scope": "Steam 二代，须按游戏版本和 Build ID 选包",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-11-30",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-11-30",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1276339597508345856",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "此补丁只适用于二代。游戏在发帖后有过更新，请对照文件名里的游戏版本和 Build ID 选择「汉化包」。按作者说明，更新游戏前先卸载旧汉化，以免更新后无法通过卸载校验。",
+    "checked": "2026-12-22",
+    "published": "2026-11-30",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1276339597508345856",
+        "label": "B 站",
+        "title": "关于Astral Throne 2的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-11-30"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/198188182",
+        "label": "小黑盒",
+        "title": "做了这游戏的AI汉化补丁，感兴趣的自取",
+        "by": "岳晨曦",
+        "link": "发布原帖",
+        "role": "发布",
+        "source_date": "2026-11-30"
+      }
+    ],
+    "thumbnail": "covers/steam-4084400.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "星界王座2：凤凰纪元",
+    "name_basis": "3DM 参考译名",
+    "changelog_url": "https://store.steampowered.com/news/app/4084400/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-12-12",
+    "log_timezone": "UTC+8",
+    "log_title": "Patch 1.1.1",
+    "log_version": "1.1.1",
+    "log_same_day": true
   },
   {
     "id": "steam:2104400",
@@ -14870,6 +15176,108 @@
     "name_basis": "汉化作者投稿或补丁用名",
     "changelog_url": "https://store.steampowered.com/news/app/2785110/",
     "build_checked": "2026-12-20"
+  },
+  {
+    "id": "steam:2603300",
+    "appid": 2603300,
+    "title": "钢铁之歌：伊伯利亚半岛",
+    "english": "Songs of Steel: Hispania",
+    "year": 2024,
+    "aliases": [
+      "Songs of Steel: Hispania",
+      "钢铁之歌：伊伯利亚半岛",
+      "钢铁之歌"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/2603300/",
+    "build_date": "2024-10-09",
+    "build_id": "15968580",
+    "release_date": "2024-07-12",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "作者说明译文已完成，发布时尚未做游戏测试。玩家请选「汉化包」，想润色译文再选「工程包」。更新消息见原文评论区。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1280067422989058083",
+            "label": "B 站",
+            "title": "关于Songs of Steel: Hispania的AI汉化（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-12-10"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/199009815",
+            "label": "小黑盒",
+            "title": "做了这游戏的AI汉化，需要的可以自取",
+            "by": "岳晨曦",
+            "link": "发布原帖",
+            "role": "发布",
+            "source_date": "2026-12-10"
+          }
+        ],
+        "entry_url": "https://www.bilibili.com/opus/1280067422989058083",
+        "citation_url": "https://www.xiaoheihe.cn/app/bbs/link/199009815",
+        "id": "bili-opus-2603300-1280067422989058083",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，AI 汉化测试版",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-12-10",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-12-10",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1280067422989058083",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "作者说明译文已完成，发布时尚未做游戏测试。玩家请选「汉化包」，想润色译文再选「工程包」。更新消息见原文评论区。",
+    "checked": "2026-12-22",
+    "published": "2026-12-10",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1280067422989058083",
+        "label": "B 站",
+        "title": "关于Songs of Steel: Hispania的AI汉化（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-12-10"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/199009815",
+        "label": "小黑盒",
+        "title": "做了这游戏的AI汉化，需要的可以自取",
+        "by": "岳晨曦",
+        "link": "发布原帖",
+        "role": "发布",
+        "source_date": "2026-12-10"
+      }
+    ],
+    "thumbnail": "covers/steam-2603300.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "钢铁之歌：伊伯利亚半岛",
+    "name_basis": "3DM 参考译名",
+    "changelog_url": "https://store.steampowered.com/news/app/2603300/",
+    "build_checked": "2026-12-22",
+    "log_date": "2024-10-09",
+    "log_timezone": "UTC+8",
+    "log_title": "Songs of Steel: Hispania v1.1 is here!",
+    "log_version": "1.1",
+    "log_same_day": true
   },
   {
     "id": "steam:1155650",
