@@ -689,6 +689,83 @@
     "timing_label": "游戏更新较晚"
   },
   {
+    "id": "steam:4402650",
+    "appid": 4402650,
+    "title": "METRO QUESTER",
+    "english": "METRO QUESTER",
+    "year": 2026,
+    "aliases": [
+      "METRO QUESTER",
+      "QUESTER"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/4402650/",
+    "build_date": "2026-03-24",
+    "build_id": "22476552",
+    "release_date": "2026-04-24",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "安装后选英文。11 月 4 日补译了开门提示，部分文字改用中文字体。作者尝试修复 4 个 Steam 成就，效果尚未实测，并提醒该版在日文模式下无法触发这 4 个成就。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1265960336555507715",
+            "label": "B 站",
+            "title": "关于METRO QUESTER的AI汉化工程的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-11-02"
+          }
+        ],
+        "linked_review": true,
+        "id": "bili-opus-4402650-1265960336555507715",
+        "checked": "2026-12-22",
+        "scope": "PC Steam 版《METRO QUESTER》",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-11-02",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": "2026-11-04",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2026-11-02",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1265960336555507715",
+        "version_checked": "2026-12-22",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "安装后选英文。11 月 4 日补译了开门提示，部分文字改用中文字体。作者尝试修复 4 个 Steam 成就，效果尚未实测，并提醒该版在日文模式下无法触发这 4 个成就。",
+    "checked": "2026-12-22",
+    "published": "2026-11-02",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1265960336555507715",
+        "label": "B 站",
+        "title": "关于METRO QUESTER的AI汉化工程的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-11-02"
+      }
+    ],
+    "thumbnail": "covers/steam-4402650.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/4402650/",
+    "build_checked": "2026-12-22"
+  },
+  {
     "id": "steam:3213800",
     "appid": 3213800,
     "title": "MultiEnding Heroes",
@@ -3551,7 +3628,7 @@
         "name": "AI 汉化测试版",
         "kind": "本体汉化",
         "status": "民间汉化",
-        "note": "此补丁只适用于二代。游戏在发帖后有过更新，请对照文件名里的游戏版本和 Build ID 选择「汉化包」。按作者说明，更新游戏前先卸载旧汉化，以免更新后无法通过卸载校验。",
+        "note": "作者在评论中依次发布了 1.0.4、1.1.0 和 1.1.1 的适配。按文件名里的游戏版本和 Build ID 选包。更新游戏前先卸载旧汉化，以免更新后无法通过卸载校验。",
         "author": "策划从未入职",
         "sources": [
           {
@@ -3577,24 +3654,25 @@
         "citation_url": "https://www.xiaoheihe.cn/app/bbs/link/198188182",
         "id": "bili-opus-4084400-1276339597508345856",
         "checked": "2026-12-22",
-        "scope": "Steam 二代，须按游戏版本和 Build ID 选包",
+        "scope": "Steam 二代，作者已适配游戏 1.1.1",
         "credit": "策划从未入职",
         "source_review": "作者原帖",
         "published": "2026-11-30",
         "date_type": "原帖发布",
         "section": "民间汉化",
-        "patch_date": null,
-        "patch_date_type": null,
+        "target_version": "1.1.1",
+        "patch_date": "2026-12-13",
+        "patch_date_type": "补丁更新",
         "reference_date": "2026-11-30",
         "reference_type": "原帖发布",
         "date_url": "https://www.bilibili.com/opus/1276339597508345856",
         "version_checked": "2026-12-22",
-        "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
       }
     ],
     "status": "民间汉化",
-    "note": "此补丁只适用于二代。游戏在发帖后有过更新，请对照文件名里的游戏版本和 Build ID 选择「汉化包」。按作者说明，更新游戏前先卸载旧汉化，以免更新后无法通过卸载校验。",
+    "note": "作者在评论中依次发布了 1.0.4、1.1.0 和 1.1.1 的适配。按文件名里的游戏版本和 Build ID 选包。更新游戏前先卸载旧汉化，以免更新后无法通过卸载校验。",
     "checked": "2026-12-22",
     "published": "2026-11-30",
     "author": "策划从未入职",
@@ -4981,6 +5059,89 @@
     "build_checked": "2026-12-19"
   },
   {
+    "id": "steam:3080560",
+    "appid": 3080560,
+    "title": "石墨物语",
+    "english": "Graphite",
+    "year": 2026,
+    "aliases": [
+      "Graphite",
+      "石墨物语",
+      "石墨物语（Graphite）"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3080560/",
+    "build_date": "2026-08-24",
+    "build_id": "24895359",
+    "release_date": "2026-07-27",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "游玩选「汉化包」。原帖也提供了修改译文用的工程包，作者仍在收集问题反馈。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1258141438844076036",
+            "label": "B 站",
+            "title": "关于Graphite AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-12"
+          }
+        ],
+        "linked_review": true,
+        "id": "bili-opus-3080560-1258141438844076036",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，测试中",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-12",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-10-12",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1258141438844076036",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "游玩选「汉化包」。原帖也提供了修改译文用的工程包，作者仍在收集问题反馈。",
+    "checked": "2026-12-22",
+    "published": "2026-10-12",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1258141438844076036",
+        "label": "B 站",
+        "title": "关于Graphite AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-12"
+      }
+    ],
+    "thumbnail": "covers/steam-3080560.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "石墨物语",
+    "name_basis": "小黑盒中文名",
+    "changelog_url": "https://store.steampowered.com/news/app/3080560/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-08-24",
+    "log_timezone": "UTC+8",
+    "log_title": "Small features and bugfixing",
+    "log_version": null,
+    "log_same_day": true
+  },
+  {
     "id": "steam:4163520",
     "appid": 4163520,
     "title": "美人鱼是海鲜",
@@ -6200,6 +6361,84 @@
     "build_checked": "2026-12-20"
   },
   {
+    "id": "steam:3068670",
+    "appid": 3068670,
+    "title": "Anode Heart: Layer Null",
+    "english": "Anode Heart: Layer Null",
+    "year": 2025,
+    "aliases": [
+      "Anode Heart: Layer Null",
+      "Layer Null",
+      "阳极之心 Layer Null"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3068670/",
+    "build_date": "2026-07-28",
+    "build_id": "24419262",
+    "release_date": "2025-11-20",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "此包只适用于 Layer Null。原帖 10 月 17 日更新，统一了对话和图鉴里的卡牌译名。初始卡组名只改了显示，请勿手动改成中文。联网对战未经测试。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1258985812233551877",
+            "label": "B 站",
+            "title": "关于Anode Heart：Layer Null的AI汉化工程（测试版）",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-14"
+          }
+        ],
+        "linked_review": true,
+        "id": "bili-opus-3068670-1258985812233551877",
+        "checked": "2026-12-22",
+        "scope": "Steam 卡牌作《Anode Heart: Layer Null》",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-14",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": "2026-10-17",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2026-10-14",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1258985812233551877",
+        "version_checked": "2026-12-22",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "此包只适用于 Layer Null。原帖 10 月 17 日更新，统一了对话和图鉴里的卡牌译名。初始卡组名只改了显示，请勿手动改成中文。联网对战未经测试。",
+    "checked": "2026-12-22",
+    "published": "2026-10-14",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1258985812233551877",
+        "label": "B 站",
+        "title": "关于Anode Heart：Layer Null的AI汉化工程（测试版）",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-14"
+      }
+    ],
+    "thumbnail": "covers/steam-3068670.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/3068670/",
+    "build_checked": "2026-12-22"
+  },
+  {
     "id": "steam:3223390",
     "appid": 3223390,
     "title": "BLACKSHARD",
@@ -6596,6 +6835,86 @@
     "build_checked": "2026-12-21"
   },
   {
+    "id": "steam:3841340",
+    "appid": 3841340,
+    "title": "Petmancer",
+    "english": "Petmancer",
+    "year": 2025,
+    "aliases": [
+      "Petmancer"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3841340/",
+    "build_date": "2025-12-19",
+    "build_id": "21252095",
+    "release_date": "2025-11-14",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "游玩选「汉化包」。新法术的随机名称在获取前会显示为大写字母，拿到法术后显示中文。想修改译文再取「工程包」，需要直接编辑 JSONL 文本。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1272659609418465331",
+            "label": "B 站",
+            "title": "关于Petmancer的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-11-20"
+          }
+        ],
+        "id": "bili-opus-3841340-1272659609418465331",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，作者称翻译已基本完成",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-11-20",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-11-20",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1272659609418465331",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "游玩选「汉化包」。新法术的随机名称在获取前会显示为大写字母，拿到法术后显示中文。想修改译文再取「工程包」，需要直接编辑 JSONL 文本。",
+    "checked": "2026-12-22",
+    "published": "2026-11-20",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1272659609418465331",
+        "label": "B 站",
+        "title": "关于Petmancer的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-11-20"
+      }
+    ],
+    "thumbnail": "covers/steam-3841340.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/3841340/",
+    "build_checked": "2026-12-22",
+    "log_date": "2025-12-19",
+    "log_timezone": "UTC+8",
+    "log_title": "Frostlight Festival",
+    "log_version": null,
+    "log_same_day": true
+  },
+  {
     "id": "steam:2912770",
     "appid": 2912770,
     "title": "Silver Daze",
@@ -6855,6 +7174,91 @@
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/2643830/",
     "build_checked": "2026-12-21"
+  },
+  {
+    "id": "steam:1822060",
+    "appid": 1822060,
+    "title": "Those Who Rule",
+    "english": "Those Who Rule",
+    "year": 2025,
+    "aliases": [
+      "Thoes Who Rule",
+      "Those Who Rule"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1822060/",
+    "build_date": "2026-04-17",
+    "build_id": "22834257",
+    "release_date": "2025-01-27",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化 v2",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "选作者制作的 v2 版。10 月 24 日补译了战斗胜败条件中的人名和金币类道具名。使用过旧版的玩家，请先备份存档，再按原帖说明处理存档中的中文。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1220366643132104710",
+            "label": "B 站",
+            "title": "关于Thoes Who Rule汉化、攻略、修改（CT表）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-07-02"
+          }
+        ],
+        "linked_review": true,
+        "id": "bili-opus-1822060-1220366643132104710",
+        "checked": "2026-12-22",
+        "scope": "原帖第 3 项，游戏 v1.4.3，Build 22834257",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-07-02",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "target_version": "v1.4.3",
+        "target_build": "22834257",
+        "build_match": true,
+        "patch_date": "2026-10-24",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2026-07-02",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1220366643132104710",
+        "version_checked": "2026-12-22",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "选作者制作的 v2 版。10 月 24 日补译了战斗胜败条件中的人名和金币类道具名。使用过旧版的玩家，请先备份存档，再按原帖说明处理存档中的中文。",
+    "checked": "2026-12-22",
+    "published": "2026-07-02",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1220366643132104710",
+        "label": "B 站",
+        "title": "关于Thoes Who Rule汉化、攻略、修改（CT表）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-07-02"
+      }
+    ],
+    "thumbnail": "covers/steam-1822060.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/1822060/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-04-14",
+    "log_timezone": "UTC+8",
+    "log_title": "Patch (v1.4.3): Small Bug Fixes, and A Big Thank You",
+    "log_version": "1.4.3",
+    "log_same_day": false
   },
   {
     "id": "steam:4006140",
@@ -11716,6 +12120,166 @@
     "timing_label": "仅有资料日期"
   },
   {
+    "id": "steam:1982940",
+    "appid": 1982940,
+    "title": "HeistGeist",
+    "english": "HeistGeist",
+    "year": 2024,
+    "aliases": [
+      "HeistGeist"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1982940/",
+    "build_date": "2026-01-20",
+    "build_id": "21570156",
+    "release_date": "2024-11-11",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "只想玩中文版，下载「汉化包」即可。「工程包」留给想修改译文的玩家。作者仍在收集测试反馈。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1275305962082664496",
+            "label": "B 站",
+            "title": "关于HeistGeist的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-11-27"
+          }
+        ],
+        "id": "bili-opus-1982940-1275305962082664496",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，测试中",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-11-27",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-11-27",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1275305962082664496",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "只想玩中文版，下载「汉化包」即可。「工程包」留给想修改译文的玩家。作者仍在收集测试反馈。",
+    "checked": "2026-12-22",
+    "published": "2026-11-27",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1275305962082664496",
+        "label": "B 站",
+        "title": "关于HeistGeist的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-11-27"
+      }
+    ],
+    "thumbnail": "covers/steam-1982940.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/1982940/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-01-20",
+    "log_timezone": "UTC+8",
+    "log_title": "Patch 1.5.0",
+    "log_version": "1.5.0",
+    "log_same_day": true
+  },
+  {
+    "id": "steam:2087460",
+    "appid": 2087460,
+    "title": "Ruff Ghanor",
+    "english": "Ruff Ghanor",
+    "year": 2024,
+    "aliases": [
+      "Ruff Ghanor"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/2087460/",
+    "build_date": "2024-12-04",
+    "build_id": "16628167",
+    "release_date": "2024-02-22",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "游玩选「汉化包」。10 月 27 日更新去掉了重复字体文件，下载包更小。作者建议使用全屏，并把帧率设为无限制。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1260837600239812609",
+            "label": "B 站",
+            "title": "关于Ruff Ghanor的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-19"
+          }
+        ],
+        "id": "bili-opus-2087460-1260837600239812609",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，测试中",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-19",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": "2026-10-27",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2026-10-19",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1260837600239812609",
+        "version_checked": "2026-12-22",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "游玩选「汉化包」。10 月 27 日更新去掉了重复字体文件，下载包更小。作者建议使用全屏，并把帧率设为无限制。",
+    "checked": "2026-12-22",
+    "published": "2026-10-19",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1260837600239812609",
+        "label": "B 站",
+        "title": "关于Ruff Ghanor的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-19"
+      }
+    ],
+    "thumbnail": "covers/steam-2087460.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/2087460/",
+    "build_checked": "2026-12-22",
+    "log_date": "2024-12-04",
+    "log_timezone": "UTC+8",
+    "log_title": "Localization: Japanese Fix",
+    "log_version": null,
+    "log_same_day": true
+  },
+  {
     "id": "steam:1069160",
     "appid": 1069160,
     "title": "SKALD：攻打黑修院",
@@ -11855,6 +12419,86 @@
     "build_checked": "2026-12-20"
   },
   {
+    "id": "steam:1824040",
+    "appid": 1824040,
+    "title": "Star Shift Rebellion",
+    "english": "Star Shift Rebellion",
+    "year": 2024,
+    "aliases": [
+      "Star Shift Rebellion"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1824040/",
+    "build_date": "2025-09-29",
+    "build_id": "20163196",
+    "release_date": "2024-02-10",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "下载「汉化包」即可。作者尚未测试与 MTool 同时使用的情况。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1263788169759817749",
+            "label": "B 站",
+            "title": "关于Star Shift Rebellion的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-27"
+          }
+        ],
+        "id": "bili-opus-1824040-1263788169759817749",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，测试中",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-27",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-10-27",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1263788169759817749",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "下载「汉化包」即可。作者尚未测试与 MTool 同时使用的情况。",
+    "checked": "2026-12-22",
+    "published": "2026-10-27",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1263788169759817749",
+        "label": "B 站",
+        "title": "关于Star Shift Rebellion的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-27"
+      }
+    ],
+    "thumbnail": "covers/steam-1824040.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/1824040/",
+    "build_checked": "2026-12-22",
+    "log_date": "2025-09-29",
+    "log_timezone": "UTC+8",
+    "log_title": "Quality Of Life Update!",
+    "log_version": null,
+    "log_same_day": true
+  },
+  {
     "id": "steam:1034140",
     "appid": 1034140,
     "title": "Subverse",
@@ -11928,6 +12572,86 @@
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/1034140/",
     "build_checked": "2026-12-21"
+  },
+  {
+    "id": "steam:1938720",
+    "appid": 1938720,
+    "title": "The Elliot Brown Case",
+    "english": "The Elliot Brown Case",
+    "year": 2024,
+    "aliases": [
+      "The Elliot Brown Case"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1938720/",
+    "build_date": "2026-08-06",
+    "build_id": "24579422",
+    "release_date": "2024-04-15",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化与错误修复",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "本体选「汉化包」，内含事件发牌和档案袋显示等修复。《花斑带》模组译文另取。bug_fixed 只给英文原版修复问题。卸载汉化后，便签里的中文可能显示成方框。作者已通关，暂无主动维护计划。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1274476595331989680",
+            "label": "B 站",
+            "title": "关于The Elliot Brown Case的AI汉化、BUG修复、模组汉化的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-11-25"
+          }
+        ],
+        "id": "bili-opus-1938720-1274476595331989680",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，另附《花斑带》模组汉化",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-11-25",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-11-25",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1274476595331989680",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "本体选「汉化包」，内含事件发牌和档案袋显示等修复。《花斑带》模组译文另取。bug_fixed 只给英文原版修复问题。卸载汉化后，便签里的中文可能显示成方框。作者已通关，暂无主动维护计划。",
+    "checked": "2026-12-22",
+    "published": "2026-11-25",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1274476595331989680",
+        "label": "B 站",
+        "title": "关于The Elliot Brown Case的AI汉化、BUG修复、模组汉化的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-11-25"
+      }
+    ],
+    "thumbnail": "covers/steam-1938720.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/1938720/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-08-06",
+    "log_timezone": "UTC+8",
+    "log_title": "Minor Patch 1",
+    "log_version": null,
+    "log_same_day": true
   },
   {
     "id": "steam:1260820",
@@ -18568,6 +19292,126 @@
     "timing_label": "汉化更新较晚"
   },
   {
+    "id": "steam:1592750",
+    "appid": 1592750,
+    "title": "阳极之心",
+    "english": "Anode Heart",
+    "year": 2023,
+    "aliases": [
+      "Anode Heart",
+      "阳极之心"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1592750/",
+    "build_date": "2025-12-07",
+    "build_id": "21083622",
+    "release_date": "2023-11-17",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "建议选支持三种语言的新版，切换语言后重启游戏。11 月 29 日修复了获取新物品时可能发生的异常。旧版会替换英文，两版都可能在存档里留下中文名，请先备份。原帖另附技能和道具图鉴。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1257862914494169096",
+            "label": "B 站",
+            "title": "关于Anode Heart AI汉化工程（测试版）和部分攻略的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-11"
+          }
+        ],
+        "linked_review": true,
+        "id": "bili-opus-1592750-1257862914494169096",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，支持三种语言切换",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-11",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": "2026-11-29",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2026-10-11",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1257862914494169096",
+        "version_checked": "2026-12-22",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      },
+      {
+        "name": "AI 简体中文补丁 v1.0.7",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "此版另有自定义经验倍率功能。视频简介把简体中文补丁和精灵图鉴分成两个下载入口，玩游戏取补丁即可。图鉴列有获得方式、种族和特性，部分贴图颜色仍需修正。",
+        "author": "a1755465053",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/video/BV1dMs568EHn/",
+            "label": "B 站",
+            "title": "Anode Heart 阳极之心 AI汉化补丁+自定义经验倍率补丁+图鉴",
+            "by": "a1755465053",
+            "link": "视频简介",
+            "role": "投稿",
+            "source_date": "2026-11-14"
+          }
+        ],
+        "id": "bili-video-1592750-BV1dMs568EHn",
+        "checked": "2026-12-22",
+        "scope": "本体汉化，附自定义经验倍率和精灵图鉴",
+        "credit": "a1755465053",
+        "source_review": "作者视频简介",
+        "published": "2026-11-14",
+        "date_type": "视频发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-11-14",
+        "reference_type": "视频发布",
+        "date_url": "https://www.bilibili.com/video/BV1dMs568EHn/",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "建议选支持三种语言的新版，切换语言后重启游戏。11 月 29 日修复了获取新物品时可能发生的异常。旧版会替换英文，两版都可能在存档里留下中文名，请先备份。原帖另附技能和道具图鉴。",
+    "checked": "2026-12-22",
+    "published": "2026-10-11",
+    "author": "策划从未入职、a1755465053",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1257862914494169096",
+        "label": "B 站",
+        "title": "关于Anode Heart AI汉化工程（测试版）和部分攻略的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-11"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1dMs568EHn/",
+        "label": "B 站",
+        "title": "Anode Heart 阳极之心 AI汉化补丁+自定义经验倍率补丁+图鉴",
+        "by": "a1755465053",
+        "link": "视频简介",
+        "role": "投稿",
+        "source_date": "2026-11-14"
+      }
+    ],
+    "thumbnail": "covers/steam-1592750.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "阳极之心",
+    "name_basis": "发布者参考译名",
+    "changelog_url": "https://store.steampowered.com/news/app/1592750/",
+    "build_checked": "2026-12-22"
+  },
+  {
     "id": "steam:2535670",
     "appid": 2535670,
     "title": "青蛙历险记",
@@ -21999,6 +22843,86 @@
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/1749350/",
     "build_checked": "2026-12-20"
+  },
+  {
+    "id": "steam:1252210",
+    "appid": 1252210,
+    "title": "Guile & Glory: Firstborn",
+    "english": "Guile & Glory: Firstborn",
+    "year": 2021,
+    "aliases": [
+      "Guile & Glory: Firstborn"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1252210/",
+    "build_date": "2021-10-29",
+    "build_id": "7626034",
+    "release_date": "2021-10-08",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "玩家用「汉化包」，修改译文用「工程包」。作者计划另发工程源码，现有补丁可从原帖获取。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1261577648894640137",
+            "label": "B 站",
+            "title": "关于Guile & Glory: Firstborn的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-21"
+          }
+        ],
+        "id": "bili-opus-1252210-1261577648894640137",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，测试中",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-21",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-10-21",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1261577648894640137",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "玩家用「汉化包」，修改译文用「工程包」。作者计划另发工程源码，现有补丁可从原帖获取。",
+    "checked": "2026-12-22",
+    "published": "2026-10-21",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1261577648894640137",
+        "label": "B 站",
+        "title": "关于Guile & Glory: Firstborn的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-21"
+      }
+    ],
+    "thumbnail": "covers/steam-1252210.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/1252210/",
+    "build_checked": "2026-12-22",
+    "log_date": "2021-10-30",
+    "log_timezone": "UTC+8",
+    "log_title": "Guile & Glory: Firstborn Version 1.051 - Patch Notes",
+    "log_version": "1.051",
+    "log_same_day": false
   },
   {
     "id": "steam:1712390",
@@ -33526,6 +34450,89 @@
     "timing_label": "汉化更新较晚"
   },
   {
+    "id": "steam:296970",
+    "appid": 296970,
+    "title": "著名探险家：国际协会",
+    "english": "Renowned Explorers: International Society",
+    "year": 2015,
+    "aliases": [
+      "Renowned Explorers: International Society",
+      "著名探险家：国际协会",
+      "著名探险家",
+      "Renowned Explorers"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/296970/",
+    "build_date": "2021-04-23",
+    "build_id": "6570539",
+    "release_date": "2015-09-02",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化测试版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "作者使用含全部玩法 DLC 的版本制作，不含美术集和音乐集也可以。11 月 7 日调整了难度选择、宝藏奖励和敌人介绍中的文字排版。联网功能未经测试，建议先离线游玩。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1267521050379288584",
+            "label": "B 站",
+            "title": "关于Renowned Explorers（著名探险家：国际协会）的AI汉化工程（测试版）的一些事",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-11-06"
+          }
+        ],
+        "id": "bili-opus-296970-1267521050379288584",
+        "checked": "2026-12-22",
+        "scope": "Steam 版，缺少 DLC 时兼容性待核",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-11-06",
+        "date_type": "原帖发布",
+        "section": "民间汉化",
+        "patch_date": "2026-11-07",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2026-11-06",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1267521050379288584",
+        "version_checked": "2026-12-22",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "作者使用含全部玩法 DLC 的版本制作，不含美术集和音乐集也可以。11 月 7 日调整了难度选择、宝藏奖励和敌人介绍中的文字排版。联网功能未经测试，建议先离线游玩。",
+    "checked": "2026-12-22",
+    "published": "2026-11-06",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1267521050379288584",
+        "label": "B 站",
+        "title": "关于Renowned Explorers（著名探险家：国际协会）的AI汉化工程（测试版）的一些事",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-11-06"
+      }
+    ],
+    "thumbnail": "covers/steam-296970.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "著名探险家：国际协会",
+    "name_basis": "发布者参考译名",
+    "changelog_url": "https://store.steampowered.com/news/app/296970/",
+    "build_checked": "2026-12-22",
+    "log_date": "2021-04-23",
+    "log_timezone": "UTC+8",
+    "log_title": "Patch notes for build 525 on April 23rd, 2021",
+    "log_version": "build 525",
+    "log_same_day": true
+  },
+  {
     "id": "steam:275200",
     "appid": 275200,
     "title": "西部正义：双管猎枪",
@@ -36831,6 +37838,82 @@
     "build_checked": "2026-12-20"
   },
   {
+    "id": "steam:3388410",
+    "appid": 3388410,
+    "title": "怪物王国：噬罪者",
+    "english": "Monster Crown: Sin Eater",
+    "year": 2026,
+    "aliases": [
+      "Monster Crown: Sin Eater",
+      "怪物王国：噬罪者"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3388410/",
+    "build_date": "2026-12-06",
+    "build_id": "27169413",
+    "release_date": "2026-04-30",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化补丁",
+        "kind": "本体汉化",
+        "status": "局部或旧版",
+        "note": "作者说明将补丁解压至游戏根目录，测试约半小时，少量文字显示不全。Steam 在视频发布后有过更新，建议先备份游戏文件。",
+        "author": "a1755465053",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/video/BV1B7b462ERg/",
+            "label": "B 站",
+            "title": "AI汉化补丁 Monster Crown: Sin Eater 怪物王国：噬罪者",
+            "by": "a1755465053",
+            "link": "视频简介",
+            "role": "投稿",
+            "source_date": "2026-09-06"
+          }
+        ],
+        "id": "bili-video-3388410-BV1B7b462ERg",
+        "checked": "2026-12-22",
+        "scope": "《Monster Crown: Sin Eater》电脑版，新构建兼容性待核",
+        "credit": "a1755465053",
+        "source_review": "作者视频简介",
+        "published": "2026-09-06",
+        "date_type": "视频发布",
+        "section": "局部或旧版",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-09-06",
+        "reference_type": "视频发布",
+        "date_url": "https://www.bilibili.com/video/BV1B7b462ERg/",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "局部或旧版",
+    "note": "作者说明将补丁解压至游戏根目录，测试约半小时，少量文字显示不全。Steam 在视频发布后有过更新，建议先备份游戏文件。",
+    "checked": "2026-12-22",
+    "published": "2026-09-06",
+    "author": "a1755465053",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/video/BV1B7b462ERg/",
+        "label": "B 站",
+        "title": "AI汉化补丁 Monster Crown: Sin Eater 怪物王国：噬罪者",
+        "by": "a1755465053",
+        "link": "视频简介",
+        "role": "投稿",
+        "source_date": "2026-09-06"
+      }
+    ],
+    "thumbnail": "covers/steam-3388410.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "怪物王国：噬罪者",
+    "name_basis": "发布者参考译名",
+    "changelog_url": "https://store.steampowered.com/news/app/3388410/",
+    "build_checked": "2026-12-22"
+  },
+  {
     "id": "steam:2767530",
     "appid": 2767530,
     "title": "恶孽源种",
@@ -37720,6 +38803,86 @@
     "log_timezone": "UTC+8",
     "log_title": "1.0.3c",
     "log_version": "1.0.3c",
+    "log_same_day": true
+  },
+  {
+    "id": "steam:3860590",
+    "appid": 3860590,
+    "title": "Barrel Roll",
+    "english": "Barrel Roll",
+    "year": 2025,
+    "aliases": [
+      "Barrel Roll"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3860590/",
+    "build_date": "2026-03-11",
+    "build_id": "22285301",
+    "release_date": "2025-10-23",
+    "official": "",
+    "projects": [
+      {
+        "name": "AI 汉化",
+        "kind": "本体汉化",
+        "status": "局部或旧版",
+        "note": "作者估计完成度约 85%，包内说明列有漏译和显示限制。游玩选「汉化包」，想润色或制作图片再选「工程包」。",
+        "author": "策划从未入职",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/opus/1264520526084177920",
+            "label": "B 站",
+            "title": "关于Barrel Roll的AI汉化工程",
+            "by": "策划从未入职",
+            "link": "汉化包说明",
+            "role": "发布",
+            "source_date": "2026-10-29"
+          }
+        ],
+        "id": "bili-opus-3860590-1264520526084177920",
+        "checked": "2026-12-22",
+        "scope": "Steam 本体，作者估计已完成约 85%",
+        "credit": "策划从未入职",
+        "source_review": "作者原帖",
+        "published": "2026-10-29",
+        "date_type": "原帖发布",
+        "section": "局部或旧版",
+        "patch_date": null,
+        "patch_date_type": null,
+        "reference_date": "2026-10-29",
+        "reference_type": "原帖发布",
+        "date_url": "https://www.bilibili.com/opus/1264520526084177920",
+        "version_checked": "2026-12-22",
+        "timing": "reference",
+        "timing_label": "仅有资料日期"
+      }
+    ],
+    "status": "局部或旧版",
+    "note": "作者估计完成度约 85%，包内说明列有漏译和显示限制。游玩选「汉化包」，想润色或制作图片再选「工程包」。",
+    "checked": "2026-12-22",
+    "published": "2026-10-29",
+    "author": "策划从未入职",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/opus/1264520526084177920",
+        "label": "B 站",
+        "title": "关于Barrel Roll的AI汉化工程",
+        "by": "策划从未入职",
+        "link": "汉化包说明",
+        "role": "发布",
+        "source_date": "2026-10-29"
+      }
+    ],
+    "thumbnail": "covers/steam-3860590.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "",
+    "name_basis": "中文名待核",
+    "changelog_url": "https://store.steampowered.com/news/app/3860590/",
+    "build_checked": "2026-12-22",
+    "log_date": "2026-03-11",
+    "log_timezone": "UTC+8",
+    "log_title": "New Language v1.1",
+    "log_version": "1.1",
     "log_same_day": true
   },
   {
