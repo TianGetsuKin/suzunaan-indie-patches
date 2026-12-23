@@ -48,7 +48,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-08-13",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -1063,7 +1063,7 @@
         "credit": "我的无神论",
         "source_review": "已核视频和作者留言，未进群或试装",
         "published": "2026-09-17",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -1168,7 +1168,8 @@
         "date_url": "https://www.bilibili.com/video/BV1Fmaa6VEqg/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -1784,7 +1785,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-08-16",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -1878,7 +1879,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-03-06",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -1972,7 +1973,7 @@
         "credit": "我的无神论",
         "source_review": "视频作者在评论中给出补丁下载入口",
         "published": "2026-09-23",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -2359,12 +2360,6 @@
             "link": "社区列表"
           },
           {
-            "url": "https://steamraw.com/app/2057760/esoteric-ebb/",
-            "label": "SteamRaw",
-            "title": "默认分支 Build 22657387",
-            "link": "项目页"
-          },
-          {
             "url": "https://www.bilibili.com/opus/1186285317391384597",
             "label": "B 站",
             "title": "tt_君转载线索",
@@ -2419,12 +2414,6 @@
         "label": "Steam 社区",
         "title": "Steam 开发者本地化测试公告",
         "link": "社区列表"
-      },
-      {
-        "url": "https://steamraw.com/app/2057760/esoteric-ebb/",
-        "label": "SteamRaw",
-        "title": "默认分支 Build 22657387",
-        "link": "项目页"
       },
       {
         "url": "https://www.bilibili.com/opus/1186285317391384597",
@@ -2665,7 +2654,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-10-28",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -2674,7 +2663,8 @@
         "date_url": "https://www.bilibili.com/video/BV1m8sX6fEDJ/#reply322188231232",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -2914,7 +2904,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-12-14",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -3084,7 +3074,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-07-15",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -3297,7 +3287,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-08-09",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -3566,7 +3556,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/c68072630ff0",
         "version_checked": "2026-12-20",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -4534,7 +4525,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-09-19",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -4763,7 +4754,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-08-01",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -5275,7 +5266,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/6aad7272615d",
         "version_checked": "2026-12-20",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -5805,7 +5797,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-08-05",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -5899,7 +5891,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-07-27",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -6069,7 +6061,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-12-05",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -7046,7 +7038,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "同一作者及投稿下的文件留言与后续汉化修复说明，未试装",
         "published": "2026-02-16",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -8933,7 +8925,8 @@
         "date_url": "https://www.bilibili.com/video/BV1ppHG6aEfC/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -9018,7 +9011,8 @@
         "date_url": "https://www.bilibili.com/video/BV1YVpw6QEFV/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -9429,7 +9423,8 @@
         "date_url": "https://www.bilibili.com/video/BV12akXzJEBh/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -9940,7 +9935,7 @@
         "credit": "我的无神论",
         "source_review": "视频作者在评论中列出补丁安装文件和发布入口",
         "published": "2026-10-11",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -9949,7 +9944,8 @@
         "date_url": "https://www.bilibili.com/video/BV1rfp56BEzQ/#reply320347813504",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -10110,7 +10106,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "标题或简介明确发布补丁，作者同日留有唯一分享。未下载或试装。",
         "published": "2026-02-05",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -10484,7 +10480,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "标题或简介明确发布补丁，作者同日留有唯一分享。未下载或试装。",
         "published": "2025-11-21",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -11053,7 +11049,7 @@
         "credit": "我的无神论（发布）",
         "source_review": "汉化投稿和同一账号在评论中给出的下载链接，未查看文件内容",
         "published": "2026-08-25",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -11300,7 +11296,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-08-19",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -11365,7 +11361,9 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3599597769",
         "label": "Steam 社区",
         "title": "汉化发布或项目说明",
-        "link": "汉化指南"
+        "by": "彼方等",
+        "role": "署名",
+        "link": "指南"
       },
       {
         "url": "https://store.steampowered.com/news/app/2882080/view/1790214123154629",
@@ -15780,7 +15778,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-09-12",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -16141,7 +16139,8 @@
     "date_url": "https://github.com/game-zh-tw/PathofAchra-zh-TW/releases",
     "version_checked": "2026-12-21",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
   },
   {
     "id": "steam:2549780",
@@ -16694,50 +16693,6 @@
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/2309800/",
     "build_checked": "2026-12-20"
-  },
-  {
-    "id": "steam:1564790",
-    "appid": 1564790,
-    "title": "Submachine: Legacy",
-    "english": "Submachine: Legacy",
-    "aliases": [
-      "Submachine: Legacy"
-    ],
-    "year": 2023,
-    "status": "民间汉化",
-    "checked": "2026-12-20",
-    "published": null,
-    "build_date": "2024-11-14",
-    "author": null,
-    "note": "Steam 社区指南提供《Submachine: Legacy》汉化说明。",
-    "sources": [
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3562985937",
-        "label": "Steam 社区",
-        "title": "Steam 社区指南",
-        "link": "汉化指南"
-      }
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/1564790/",
-    "thumbnail": "covers/steam-1564790.jpg",
-    "thumbnail_width": 460,
-    "thumbnail_height": 215,
-    "chinese": "",
-    "name_basis": "中文名待核",
-    "build_id": "16403653",
-    "scope": "Legacy 版",
-    "section": "民间汉化",
-    "credit": "",
-    "changelog_url": "https://store.steampowered.com/news/app/1564790/",
-    "build_checked": "2026-12-20",
-    "release_date": "2023-10-13",
-    "patch_date": null,
-    "patch_date_type": null,
-    "reference_date": null,
-    "reference_type": null,
-    "timing": "incomplete",
-    "timing_label": "日期不足"
   },
   {
     "id": "steam:2231890",
@@ -17393,7 +17348,8 @@
         "date_url": "https://www.bilibili.com/video/BV16X1CzREpq/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -17719,7 +17675,8 @@
         "date_url": "https://www.bilibili.com/video/BV1UHpw6LEG3/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -18016,7 +17973,8 @@
     "date_url": "https://github.com/pjhhans/NuclearOptionChineseLocalizationPatch/releases",
     "version_checked": "2026-12-21",
     "timing": "same_day",
-    "timing_label": "同日更新"
+    "timing_label": "同日更新",
+    "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
   },
   {
     "id": "steam:2415010",
@@ -18269,7 +18227,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/5dbe7294b117",
         "version_checked": "2026-12-20",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -18939,7 +18898,8 @@
         "date_url": "https://www.bilibili.com/video/BV1dj1EzVEWS/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -19504,6 +19464,53 @@
     "build_checked": "2026-12-20"
   },
   {
+    "id": "steam:1564790",
+    "appid": 1564790,
+    "title": "高端机界：遗存",
+    "english": "Submachine: Legacy",
+    "aliases": [
+      "Submachine: Legacy"
+    ],
+    "year": 2023,
+    "status": "民间汉化",
+    "checked": "2026-12-23",
+    "published": null,
+    "build_date": "2024-11-14",
+    "author": null,
+    "note": "汉化组在 Steam 评测中说明由 Submachine 贴吧交流群本地化小组制作，组长使用 B 站账号 AR-MOR。具体步骤请看指南。",
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3562985937",
+        "label": "Steam 社区",
+        "title": "Steam 社区指南",
+        "by": "Submachine 贴吧交流群本地化小组",
+        "role": "署名",
+        "link": "汉化指南"
+      }
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1564790/",
+    "thumbnail": "covers/steam-1564790.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "高端机界：遗存",
+    "name_basis": "汉化组译名",
+    "build_id": "16403653",
+    "scope": "Legacy 版 · 民间中文",
+    "credit": "Submachine 贴吧交流群本地化小组",
+    "source_review": "比对汉化组说明和人工核准的指南",
+    "section": "民间汉化",
+    "changelog_url": "https://store.steampowered.com/news/app/1564790/",
+    "build_checked": "2026-12-20",
+    "release_date": "2023-10-13",
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": null,
+    "reference_type": null,
+    "timing": "incomplete",
+    "timing_label": "日期不足"
+  },
+  {
     "id": "steam:1769320",
     "appid": 1769320,
     "title": "Athanasy",
@@ -19882,7 +19889,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/a32372de9a12",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -20225,6 +20233,87 @@
     "build_checked": "2026-12-21"
   },
   {
+    "id": "steam:1179080",
+    "appid": 1179080,
+    "title": "信仰：邪恶三相",
+    "english": "FAITH: The Unholy Trinity",
+    "aliases": [
+      "FAITH",
+      "FAITH: The Unholy Trinity",
+      "信仰:邪恶三相",
+      "信仰：邪恶三位一体",
+      "信仰：邪恶三相",
+      "信仰：邪恶的三位一体",
+      "信仰：邪惡三相"
+    ],
+    "year": 2022,
+    "status": "民间汉化",
+    "checked": "2026-12-23",
+    "published": "2026-09-23",
+    "build_date": "2026-09-22",
+    "author": "MeRiV",
+    "note": "MeRiV 的 Steam 指南链接到 elfuria 仓库。作者说明译文由 AI 辅助，覆盖大部分文本及部分图片。具体安装步骤见指南。",
+    "sources": [
+      {
+        "url": "https://github.com/elfuria/FAITH-Chinese-Patch/releases",
+        "label": "GitHub",
+        "title": "FAITH 简中补丁 · Steam",
+        "by": "elfuria",
+        "role": "仓库",
+        "link": "发布列表",
+        "source_date": "2026-09-23"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796811833",
+        "label": "Steam 社区",
+        "title": "MeRiV 的安装说明与游戏版本对照",
+        "by": "MeRiV",
+        "role": "指南",
+        "link": "作者指南",
+        "source_date": "2026-09-06"
+      },
+      {
+        "url": "https://store.steampowered.com/news/app/1179080",
+        "label": "Steam",
+        "title": "Steam 构建或开发者更新公告",
+        "link": "更新记录"
+      }
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/1179080/",
+    "thumbnail": "covers/steam-1179080.webp",
+    "thumbnail_width": 216,
+    "thumbnail_height": 101,
+    "chinese": "信仰：邪恶三相",
+    "name_basis": "目录别名",
+    "build_id": "25416947",
+    "scope": "游戏 1.7 · 简中替换日语，早期版对应 1.666",
+    "credit": "MeRiV",
+    "source_review": "改用作者仓库和指南",
+    "entry_url": "https://github.com/elfuria/FAITH-Chinese-Patch/releases",
+    "citation_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796811833",
+    "date_type": "GitHub Release",
+    "updated": null,
+    "section": "民间汉化",
+    "changelog_url": "https://store.steampowered.com/news/app/1179080/",
+    "build_checked": "2026-12-20",
+    "release_date": "2022-10-22",
+    "log_date": "2026-09-22",
+    "log_timezone": "UTC+8",
+    "log_title": "v1.7 FAITH en Español",
+    "log_version": "1.7",
+    "log_same_day": true,
+    "target_version": "1.7",
+    "patch_date": "2026-09-23",
+    "patch_date_type": "补丁发布",
+    "reference_date": null,
+    "reference_type": null,
+    "date_url": "https://github.com/elfuria/FAITH-Chinese-Patch/releases",
+    "version_checked": "2026-12-23",
+    "timing": "newer_patch",
+    "timing_label": "汉化更新较晚"
+  },
+  {
     "id": "steam:896520",
     "appid": 896520,
     "title": "别进屋",
@@ -20305,7 +20394,9 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808567856",
         "label": "Steam 社区",
         "title": "汉化发布或项目说明",
-        "link": "汉化指南"
+        "by": "Smirk",
+        "role": "署名",
+        "link": "指南"
       },
       {
         "url": "https://store.steampowered.com/news/app/1399720",
@@ -20798,7 +20889,8 @@
         "date_url": "https://www.bilibili.com/video/BV1eoyYzEEir/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -22013,7 +22105,7 @@
         "credit": "我的无神论",
         "source_review": "视频作者在评论中列出补丁安装文件和发布入口",
         "published": "2026-09-08",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -22022,7 +22114,8 @@
         "date_url": "https://www.bilibili.com/video/BV14gbg67ETM/#reply316774497872",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -23372,7 +23465,7 @@
         "credit": "毕星索汉化组",
         "source_review": "发布账号在视频下列出取用与覆盖方法",
         "published": "2026-09-01",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -23604,7 +23697,8 @@
         "date_url": "https://www.bilibili.com/video/BV1pJ1KzXEWj/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -23765,7 +23859,7 @@
         "credit": "我的无神论",
         "source_review": "作者在该游戏汉化演示下提供补丁入口或安装说明",
         "published": "2026-08-25",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -24518,7 +24612,7 @@
         "credit": "TG-Twilight",
         "source_review": "已核作者发布页、适用版本和压缩包",
         "published": "2026-11-25",
-        "date_type": "原帖发布",
+        "date_type": "GitHub Release",
         "section": "民间汉化",
         "target_version": "v1.7.8",
         "patch_date": "2026-11-25",
@@ -24528,7 +24622,8 @@
         "date_url": "https://github.com/TG-Twilight/Dead.Estate-Chinese/releases",
         "version_checked": "2026-12-21",
         "timing": "newer_patch",
-        "timing_label": "汉化更新较晚"
+        "timing_label": "汉化更新较晚",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -25661,7 +25756,7 @@
         "credit": "我的无神论",
         "source_review": "作者在该游戏汉化演示下提供补丁入口或安装说明",
         "published": "2026-08-25",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -26158,7 +26253,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/080b72b87955",
         "version_checked": "2026-12-20",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -27000,12 +27096,6 @@
         "link": "项目页"
       },
       {
-        "url": "https://down.thwiki.cc/",
-        "label": "THBWiki",
-        "title": "THBWiki 东方官作总览",
-        "link": "项目页"
-      },
-      {
         "url": "https://thwiki.cc/用户:某某某炎子",
         "label": "THBWiki",
         "title": "汉化作者的 TH17 发布索引",
@@ -27231,7 +27321,7 @@
         "credit": "我的无神论",
         "source_review": "视频作者在评论中列出补丁安装文件和发布入口",
         "published": "2026-09-26",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -27240,7 +27330,8 @@
         "date_url": "https://www.bilibili.com/video/BV1gTag6wEdr/#reply318642165728",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -27918,7 +28009,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/b75972d22337",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -28774,7 +28866,7 @@
         "credit": "璀璨船长（发布）",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-07-13",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -28832,7 +28924,7 @@
     ],
     "year": 2019,
     "status": "民间汉化",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2026-12-02",
     "build_date": "2019-08-14",
     "author": "onezhazha",
@@ -28863,13 +28955,15 @@
         "role": "发布"
       },
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/1066",
-        "label": "老猫和一修",
-        "title": "《蒸汽世界冒险：吉尔伽美什之手》旧版汉化",
-        "link": "LMAO 旧版说明",
-        "source_date": "2019-06-19",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "url": "https://game.ali213.net/thread-6525116-1-1.html",
+        "label": "游侠论坛",
+        "title": "《蒸汽世界冒险：吉尔伽美什之手》完整汉化补丁发布 · LMAO 汉化组",
+        "by": "zombiemickey",
+        "role": "发帖",
+        "link": "LMAO 旧版原帖",
+        "source_date": "2019-06-14",
+        "kind": "团队原帖",
+        "protection_warning": true
       }
     ],
     "platform": "Steam",
@@ -28903,7 +28997,8 @@
     "date_url": "https://www.xiaoheihe.cn/app/bbs/link/24aa72e8dafe",
     "version_checked": "2026-12-21",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:961620",
@@ -29287,7 +29382,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/3b7c72e2eebb",
         "version_checked": "2026-12-20",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -29372,7 +29468,7 @@
         "credit": "毕星索汉化组",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-09-01",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -29639,7 +29735,7 @@
         "credit": "我的无神论",
         "source_review": "视频作者在评论中列出补丁安装文件和发布入口",
         "published": "2026-09-26",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -29648,7 +29744,8 @@
         "date_url": "https://www.bilibili.com/video/BV1SAh16dESL/#reply318631016144",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -29966,7 +30063,7 @@
         "credit": "船长汉化",
         "source_review": "已核璀璨船长的投稿、作者留言和分享说明，未下载或试装",
         "published": "2026-12-11",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "target_version": "0.7.0.28b",
         "patch_date": null,
@@ -32591,7 +32688,7 @@
         "credit": "我的无神论（发布）",
         "source_review": "作者在该游戏汉化演示下提供补丁入口或安装说明",
         "published": "2026-09-05",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -32685,7 +32782,7 @@
         "credit": "我的无神论（发布）",
         "source_review": "汉化投稿和同一账号在评论中给出的下载链接，未查看文件内容",
         "published": "2026-08-26",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -32998,7 +33095,7 @@
     ],
     "year": 2016,
     "status": "民间汉化",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2026-12-05",
     "build_date": "2017-09-25",
     "author": "onezhazha",
@@ -33023,15 +33120,6 @@
         "role": "发布"
       },
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/1067",
-        "label": "老猫和一修",
-        "title": "《蒸汽世界：大劫掠》旧版汉化",
-        "link": "LMAO 旧版说明",
-        "source_date": "2016-06-15",
-        "by": "LMAO 汉化组",
-        "role": "发布"
-      },
-      {
         "url": "https://keylol.com/t940017-1-1",
         "label": "其乐",
         "title": "SteamWorld Heist（蒸汽世界：劫掠）绿色汉化补丁分享（2024））",
@@ -33048,6 +33136,17 @@
         "by": "のの不想想名字",
         "role": "发帖",
         "source_date": "2020-10-22"
+      },
+      {
+        "url": "https://game.ali213.net/thread-6064670-1-1.html",
+        "label": "游侠论坛",
+        "title": "《蒸汽世界：大劫掠》1.1汉化补丁发布 · LMAO 汉化组",
+        "by": "ewordghost",
+        "role": "发帖",
+        "link": "LMAO 旧版原帖",
+        "source_date": "2016-06-14",
+        "kind": "团队原帖",
+        "protection_warning": true
       }
     ],
     "platform": "Steam",
@@ -33076,7 +33175,8 @@
     "date_url": "https://www.xiaoheihe.cn/app/bbs/link/65ec72ec83c4",
     "version_checked": "2026-12-21",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:497780",
@@ -33303,6 +33403,8 @@
         "url": "https://www.bilibili.com/video/BV17T411E76A/",
         "label": "B 站",
         "title": "人员说明",
+        "by": "akerue_、残念的学生",
+        "role": "项目署名",
         "link": "人员说明",
         "source_date": "2022-07-21"
       }
@@ -34294,7 +34396,8 @@
         "date_url": "https://github.com/zfyu222/lakeview-cabin-collection-hanhua/releases",
         "version_checked": "2026-12-21",
         "timing": "newer_patch",
-        "timing_label": "汉化更新较晚"
+        "timing_label": "汉化更新较晚",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "民间汉化",
@@ -34704,7 +34807,8 @@
         "link": "旧版公告",
         "by": "3DM 轩辕汉化组",
         "role": "公告",
-        "source_date": "2015-02-13"
+        "source_date": "2015-02-13",
+        "kind": "署名公告"
       }
     ],
     "platform": "Steam",
@@ -34733,7 +34837,8 @@
     "date_url": "https://github.com/DIAG5/escapists-chinese-translation",
     "version_checked": "2026-12-21",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:243970",
@@ -35982,7 +36087,7 @@
         "credit": "我的无神论",
         "source_review": "作者在该游戏汉化演示下提供补丁入口或安装说明",
         "published": "2026-09-04",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -36076,7 +36181,7 @@
         "credit": "我的无神论",
         "source_review": "作者在该游戏汉化演示下提供补丁入口或安装说明",
         "published": "2026-09-05",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "民间汉化",
         "patch_date": null,
         "patch_date_type": null,
@@ -36434,13 +36539,17 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3588496637",
             "label": "Steam 社区",
             "title": "作者 Steam 指南",
-            "link": "汉化指南"
+            "by": "源太子（zxl5016）等汉化成员",
+            "role": "署名",
+            "link": "指南"
           },
           {
             "url": "https://www.bilibili.com/opus/1124925713772707849/",
             "label": "B 站",
             "title": "B 站图文",
-            "link": "图文动态"
+            "by": "源太子（zxl5016）等汉化成员",
+            "role": "项目署名",
+            "link": "二代图文"
           }
         ],
         "published": "2025-10-18",
@@ -36471,13 +36580,17 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3588496637",
         "label": "Steam 社区",
         "title": "作者 Steam 指南",
-        "link": "汉化指南"
+        "by": "源太子（zxl5016）等汉化成员",
+        "role": "署名",
+        "link": "指南"
       },
       {
         "url": "https://www.bilibili.com/opus/1124925713772707849/",
         "label": "B 站",
         "title": "B 站图文",
-        "link": "图文动态"
+        "by": "源太子（zxl5016）等汉化成员",
+        "role": "项目署名",
+        "link": "二代图文"
       }
     ],
     "thumbnail": "covers/steam-115320.jpg",
@@ -36522,7 +36635,10 @@
             "url": "https://www.xiaoheihe.cn/app/bbs/link/195198304",
             "label": "小黑盒",
             "title": "小黑盒作者帖",
-            "link": "原帖"
+            "by": "天涯_剑客",
+            "role": "署名",
+            "link": "署名原帖",
+            "source_date": "2026-10-28"
           }
         ],
         "published": "2026-10-28",
@@ -36553,7 +36669,10 @@
         "url": "https://www.xiaoheihe.cn/app/bbs/link/195198304",
         "label": "小黑盒",
         "title": "小黑盒作者帖",
-        "link": "原帖"
+        "by": "天涯_剑客",
+        "role": "署名",
+        "link": "署名原帖",
+        "source_date": "2026-10-28"
       }
     ],
     "thumbnail": "covers/steam-200260.jpg",
@@ -37001,13 +37120,17 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496401181",
             "label": "Steam 社区",
             "title": "作者 Steam 指南",
-            "link": "汉化指南"
+            "by": "源太子（zxl5016）等汉化成员",
+            "role": "署名",
+            "link": "指南"
           },
           {
             "url": "https://www.bilibili.com/opus/1124922015837323282",
             "label": "B 站",
             "title": "B 站图文",
-            "link": "图文动态"
+            "by": "源太子（zxl5016）",
+            "role": "统筹",
+            "link": "初代图文"
           }
         ],
         "published": "2025-06-12",
@@ -37038,13 +37161,17 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496401181",
         "label": "Steam 社区",
         "title": "作者 Steam 指南",
-        "link": "汉化指南"
+        "by": "源太子（zxl5016）等汉化成员",
+        "role": "署名",
+        "link": "指南"
       },
       {
         "url": "https://www.bilibili.com/opus/1124922015837323282",
         "label": "B 站",
         "title": "B 站图文",
-        "link": "图文动态"
+        "by": "源太子（zxl5016）",
+        "role": "统筹",
+        "link": "初代图文"
       }
     ],
     "thumbnail": "covers/steam-10150.jpg",
@@ -37188,7 +37315,8 @@
     "reference_date": "2026-09-17",
     "reference_type": "视频发布",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
   },
   {
     "id": "steam:5575920",
@@ -37622,7 +37750,7 @@
         "credit": "我的无神论",
         "source_review": "视频作者在评论里分享本体汉化安装包",
         "published": "2026-09-06",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "局部或旧版",
         "patch_date": null,
         "patch_date_type": null,
@@ -38277,7 +38405,7 @@
         "credit": "我的无神论",
         "source_review": "作者明确说明领取方式，未检查群文件",
         "published": "2026-12-10",
-        "date_type": "原帖发布",
+        "date_type": "作者评论",
         "section": "局部或旧版",
         "patch_date": null,
         "patch_date_type": null,
@@ -39078,100 +39206,16 @@
     "appid": 3164500,
     "title": "Schedule I",
     "english": "Schedule I",
-    "year": 2025,
     "aliases": [
       "Schedule I"
     ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/3164500/",
-    "build_date": "2026-10-09",
-    "build_id": "25796331",
-    "release_date": "2025-03-25",
-    "official": "",
-    "projects": [
-      {
-        "id": "steam:3164500",
-        "appid": 3164500,
-        "title": "Schedule I",
-        "english": "Schedule I",
-        "aliases": [
-          "Schedule I"
-        ],
-        "year": 2025,
-        "status": "局部或旧版",
-        "checked": "2026-12-20",
-        "published": "2026-03-10",
-        "build_date": null,
-        "author": "TrapboT",
-        "note": "TrapboT 发布的插件对应 v0.4.6f11，其他版本适配待核。",
-        "sources": [
-          {
-            "url": "https://www.bilibili.com/video/BV1FpPdzSEaL/",
-            "label": "B 站",
-            "title": "B 站汉化发布与说明",
-            "by": "TrapboT",
-            "role": "投稿",
-            "source_date": "2026-03-10",
-            "link": "视频说明"
-          }
-        ],
-        "platform": "Steam",
-        "store_url": "https://store.steampowered.com/app/3164500/",
-        "kind": "本体汉化",
-        "name": "原有中文记录",
-        "scope": "适用 v0.4.6f11 · 插件版",
-        "date_type": "视频发布",
-        "section": "局部或旧版",
-        "credit": "TrapboT",
-        "target_version": "v0.4.6f11",
-        "patch_date": null,
-        "patch_date_type": null,
-        "reference_date": "2026-03-10",
-        "reference_type": "视频发布",
-        "version_checked": "2026-12-20",
-        "timing": "reference",
-        "timing_label": "仅有资料日期"
-      },
-      {
-        "name": "《Schedule I》历史汉化",
-        "kind": "本体汉化",
-        "status": "局部或旧版",
-        "note": "LMAO 的历史译本，2025 年 5 月 13 日页面标注为 1.3。另有 TrapboT 发布的插件，两个版本应分开使用。",
-        "author": "LMAO 汉化组",
-        "sources": [
-          {
-            "url": "https://www.lmaoyx.com/pc/laomao/1317",
-            "label": "老猫和一修",
-            "title": "《Schedule I》历史汉化",
-            "link": "团队汉化页",
-            "source_date": "2025-05-13",
-            "by": "LMAO 汉化组",
-            "role": "发布"
-          }
-        ],
-        "id": "team-3164500-lmao-1317",
-        "checked": "2026-12-21",
-        "scope": "2025 年 5 月 PC 旧版，现行构建待核",
-        "credit": "LMAO 汉化组",
-        "source_review": "团队页标注免费，后续构建兼容性未核",
-        "published": "2025-05-13",
-        "date_type": "原帖发布",
-        "section": "局部或旧版",
-        "patch_date": "2025-05-13",
-        "patch_date_type": "补丁更新",
-        "reference_date": null,
-        "reference_type": null,
-        "date_url": "https://www.lmaoyx.com/pc/laomao/1317",
-        "version_checked": "2026-12-21",
-        "timing": "newer_game",
-        "timing_label": "游戏更新较晚"
-      }
-    ],
+    "year": 2025,
     "status": "局部或旧版",
-    "note": "TrapboT 发布的插件对应 v0.4.6f11，其他版本适配待核。",
-    "checked": "2026-12-21",
+    "checked": "2026-12-20",
     "published": "2026-03-10",
-    "author": "TrapboT、LMAO 汉化组",
+    "build_date": "2026-10-09",
+    "author": "TrapboT",
+    "note": "TrapboT 发布的插件对应 v0.4.6f11，其他版本适配待核。",
     "sources": [
       {
         "url": "https://www.bilibili.com/video/BV1FpPdzSEaL/",
@@ -39181,29 +39225,36 @@
         "role": "投稿",
         "source_date": "2026-03-10",
         "link": "视频说明"
-      },
-      {
-        "url": "https://www.lmaoyx.com/pc/laomao/1317",
-        "label": "老猫和一修",
-        "title": "《Schedule I》历史汉化",
-        "link": "团队汉化页",
-        "source_date": "2025-05-13",
-        "by": "LMAO 汉化组",
-        "role": "发布"
       }
     ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3164500/",
     "thumbnail": "covers/steam-3164500.jpg",
     "thumbnail_width": 460,
     "thumbnail_height": 215,
     "chinese": "",
     "name_basis": "中文名待核",
+    "build_id": "25796331",
+    "scope": "适用 v0.4.6f11 · 插件版",
+    "date_type": "视频发布",
+    "section": "局部或旧版",
+    "credit": "TrapboT",
     "changelog_url": "https://store.steampowered.com/news/app/3164500/",
     "build_checked": "2026-12-20",
+    "release_date": "2025-03-25",
     "log_date": "2026-10-09",
     "log_timezone": "UTC+8",
     "log_title": "v0.4.7: Special Customers",
     "log_version": "0.4.7",
-    "log_same_day": true
+    "log_same_day": true,
+    "target_version": "v0.4.6f11",
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2026-03-10",
+    "reference_type": "视频发布",
+    "version_checked": "2026-12-20",
+    "timing": "reference",
+    "timing_label": "仅有资料日期"
   },
   {
     "id": "steam:3929410",
@@ -39818,82 +39869,6 @@
     "name_basis": "汉化发布用名",
     "changelog_url": "https://store.steampowered.com/news/app/1395520/",
     "build_checked": "2026-12-20"
-  },
-  {
-    "id": "steam:3238670",
-    "appid": 3238670,
-    "title": "征服黑暗",
-    "english": "Conquest Dark",
-    "year": 2025,
-    "aliases": [
-      "Conquest Dark",
-      "征服黑暗"
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/3238670/",
-    "build_date": "2026-12-21",
-    "build_id": "27551633",
-    "release_date": "2025-04-30",
-    "official": "",
-    "projects": [
-      {
-        "name": "《征服黑暗》历史汉化",
-        "kind": "本体汉化",
-        "status": "局部或旧版",
-        "note": "LMAO 在发布页标为完整汉化。游戏此后有更新，安装前请先核对游戏版本。",
-        "author": "LMAO 汉化组",
-        "sources": [
-          {
-            "url": "https://www.lmaoyx.com/pc/laomao/1319",
-            "label": "老猫和一修",
-            "title": "《征服黑暗》历史汉化",
-            "link": "团队汉化页",
-            "source_date": "2025-05-29",
-            "by": "LMAO 汉化组",
-            "role": "发布"
-          }
-        ],
-        "id": "team-3238670-lmao-1319",
-        "checked": "2026-12-21",
-        "scope": "2025 年 5 月 PC 旧版，现行构建待核",
-        "credit": "LMAO 汉化组",
-        "source_review": "团队页标注免费，后续构建兼容性未核",
-        "published": "2025-05-29",
-        "date_type": "原帖发布",
-        "section": "局部或旧版",
-        "patch_date": "2025-05-29",
-        "patch_date_type": "补丁更新",
-        "reference_date": null,
-        "reference_type": null,
-        "date_url": "https://www.lmaoyx.com/pc/laomao/1319",
-        "version_checked": "2026-12-21",
-        "timing": "newer_game",
-        "timing_label": "游戏更新较晚"
-      }
-    ],
-    "status": "局部或旧版",
-    "note": "LMAO 在发布页标为完整汉化。游戏此后有更新，安装前请先核对游戏版本。",
-    "checked": "2026-12-21",
-    "published": "2025-05-29",
-    "author": "LMAO 汉化组",
-    "sources": [
-      {
-        "url": "https://www.lmaoyx.com/pc/laomao/1319",
-        "label": "老猫和一修",
-        "title": "《征服黑暗》历史汉化",
-        "link": "团队汉化页",
-        "source_date": "2025-05-29",
-        "by": "LMAO 汉化组",
-        "role": "发布"
-      }
-    ],
-    "thumbnail": "covers/steam-3238670.jpg",
-    "thumbnail_width": 460,
-    "thumbnail_height": 215,
-    "chinese": "征服黑暗",
-    "name_basis": "汉化发布用名",
-    "changelog_url": "https://store.steampowered.com/news/app/3238670/",
-    "build_checked": "2026-12-21"
   },
   {
     "id": "steam:2679660",
@@ -40859,24 +40834,27 @@
     "english": "Starcom: Unknown Space",
     "aliases": [
       "Starcom: Unknown Space",
-      "星际迷航：未知空间"
+      "星际迷航：未知空间",
+      "星际：未知太空"
     ],
     "year": 2024,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2024-10-10",
+    "checked": "2026-12-23",
+    "published": "2025-02-24",
     "build_date": "2025-10-03",
-    "author": "3DM 汉化组",
-    "note": "3DM 发布页使用《星际迷航：未知空间》这一名称，列有汉化制作名单。页面整理日仅作时间参考，现行版本适配待核。",
+    "author": "LMAO 汉化组",
+    "note": "LMAO 汉化组的另一译本，监制 kingdom827。原帖注明基本完成，跟帖有启动闪退反馈。",
     "sources": [
       {
-        "url": "https://dl.3dmgame.com/patch/319721.html",
-        "label": "3DM",
-        "title": "《星际迷航：未知空间》3DM 汉化组简体汉化补丁 v1.0",
-        "link": "汉化组发布页",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2024-10-10"
+        "url": "https://game.ali213.net/thread-7183123-1-2.html",
+        "label": "游侠论坛",
+        "title": "《星际：未知太空》LMAO 作品 1507",
+        "by": "kingdom827",
+        "role": "监制",
+        "link": "汉化组原帖",
+        "source_date": "2025-02-24",
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/1750770",
@@ -40893,12 +40871,12 @@
     "chinese": "Starcom：未知空间",
     "name_basis": "参考译名",
     "build_id": "20240140",
-    "scope": "PC 正式版简中",
-    "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/319721.html",
-    "citation_url": "https://dl.3dmgame.com/patch/319721.html",
-    "date_type": "页面整理",
+    "scope": "Kepler 21508 · 后续版本待核",
+    "credit": "LMAO 汉化组",
+    "source_review": "换为另一译本的原帖",
+    "entry_url": "https://game.ali213.net/thread-7183123-1-2.html",
+    "citation_url": "https://game.ali213.net/thread-7183123-1-2.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/1750770/",
@@ -40909,14 +40887,16 @@
     "log_title": "Unity Security Patch",
     "log_version": null,
     "log_same_day": true,
+    "target_version": "Kepler 21508",
     "patch_date": null,
     "patch_date_type": null,
-    "reference_date": "2024-10-10",
-    "reference_type": "页面整理",
-    "date_url": "https://dl.3dmgame.com/patch/319721.html",
-    "version_checked": "2026-12-20",
+    "reference_date": "2025-02-24",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-7183123-1-2.html",
+    "version_checked": "2026-12-23",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:1796790",
@@ -41845,35 +41825,28 @@
     ],
     "year": 2024,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
-    "published": "2024-06-18",
+    "checked": "2026-12-23",
+    "published": "2024-06-07",
     "build_date": "2025-01-27",
     "author": "LMAO 汉化组",
-    "note": "LMAO 用名《梦魇卡丁车》，也可搜《血源卡丁车》或《噩梦卡丁车》。团队将补丁标为完整汉化，未写明适用的游戏版本。",
+    "note": "原帖用名《梦魇卡丁车》。mmr86 发布，kingdom827 监制。1.0 版翻译菜单、教程和部分剧情，2.0 版补充文本。团队在 6 月 18 日另行标注更新。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/1297",
-        "label": "老猫和一修",
-        "title": "《梦魇卡丁车》v2.0 完整汉化",
-        "link": "团队汉化页",
-        "source_date": "2024-06-18",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "url": "https://game.ali213.net/thread-7153425-1-1.html",
+        "label": "游侠论坛",
+        "title": "《梦魇卡丁车》LMAO汉化补丁发布 · LMAO 汉化组",
+        "by": "mmr86",
+        "role": "发帖",
+        "link": "汉化组原帖",
+        "source_date": "2024-06-07",
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/2930160",
         "label": "Steam",
         "title": "Steam 构建或开发者更新公告",
         "link": "更新记录"
-      },
-      {
-        "url": "https://www.lmaoyx.com/pc/laomao/1296",
-        "label": "老猫和一修",
-        "title": "《梦魇卡丁车》v1.0 初版汉化",
-        "link": "团队汉化页",
-        "source_date": "2024-06-07",
-        "by": "LMAO 汉化组",
-        "role": "发布"
       }
     ],
     "platform": "Steam",
@@ -41884,12 +41857,12 @@
     "chinese": "血源卡丁车",
     "name_basis": "目录别名",
     "build_id": "17139097",
-    "scope": "Nightmare Kart，2024 年 6 月版，具体游戏版本待核",
+    "scope": "游戏 1.08 · 补丁 2.0",
     "credit": "LMAO 汉化组",
-    "source_review": "已核汉化组的初版和 v2.0 原文，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/1297",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/1297",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-7153425-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-7153425-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/2930160/",
@@ -41900,14 +41873,16 @@
     "log_title": "Version 1.12.2 Hotfix!",
     "log_version": "1.12.2",
     "log_same_day": false,
-    "patch_date": "2024-06-18",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/1297",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "target_version": "1.08",
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2024-06-07",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-7153425-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:2276830",
@@ -41919,20 +41894,22 @@
     ],
     "year": 2024,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2024-04-02",
     "build_date": "2025-06-03",
     "author": "LMAO 汉化组",
-    "note": "LMAO 在《金斯维因》发布页标为完整汉化，游民星空也有收录。游戏后续更新的适配情况待核。",
+    "note": "mmr86 发布，kingdom827 监制。适用于游戏 1.1，主要覆盖剧情、界面及菜单，后来版本待核。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/1292",
-        "label": "老猫和一修",
-        "title": "《金斯维因》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-7146806-1-1.html",
+        "label": "游侠论坛",
+        "title": "《金斯维因》LMAO汉化补丁发布 · LMAO 汉化组",
+        "by": "mmr86",
+        "role": "发帖",
+        "link": "汉化组原帖",
         "source_date": "2024-04-02",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/2276830/view/1800991756451353",
@@ -41949,12 +41926,12 @@
     "chinese": "金斯维因",
     "name_basis": "汉化组用名",
     "build_id": "18694155",
-    "scope": "2024 年 4 月，完整汉化旧版",
+    "scope": "游戏 1.1 · 剧情和界面",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/1292",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/1292",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-7146806-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-7146806-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/2276830/",
@@ -41965,14 +41942,16 @@
     "log_title": "v1.2.11: Steam cards!",
     "log_version": "1.2.11",
     "log_same_day": false,
-    "patch_date": "2024-04-02",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/1292",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "target_version": "1.1",
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2024-04-02",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-7146806-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:2567870",
@@ -41985,20 +41964,22 @@
     ],
     "year": 2024,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2024-07-04",
+    "checked": "2026-12-23",
+    "published": "2024-06-28",
     "build_date": "2026-12-16",
-    "author": "3DM 汉化组",
-    "note": "3DM 发布页使用《链在一起》这一名称，列有汉化制作名单。页面整理日仅作时间参考，现行版本适配待核。",
+    "author": "LMAO 汉化组",
+    "note": "LMAO 汉化组的部分汉化，监制 kingdom827。当前联机版本能否使用待核。",
     "sources": [
       {
-        "url": "https://dl.3dmgame.com/patch/308740.html",
-        "label": "3DM",
-        "title": "《链在一起》3DM 汉化组简体汉化补丁 v1.0",
-        "link": "汉化组发布页",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2024-07-04"
+        "url": "https://game.ali213.net/thread-7155585-1-2.html",
+        "label": "游侠论坛",
+        "title": "《链在一起》LMAO 作品 1495",
+        "by": "kingdom827",
+        "role": "监制",
+        "link": "汉化组原帖",
+        "source_date": "2024-06-28",
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/2567870/view/1847920302247608",
@@ -42015,25 +41996,27 @@
     "chinese": "链在一起",
     "name_basis": "目录用名",
     "build_id": "27408556",
-    "scope": "PC 正式版简中 · 联机适配待核",
-    "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/308740.html",
-    "citation_url": "https://dl.3dmgame.com/patch/308740.html",
-    "date_type": "页面整理",
+    "scope": "游戏 1.7.7 · 菜单和部分剧情",
+    "credit": "LMAO 汉化组",
+    "source_review": "换为另一译本的原帖",
+    "entry_url": "https://game.ali213.net/thread-7155585-1-2.html",
+    "citation_url": "https://game.ali213.net/thread-7155585-1-2.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/2567870/",
     "build_checked": "2026-12-20",
     "release_date": "2024-06-19",
+    "target_version": "1.7.7",
     "patch_date": null,
     "patch_date_type": null,
-    "reference_date": "2024-07-04",
-    "reference_type": "页面整理",
-    "date_url": "https://dl.3dmgame.com/patch/308740.html",
-    "version_checked": "2026-12-20",
+    "reference_date": "2024-06-28",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-7155585-1-2.html",
+    "version_checked": "2026-12-23",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:1082970",
@@ -42409,7 +42392,8 @@
     "date_url": "https://github.com/kurikomoe/TCAA_CHS/releases",
     "version_checked": "2026-12-21",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
   },
   {
     "id": "steam:1674780",
@@ -42720,7 +42704,9 @@
         "url": "https://keylol.com/t90987-1-1",
         "label": "其乐",
         "title": "汉化发布或项目说明",
-        "link": "原帖"
+        "by": "天邈汉化组",
+        "role": "署名",
+        "link": "论坛帖"
       }
     ],
     "platform": "Steam",
@@ -42877,19 +42863,21 @@
     ],
     "year": 2023,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2023-10-13",
+    "checked": "2026-12-23",
+    "published": "2023-10-04",
     "build_date": "2025-10-16",
     "author": "3DM 汉化组",
-    "note": "3DM 发布名为《炸弹狂欢：赛博狂欢》，10 月 4 日首发，10 月 13 日更新汉化。 论坛附件可能需要登录并回复。",
+    "note": "论坛名为《炸弹狂欢：赛博狂欢》。1.2 修正部分文本和显示问题。3DM 汉化组作品 PC-2023-009，监制小草。根据首楼公开索引核对，未验证当前附件。",
     "sources": [
       {
         "url": "https://bbs-3dm.gamehub.wiki/thread-6455679-1-1.html",
         "label": "3DM 论坛",
         "title": "3DM 汉化组发布帖与版本记录",
-        "link": "汉化组原帖",
-        "by": "3DM 汉化组",
-        "role": "发布"
+        "by": "小草",
+        "role": "监制",
+        "link": "团队原帖",
+        "source_date": "2023-10-04",
+        "kind": "团队原帖"
       }
     ],
     "platform": "Steam",
@@ -42902,10 +42890,10 @@
     "build_id": "20272977",
     "scope": "PC 简中 · 论坛需回复",
     "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
+    "source_review": "汉化组原帖及制作名单",
     "entry_url": "https://bbs-3dm.gamehub.wiki/thread-6455679-1-1.html",
     "citation_url": "https://bbs-3dm.gamehub.wiki/thread-6455679-1-1.html",
-    "date_type": "补丁更新",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/1353230/",
@@ -42918,12 +42906,13 @@
     "log_same_day": false,
     "patch_date": "2023-10-13",
     "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
+    "reference_date": "2023-10-04",
+    "reference_type": "原帖发布",
     "date_url": "https://bbs-3dm.gamehub.wiki/thread-6455679-1-1.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:1305300",
@@ -42985,72 +42974,6 @@
     "reference_date": "2023-02-09",
     "reference_type": "资料日期",
     "version_checked": "2026-12-21",
-    "timing": "reference",
-    "timing_label": "仅有资料日期"
-  },
-  {
-    "id": "steam:2551020",
-    "appid": 2551020,
-    "title": "独臂强盗",
-    "english": "One-armed robber",
-    "aliases": [
-      "One-armed robber",
-      "独臂劫匪"
-    ],
-    "year": 2023,
-    "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2024-01-12",
-    "build_date": "2026-12-01",
-    "author": "3DM 汉化组",
-    "note": "3DM 发布页使用《独臂劫匪》这一名称，列有汉化制作名单。页面整理日仅作时间参考，现行版本适配待核。",
-    "sources": [
-      {
-        "url": "https://dl.3dmgame.com/patch/290318.html",
-        "label": "3DM",
-        "title": "《独臂劫匪》3DM 汉化组简体汉化补丁 v1.0",
-        "link": "汉化组发布页",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2024-01-12"
-      },
-      {
-        "url": "https://store.steampowered.com/news/app/2551020",
-        "label": "Steam",
-        "title": "Steam 构建或开发者更新公告",
-        "link": "更新记录"
-      }
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/2551020/",
-    "thumbnail": "covers/steam-2551020.jpg",
-    "thumbnail_width": 460,
-    "thumbnail_height": 215,
-    "chinese": "独臂强盗",
-    "name_basis": "中文游戏索引的参考译名",
-    "build_id": "27039684",
-    "scope": "PC 正式版简中 · 发布名《独臂劫匪》",
-    "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/290318.html",
-    "citation_url": "https://dl.3dmgame.com/patch/290318.html",
-    "date_type": "页面整理",
-    "updated": null,
-    "section": "局部或旧版",
-    "changelog_url": "https://store.steampowered.com/news/app/2551020/",
-    "build_checked": "2026-12-20",
-    "release_date": "2023-12-15",
-    "log_date": "2026-10-29",
-    "log_timezone": "UTC+8",
-    "log_title": "Halloween Update!",
-    "log_version": null,
-    "log_same_day": false,
-    "patch_date": null,
-    "patch_date_type": null,
-    "reference_date": "2024-01-12",
-    "reference_type": "页面整理",
-    "date_url": "https://dl.3dmgame.com/patch/290318.html",
-    "version_checked": "2026-12-20",
     "timing": "reference",
     "timing_label": "仅有资料日期"
   },
@@ -43326,19 +43249,21 @@
     ],
     "year": 2023,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2023-11-17",
+    "checked": "2026-12-23",
+    "published": "2023-11-06",
     "build_date": "2023-09-29",
     "author": "3DM 汉化组",
-    "note": "作者已修复缺字问题。论坛附件可能需要登录并回复。",
+    "note": "汉化 1.1 通过更换字体修复缺字。请先核对游戏版本。3DM 汉化组作品 PC-2023-014，监制小草。根据首楼公开索引核对，未验证当前附件。",
     "sources": [
       {
         "url": "https://bbs-3dm.gamehub.wiki/thread-6465039-1-1.html",
         "label": "3DM 论坛",
         "title": "3DM 汉化组发布帖与版本记录",
-        "link": "汉化组原帖",
-        "by": "3DM 汉化组",
-        "role": "发布"
+        "by": "小草",
+        "role": "监制",
+        "link": "团队原帖",
+        "source_date": "2023-11-06",
+        "kind": "团队原帖"
       },
       {
         "url": "https://store.steampowered.com/news/app/1304680",
@@ -43357,10 +43282,10 @@
     "build_id": "12315348",
     "scope": "正式版 v1.1.0.1",
     "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
+    "source_review": "汉化组原帖及制作名单",
     "entry_url": "https://bbs-3dm.gamehub.wiki/thread-6465039-1-1.html",
     "citation_url": "https://bbs-3dm.gamehub.wiki/thread-6465039-1-1.html",
-    "date_type": "补丁更新",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/1304680/",
@@ -43374,12 +43299,13 @@
     "target_version": "v1.1.0.1",
     "patch_date": "2023-11-17",
     "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
+    "reference_date": "2023-11-06",
+    "reference_type": "原帖发布",
     "date_url": "https://bbs-3dm.gamehub.wiki/thread-6465039-1-1.html",
-    "version_checked": "2026-12-21",
+    "version_checked": "2026-12-23",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:774801",
@@ -43475,18 +43401,18 @@
         ],
         "year": 2023,
         "status": "局部或旧版",
-        "checked": "2026-12-21",
+        "checked": "2026-12-23",
         "published": "",
         "build_date": null,
         "author": "",
-        "note": "作者在 Steam 评测中发布自制汉化并附获取方式。文件、覆盖范围及适配版本待核。",
+        "note": "评测作者自制的旧版文字汉化，替换日语，部分图片未译，作者提到行距问题。请与另列的简中版本分开。",
         "sources": [
           {
             "url": "https://steamcommunity.com/profiles/76561199073499998/recommended/1932680",
             "label": "Steam 社区",
             "title": "汉化发布或项目说明",
-            "by": "原评测作者",
-            "role": "未核名",
+            "by": "希栖里徳",
+            "role": "评测",
             "link": "作者评测"
           },
           {
@@ -43499,10 +43425,11 @@
         "platform": "Steam",
         "store_url": "https://store.steampowered.com/app/1932680/",
         "kind": "本体汉化",
-        "name": "玩家评测中的汉化线索",
-        "scope": "作者评测附获取方式，文件待核",
+        "name": "希栖里徳 · 文字汉化",
+        "scope": "旧版文字汉化 · 选择日语",
+        "credit": "希栖里徳",
+        "source_review": "核对自制汉化评测的署名",
         "section": "局部或旧版",
-        "credit": "",
         "patch_date": null,
         "patch_date_type": null,
         "reference_date": null,
@@ -43549,7 +43476,7 @@
       }
     ],
     "status": "局部或旧版",
-    "note": "作者在 Steam 评测中发布自制汉化并附获取方式。文件、覆盖范围及适配版本待核。",
+    "note": "评测作者自制的旧版文字汉化，替换日语，部分图片未译，作者提到行距问题。请与另列的简中版本分开。",
     "checked": "2026-12-21",
     "published": "",
     "author": "Steam 评测作者、TianGetsuKin",
@@ -43558,8 +43485,8 @@
         "url": "https://steamcommunity.com/profiles/76561199073499998/recommended/1932680",
         "label": "Steam 社区",
         "title": "汉化发布或项目说明",
-        "by": "原评测作者",
-        "role": "未核名",
+        "by": "希栖里徳",
+        "role": "评测",
         "link": "作者评测"
       },
       {
@@ -43989,77 +43916,6 @@
     "build_checked": "2026-12-19"
   },
   {
-    "id": "steam:1179080",
-    "appid": 1179080,
-    "title": "信仰：邪恶三相",
-    "english": "FAITH: The Unholy Trinity",
-    "aliases": [
-      "FAITH",
-      "FAITH: The Unholy Trinity",
-      "信仰:邪恶三相",
-      "信仰：邪恶三位一体",
-      "信仰：邪恶三相",
-      "信仰：邪恶的三位一体",
-      "信仰：邪惡三相"
-    ],
-    "year": 2022,
-    "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2024-02-26",
-    "build_date": "2026-09-22",
-    "author": "3DM 汉化组",
-    "note": "3DM 使用《信仰：邪恶的三位一体》一名发布。补丁页标明支持正版，后续构建适配待核。",
-    "sources": [
-      {
-        "url": "https://dl.3dmgame.com/patch/294175.html",
-        "label": "3DM",
-        "title": "《信仰：邪恶的三位一体》简体中文补丁 v1.0",
-        "link": "汉化组发布页",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2024-02-26"
-      },
-      {
-        "url": "https://store.steampowered.com/news/app/1179080",
-        "label": "Steam",
-        "title": "Steam 构建或开发者更新公告",
-        "link": "更新记录"
-      }
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/1179080/",
-    "thumbnail": "covers/steam-1179080.webp",
-    "thumbnail_width": 216,
-    "thumbnail_height": 101,
-    "chinese": "信仰：邪恶三相",
-    "name_basis": "目录别名",
-    "build_id": "25416947",
-    "scope": "三部曲正式版简中",
-    "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/294175.html",
-    "citation_url": "https://dl.3dmgame.com/patch/294175.html",
-    "date_type": "页面整理",
-    "updated": null,
-    "section": "局部或旧版",
-    "changelog_url": "https://store.steampowered.com/news/app/1179080/",
-    "build_checked": "2026-12-20",
-    "release_date": "2022-10-22",
-    "log_date": "2026-09-22",
-    "log_timezone": "UTC+8",
-    "log_title": "v1.7 FAITH en Español",
-    "log_version": "1.7",
-    "log_same_day": true,
-    "patch_date": null,
-    "patch_date_type": null,
-    "reference_date": "2024-02-26",
-    "reference_type": "页面整理",
-    "date_url": "https://dl.3dmgame.com/patch/294175.html",
-    "version_checked": "2026-12-20",
-    "timing": "reference",
-    "timing_label": "仅有资料日期"
-  },
-  {
     "id": "steam:1359980",
     "appid": 1359980,
     "title": "喋血街头：脑损伤",
@@ -44069,11 +43925,11 @@
     ],
     "year": 2022,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2025-08-27",
     "build_date": "2025-12-17",
     "author": "",
-    "note": "其乐有西部苦力怕分享的汉化发布帖，另可查 ModDB 上的 Windows 中文模组。两版关系待核。",
+    "note": "西部苦力怕在其乐分享了汉化。ModDB 项目的上传者署名为 038，两者的关系待核。",
     "sources": [
       {
         "url": "https://keylol.com/t1012888-1-1",
@@ -44085,16 +43941,18 @@
         "source_date": "2025-08-27"
       },
       {
-        "url": "https://www.moddb.com/mods/postal-brain-damaged-chinese-localization/downloads/chinese-localization-windows-version",
-        "label": "ModDB",
-        "title": "汉化发布或项目说明",
-        "link": "ModDB 模组"
-      },
-      {
         "url": "https://store.steampowered.com/news/app/1359980",
         "label": "Steam",
         "title": "Steam 构建或开发者更新公告",
         "link": "更新记录"
+      },
+      {
+        "url": "https://www.moddb.com/mods/postal-brain-damaged-chinese-localization",
+        "label": "ModDB",
+        "title": "POSTAL Brain Damaged Chinese Localization · 项目页",
+        "by": "038",
+        "role": "上传",
+        "link": "ModDB 项目"
       }
     ],
     "platform": "Steam",
@@ -44105,7 +43963,7 @@
     "chinese": "喋血街头：脑损伤",
     "name_basis": "目录用名",
     "build_id": "21193832",
-    "scope": "另附 ModDB 的 Windows 中文模组",
+    "scope": "其乐分享帖 · 另列 ModDB 的项目说明",
     "entry_url": "https://keylol.com/t1012888-1-1",
     "date_type": "原帖发布",
     "updated": null,
@@ -45418,61 +45276,6 @@
     "timing_label": "仅有资料日期"
   },
   {
-    "id": "steam:1269950",
-    "appid": 1269950,
-    "title": "伙伴模拟器 1984",
-    "english": "Buddy Simulator 1984",
-    "aliases": [
-      "伙伴模拟器 1984"
-    ],
-    "year": 2021,
-    "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2024-01-31",
-    "build_date": "2021-10-23",
-    "author": null,
-    "note": "原发布帖提供 3.1.2 和 3.2.4 两版补丁。作者账号已注销，原下载入口能否使用待核。",
-    "sources": [
-      {
-        "url": "https://www.bilibili.com/video/BV1EK411a7nx/",
-        "label": "B 站",
-        "title": "B 站汉化发布与说明",
-        "by": "原账号已注销",
-        "role": "未核名",
-        "link": "历史视频",
-        "source_date": "2024-01-31"
-      }
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/1269950/",
-    "thumbnail": "covers/steam-1269950.jpg",
-    "thumbnail_width": 460,
-    "thumbnail_height": 215,
-    "chinese": "伙伴模拟器 1984",
-    "name_basis": "目录用名",
-    "build_id": "7583254",
-    "scope": "适用 v3.1.2／3.2.4 · 两套补丁，原账号已注销",
-    "date_type": "原帖发布",
-    "section": "局部或旧版",
-    "credit": "",
-    "changelog_url": "https://store.steampowered.com/news/app/1269950/",
-    "build_checked": "2026-12-20",
-    "release_date": "2021-02-19",
-    "log_date": "2021-07-27",
-    "log_timezone": "UTC+8",
-    "log_title": "Buddy Simulator 1984 [Update 3.2.3] | Some Small Fixes",
-    "log_version": "3.2.3",
-    "log_same_day": false,
-    "target_version": "v3.1.2／3.2.4",
-    "patch_date": null,
-    "patch_date_type": null,
-    "reference_date": "2024-01-31",
-    "reference_type": "原帖发布",
-    "version_checked": "2026-12-20",
-    "timing": "reference",
-    "timing_label": "仅有资料日期"
-  },
-  {
     "id": "steam:1546920",
     "appid": 1546920,
     "title": "动船事发",
@@ -45727,20 +45530,22 @@
     ],
     "year": 2021,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2022-02-24",
     "build_date": "2021-12-10",
     "author": "LMAO 汉化组",
-    "note": "《搏击骑士》对应 FIGHT KNIGHT。团队页注明游侠汉化组原创。搜《拳击骑士》《战斗骑士》时请核对英文名，别和《暴虐骑士》混淆。",
+    "note": "mmr86 发布，kingdom827 监制。首楼标明只翻译了部分剧情。请按 FIGHT KNIGHT 核对游戏，别与《暴虐骑士》混用。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/582",
-        "label": "老猫和一修",
-        "title": "《搏击骑士》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-7041067-1-1.html",
+        "label": "游侠论坛",
+        "title": "《搏击骑士》1.0汉化补丁发布 · LMAO 汉化组",
+        "by": "mmr86",
+        "role": "发帖",
+        "link": "汉化组原帖",
         "source_date": "2022-02-24",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/792120",
@@ -45757,12 +45562,12 @@
     "chinese": "搏击骑士",
     "name_basis": "中文游戏索引的参考译名",
     "build_id": "7858792",
-    "scope": "2022 年 2 月 PC 补丁，当前兼容性待核",
+    "scope": "原版 · 菜单、界面和部分剧情",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/582",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/582",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-7041067-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-7041067-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/792120/",
@@ -45773,14 +45578,15 @@
     "log_title": "Fight Knight Patch 4",
     "log_version": "Patch 4",
     "log_same_day": true,
-    "patch_date": "2022-02-24",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/582",
-    "version_checked": "2026-12-21",
-    "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2022-02-24",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-7041067-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:1620340",
@@ -45847,20 +45653,21 @@
     ],
     "year": 2021,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2015-12-14",
     "build_date": "2021-02-17",
     "author": "3DM 轩辕汉化组",
-    "note": "轩辕覆盖原作五章，适配 7 号升级档。新版商店构建能否直接覆盖待核。",
+    "note": "负责人柔软。公告分别列出本体整合版和独立汉化，适用于旧版原作，后续商店版本待核。",
     "sources": [
       {
-        "url": "https://dl.3dmgame.com/patch/66583.html",
+        "url": "https://www.3dmgame.com/news/201512/3537334.html",
         "label": "3DM",
-        "title": "《无主之地传说》全五章独立补丁 v6.0",
-        "link": "汉化组发布页",
-        "by": "3DM 轩辕汉化组",
-        "role": "发布",
-        "source_date": "2015-12-14"
+        "title": "《无主之地传说》3DM 轩辕汉化组发布说明",
+        "by": "skylark",
+        "role": "撰文",
+        "link": "署名公告",
+        "source_date": "2015-12-14",
+        "kind": "署名公告"
       }
     ],
     "platform": "Steam",
@@ -45873,9 +45680,9 @@
     "build_id": "6086951",
     "scope": "全五章 · 7 号升级档",
     "credit": "3DM 轩辕汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/66583.html",
-    "citation_url": "https://dl.3dmgame.com/patch/66583.html",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.3dmgame.com/news/201512/3537334.html",
+    "citation_url": "https://www.3dmgame.com/news/201512/3537334.html",
     "date_type": "补丁发布",
     "updated": null,
     "section": "局部或旧版",
@@ -45887,10 +45694,11 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://dl.3dmgame.com/patch/66583.html",
-    "version_checked": "2026-12-21",
+    "date_url": "https://www.3dmgame.com/news/201512/3537334.html",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:1812820",
@@ -46113,7 +45921,8 @@
         "date_url": "https://www.bilibili.com/video/BV1bqJ26AEkn/",
         "version_checked": "2026-12-21",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "局部或旧版",
@@ -46182,20 +45991,22 @@
     ],
     "year": 2021,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2021-11-01",
     "build_date": "2022-01-14",
     "author": "LMAO 汉化组",
-    "note": "LMAO 针对游戏 1.29 和 1.3323 分别发布过补丁。前者部分关卡可能保留英文菜单，现有联机版本的兼容性待核。",
+    "note": "LMAO 汉化组原帖于 11 月 10 日补充文本，对应游戏 1.3323。较早的游戏 1.29 使用另一版，部分关卡菜单保留英文。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/1080",
-        "label": "老猫和一修",
-        "title": "《螃蟹游戏》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-7020242-1-1.html",
+        "label": "游侠论坛",
+        "title": "《螃蟹游戏》LMAO 汉化组更新帖",
+        "by": "kingdom827",
+        "role": "监制",
+        "link": "汉化组原帖",
         "source_date": "2021-11-01",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/1782210",
@@ -46212,26 +46023,27 @@
     "chinese": "螃蟹游戏",
     "name_basis": "目录用名",
     "build_id": "8016883",
-    "scope": "游戏 1.29 与 1.3323 各有对应补丁",
+    "scope": "游戏 1.3323 · 联机待核",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/1080",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/1080",
+    "source_review": "改用团队原帖",
+    "entry_url": "https://game.ali213.net/thread-7020242-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-7020242-1-1.html",
     "date_type": "补丁更新",
-    "updated": "2021-11-10",
+    "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/1782210/",
     "build_checked": "2026-12-20",
     "release_date": "2021-10-29",
-    "target_version": "1.29",
-    "patch_date": "2021-11-01",
+    "target_version": "1.3323",
+    "patch_date": "2021-11-10",
     "patch_date_type": "补丁更新",
     "reference_date": null,
     "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/1080",
-    "version_checked": "2026-12-21",
+    "date_url": "https://game.ali213.net/thread-7020242-1-1.html",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:1271280",
@@ -46649,20 +46461,22 @@
     ],
     "year": 2020,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2019-06-24",
     "build_date": "2020-08-23",
     "author": "LMAO 汉化组",
-    "note": "LMAO 最初为游戏 0.74 发布补丁，后续另有适用 0.753 和 0.77 的版本。请按游戏版本选择。",
+    "note": "kingdom827 在原帖中分列多个版本。补丁 2.2 对应 0.77，2.1 对应 0.753，首版对应 0.74。后续正式版待核。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/422",
-        "label": "老猫和一修",
-        "title": "《小城镇》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-6527393-1-1.html",
+        "label": "游侠论坛",
+        "title": "《小城镇》2.2完整汉化补丁发布 · LMAO 汉化组",
+        "by": "kingdom827",
+        "role": "发帖",
+        "link": "汉化组原帖",
         "source_date": "2019-06-24",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/894940",
@@ -46679,12 +46493,12 @@
     "chinese": "小城镇",
     "name_basis": "目录用名",
     "build_id": "5447321",
-    "scope": "早期汉化 · 适用游戏 0.74、0.753、0.77",
+    "scope": "游戏 0.77 · 补丁 2.2，另有早期版本",
     "credit": "LMAO 汉化组",
-    "source_review": "同组修订说明与旧版发布页交叉核对，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/422",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/422",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-6527393-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-6527393-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/894940/",
@@ -46695,15 +46509,16 @@
     "log_title": "Littlewood v1.026",
     "log_version": "1.026",
     "log_same_day": true,
-    "target_version": "0.74",
-    "patch_date": "2019-06-24",
+    "target_version": "0.77",
+    "patch_date": "2019-07-17",
     "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/422",
-    "version_checked": "2026-12-21",
+    "reference_date": "2019-06-24",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-6527393-1-1.html",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:1196630",
@@ -46715,19 +46530,21 @@
     ],
     "year": 2020,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2021-01-27",
+    "checked": "2026-12-23",
+    "published": "2020-09-19",
     "build_date": "2022-06-18",
     "author": "3DM 汉化组",
-    "note": "开发者在 2021 年更新中宣布加入简中，汉化组随后声明停更。请先检查游戏内语言选项，后续版本和扩展内容待核。 论坛附件可能需要登录并回复。",
+    "note": "请先检查游戏内的语言设置。制作组说明游戏已更新官方中文，旧汉化停止维护。后续内容和扩展包待核。3DM 汉化组作品 PC-2020-018，监制小草。根据首楼公开索引核对，未验证当前附件。",
     "sources": [
       {
         "url": "https://bbs-3dm.gamehub.wiki/thread-6080597-1-1.html",
         "label": "3DM 论坛",
         "title": "3DM 汉化组发布帖与版本记录",
-        "link": "汉化组原帖",
-        "by": "3DM 汉化组",
-        "role": "发布"
+        "by": "小草",
+        "role": "监制",
+        "link": "团队原帖",
+        "source_date": "2020-09-19",
+        "kind": "团队原帖"
       },
       {
         "url": "https://store.steampowered.com/news/app/1196630",
@@ -46746,10 +46563,10 @@
     "build_id": "8961139",
     "scope": "PC 旧版 · 先检查语言菜单",
     "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
+    "source_review": "汉化组原帖及制作名单",
     "entry_url": "https://bbs-3dm.gamehub.wiki/thread-6080597-1-1.html",
     "citation_url": "https://bbs-3dm.gamehub.wiki/thread-6080597-1-1.html",
-    "date_type": "补丁更新",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/1196630/",
@@ -46762,12 +46579,13 @@
     "log_same_day": true,
     "patch_date": "2021-01-27",
     "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
+    "reference_date": "2020-09-19",
+    "reference_type": "原帖发布",
     "date_url": "https://bbs-3dm.gamehub.wiki/thread-6080597-1-1.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:1066890",
@@ -47378,19 +47196,21 @@
     ],
     "year": 2019,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
-    "published": "2026-09-16",
+    "checked": "2026-12-23",
+    "published": "2026-07-09",
     "build_date": "2026-11-21",
     "author": "3DM 汉化组",
-    "note": "3DM 论坛发布的是二代汉化。请与三代的补丁区分，论坛附件可能需要登录并回复。",
+    "note": "适用于二代，勿与三代补丁混用。论坛标注汉化 2.0。3DM 汉化组作品 PC-2026-04，监制小草。根据首楼公开索引核对，未验证当前附件。",
     "sources": [
       {
         "url": "https://bbs-3dm.gamehub.wiki/thread-6684240-1-1.html",
         "label": "3DM 论坛",
         "title": "3DM 汉化组发布帖与版本记录",
-        "link": "汉化组原帖",
-        "by": "3DM 汉化组",
-        "role": "发布"
+        "by": "小草",
+        "role": "监制",
+        "link": "团队原帖",
+        "source_date": "2026-07-09",
+        "kind": "团队原帖"
       },
       {
         "url": "https://store.steampowered.com/news/app/505230",
@@ -47409,10 +47229,10 @@
     "build_id": "26592261",
     "scope": "二代 · PC 简中",
     "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
+    "source_review": "汉化组原帖及制作名单",
     "entry_url": "https://bbs-3dm.gamehub.wiki/thread-6684240-1-1.html",
     "citation_url": "https://bbs-3dm.gamehub.wiki/thread-6684240-1-1.html",
-    "date_type": "补丁更新",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/505230/",
@@ -47425,12 +47245,13 @@
     "log_same_day": false,
     "patch_date": "2026-09-16",
     "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
+    "reference_date": "2026-07-09",
+    "reference_type": "原帖发布",
     "date_url": "https://bbs-3dm.gamehub.wiki/thread-6684240-1-1.html",
-    "version_checked": "2026-12-21",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:1082710",
@@ -47662,20 +47483,22 @@
     ],
     "year": 2018,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2018-10-19",
     "build_date": "2020-12-08",
     "author": "LMAO 汉化组",
-    "note": "《反派英雄》对应 Underhero，同名搜索中的 Antihero 是另一款游戏。初版优先翻译第一章。另附 2018 年 10 月 25 日的 v2.0 修订说明，现行版本能否兼容仍待核实。",
+    "note": "kingdom827 的 Underhero 原帖说明早期优先汉化第一章，2.0 修复问题，未承诺全剧情覆盖。请与 Antihero 区分。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/267",
-        "label": "老猫和一修",
-        "title": "《反派英雄》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-6424841-1-1.html",
+        "label": "游侠论坛",
+        "title": "《反派英雄》2.0汉化补丁发布 · LMAO 汉化组",
+        "by": "kingdom827",
+        "role": "发帖",
+        "link": "汉化组原帖",
         "source_date": "2018-10-19",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/573320",
@@ -47692,12 +47515,12 @@
     "chinese": "反派英雄",
     "name_basis": "目录别名",
     "build_id": "5938432",
-    "scope": "初版优先汉化第一章，另附 v2.0 说明",
+    "scope": "原版 · 先译第一章，2.0 修复问题",
     "credit": "LMAO 汉化组",
-    "source_review": "同组修订说明与旧版发布页交叉核对，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/267",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/267",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-6424841-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-6424841-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/573320/",
@@ -47708,14 +47531,15 @@
     "log_title": "SUMMER SALE & Underhero 4.1.3 Patch notes!",
     "log_version": "4.1.3",
     "log_same_day": false,
-    "patch_date": "2018-10-19",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/267",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2018-10-19",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-6424841-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:456750",
@@ -48146,47 +47970,21 @@
     "aliases": [],
     "year": 2018,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
-    "published": "2019-01-08",
+    "checked": "2026-12-23",
+    "published": "2019-01-11",
     "build_date": "2018-11-03",
     "author": "3DM 汉化组",
-    "note": "3DM 汉化组在补丁页说明采用 PS4 官方繁中译文，游戏语言要选日语，适用 20181102 版。后来贴吧、其乐的一键包是另一条线索，贴吧有失效和闪退反馈，未确认与这份文件相同。",
+    "note": "监制小草，执行 Setsuna。公告说明该版移植 PS4 官方繁中，游戏语言须为日语。另有改包失效或闪退反馈，不混作同一文件。",
     "sources": [
       {
-        "url": "https://dl.3dmgame.com/patch/133378.html",
+        "url": "https://www.3dmgame.com/news/201901/3753309.html",
         "label": "3DM",
-        "title": "3DM 汉化组发布《鲁弗兰》PC 汉化 v1.0",
-        "link": "汉化组发布页",
-        "source_date": "2019-01-08",
-        "by": "3DM 汉化组",
-        "role": "发布"
-      },
-      {
-        "url": "https://keylol.com/t669789-1-1",
-        "label": "其乐",
-        "title": "鲁弗兰的地下迷宫与魔女的旅团 一键汉化包",
-        "link": "一键包记录",
-        "source_date": "2020-12-24",
-        "by": "のの不想想名字",
-        "role": "发布"
-      },
-      {
-        "url": "https://tieba.baidu.com/p/6999118467",
-        "label": "百度贴吧",
-        "title": "历史原帖",
-        "link": "历史原帖",
-        "by": "贴吧用户_58yJ7ZK",
-        "role": "发帖",
-        "source_date": "2020-10-05"
-      },
-      {
-        "url": "https://tieba.baidu.com/p/6999118467?pid=137171509682#137171509682",
-        "label": "百度贴吧",
-        "title": "15 楼改包",
-        "link": "15 楼改包",
-        "by": "小斷憂鬱中",
-        "role": "发帖",
-        "source_date": "2020-12-24"
+        "title": "《鲁弗兰的地下迷宫与魔女之旅团》3DM 汉化组发布说明",
+        "by": "小草",
+        "role": "监制",
+        "link": "署名公告",
+        "source_date": "2019-01-11",
+        "kind": "署名公告"
       }
     ],
     "platform": "Steam",
@@ -48197,12 +47995,12 @@
     "chinese": "鲁弗兰的地下迷宫与魔女之旅团",
     "name_basis": "目录用名",
     "build_id": "3256141",
-    "scope": "初代日文版 20181102，3DM。另附的贴吧改包有失效及闪退反馈",
+    "scope": "初代日文版 20181102 · 另有旧改包失效反馈",
     "credit": "3DM 汉化组",
-    "source_review": "补到汉化组旧版，后续一键包另核",
-    "entry_url": "https://dl.3dmgame.com/patch/133378.html",
-    "citation_url": "https://dl.3dmgame.com/patch/133378.html",
-    "date_type": "页面标注",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.3dmgame.com/news/201901/3753309.html",
+    "citation_url": "https://www.3dmgame.com/news/201901/3753309.html",
+    "date_type": "公告发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/566540/",
@@ -48211,12 +48009,13 @@
     "target_version": "20181102",
     "patch_date": null,
     "patch_date_type": null,
-    "reference_date": "2019-01-08",
-    "reference_type": "页面标注",
-    "date_url": "https://dl.3dmgame.com/patch/133378.html",
-    "version_checked": "2026-12-21",
+    "reference_date": "2019-01-11",
+    "reference_type": "公告发布",
+    "date_url": "https://www.3dmgame.com/news/201901/3753309.html",
+    "version_checked": "2026-12-23",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:672230",
@@ -48407,7 +48206,8 @@
         "date_url": "https://github.com/newbility/Cosmic_Star_Heroine_CN/releases",
         "version_checked": "2026-12-21",
         "timing": "newer_patch",
-        "timing_label": "汉化更新较晚"
+        "timing_label": "汉化更新较晚",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       },
       {
         "name": "aaaewawea · AI 汉化",
@@ -48621,20 +48421,22 @@
     ],
     "year": 2017,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2018-12-10",
     "build_date": "2022-01-20",
     "author": "LMAO 汉化组",
-    "note": "LMAO 在 2018 年 12 月 10 日的《战斗狂怒》页面注明翻译了全部文本。小黑盒「感觉剧情不如」另有 3DM 与备份安装说明，其乐的 cailei110 也分享过补丁。这几份备份是否同版未核实。",
+    "note": "kingdom827 发布并监制。帖子称已翻译全部文本。另有小黑盒和其乐备份说明，不能据此认定是同一译本。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/556",
-        "label": "老猫和一修",
-        "title": "《战斗狂怒》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-6450907-1-1.html",
+        "label": "游侠论坛",
+        "title": "《战斗狂怒》完整汉化补丁发布 · LMAO 汉化组",
+        "by": "kingdom827",
+        "role": "发帖",
+        "link": "汉化组原帖",
         "source_date": "2018-12-10",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/674520/view/4237325463669975039",
@@ -48669,12 +48471,12 @@
     "chinese": "战斗狂怒",
     "name_basis": "目录用名",
     "build_id": "8051976",
-    "scope": "2018 年 PC 旧版，团队标注全文本汉化",
+    "scope": "原版 · 全文本汉化",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/556",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/556",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-6450907-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-6450907-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/674520/",
@@ -48685,14 +48487,15 @@
     "log_title": "Minor update (220120)",
     "log_version": "220120",
     "log_same_day": false,
-    "patch_date": "2018-12-10",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/556",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2018-12-10",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-6450907-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:304930",
@@ -48765,20 +48568,22 @@
     ],
     "year": 2017,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
-    "published": "2018-04-10",
+    "checked": "2026-12-23",
+    "published": "2018-04-09",
     "build_date": "2021-01-28",
     "author": "LMAO 汉化组",
-    "note": "LMAO 发布初版后又为游戏 20180323 版做了补译。另有玩家提到适用游戏 2021.1.20.1 的 FishBlade 版本，尚缺原发布说明。",
+    "note": "ewordghost 发布并监制。汉化 1.5 和 2.0 补充文本。另有玩家提过 FishBlade 的其他版本，尚缺原发布说明。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/841",
-        "label": "老猫和一修",
-        "title": "《热能标记》旧版汉化",
-        "link": "团队汉化页",
-        "source_date": "2018-04-10",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "url": "https://game.ali213.net/thread-6359333-1-1.html",
+        "label": "游侠论坛",
+        "title": "《热能标记》2.0汉化补丁发布 · LMAO 汉化组",
+        "by": "ewordghost",
+        "role": "发帖",
+        "link": "汉化组原帖",
+        "source_date": "2018-04-09",
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/268130",
@@ -48801,12 +48606,12 @@
     "chinese": "热能标记",
     "name_basis": "目录用名",
     "build_id": "6124596",
-    "scope": "初版及 20180323 版补译",
+    "scope": "游戏 20180323 版 · 补丁 2.0",
     "credit": "LMAO 汉化组",
-    "source_review": "同组修订说明与旧版发布页交叉核对，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/841",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/841",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-6359333-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-6359333-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/268130/",
@@ -48817,14 +48622,16 @@
     "log_title": "New Patch: 2021.1.20.1",
     "log_version": "2021.1.20.1",
     "log_same_day": true,
-    "patch_date": "2018-04-10",
+    "target_version": "20180323",
+    "patch_date": "2018-04-17",
     "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/841",
-    "version_checked": "2026-12-21",
+    "reference_date": "2018-04-09",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-6359333-1-1.html",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:583470",
@@ -48837,20 +48644,22 @@
     ],
     "year": 2017,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2017-07-13",
     "build_date": "2020-01-16",
     "author": "LMAO 汉化组",
-    "note": "LMAO 的全文本汉化对应 The End Is Nigh。SteamChineseChecker 对该旧补丁标有安装后可能报错的提示。只核到历史发布记录，尚不能确认现行构建可用。",
+    "note": "kingdom827 发布，ewordghost 监制。英文名为 The End Is Nigh。SteamChineseChecker 有安装可能报错的记录，未核实现行版本可用。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/989",
-        "label": "老猫和一修",
-        "title": "《终结将至》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://game.ali213.net/thread-6260568-1-1.html",
+        "label": "游侠论坛",
+        "title": "《终结将至》汉化补丁发布 · LMAO 汉化组",
+        "by": "kingdom827",
+        "role": "发帖",
+        "link": "汉化组原帖",
         "source_date": "2017-07-13",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/583470",
@@ -48867,12 +48676,12 @@
     "chinese": "终结将至",
     "name_basis": "目录用名",
     "build_id": "4574492",
-    "scope": "2017 年旧版，另有安装报错反馈",
+    "scope": "原版 · 有安装报错反馈",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/989",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/989",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-6260568-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-6260568-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/583470/",
@@ -48883,14 +48692,15 @@
     "log_title": "The End is Nigh STEAM WORKSHOP Update!",
     "log_version": null,
     "log_same_day": false,
-    "patch_date": "2017-07-13",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/989",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2017-07-13",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-6260568-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:571310",
@@ -48922,20 +48732,21 @@
         ],
         "year": 2017,
         "status": "局部或旧版",
-        "checked": "2026-12-20",
+        "checked": "2026-12-23",
         "published": "2017-09-23",
         "build_date": null,
         "author": "3DM 汉化组",
-        "note": "发布说明写明文本取自官方中文，3DM 提供 PC 版适配。请先在游戏内检查语言设置。",
+        "note": "小草监制，Setsuna 执行。该版沿用官方译文，在 PC 上适配。请先检查游戏内的语言设置。",
         "sources": [
           {
             "url": "https://www.3dmgame.com/news/201709/3689583.html",
             "label": "3DM",
             "title": "《蒸汽世界：挖掘2》PC 版汉化发布说明",
-            "link": "发布公告",
-            "by": "3DM 汉化组",
-            "role": "发布",
-            "source_date": "2017-09-23"
+            "by": "小草",
+            "role": "监制",
+            "link": "署名公告",
+            "source_date": "2017-09-23",
+            "kind": "署名公告"
           },
           {
             "url": "https://store.steampowered.com/news/app/571310",
@@ -48950,7 +48761,7 @@
         "name": "原有中文记录",
         "scope": "PC 版 · 沿用官方译文",
         "credit": "3DM 汉化组",
-        "source_review": "官方文本适配",
+        "source_review": "核对团队、制作名单和署名公告",
         "entry_url": "https://www.3dmgame.com/news/201709/3689583.html",
         "citation_url": "https://www.3dmgame.com/news/201709/3689583.html",
         "date_type": "补丁发布",
@@ -48961,9 +48772,10 @@
         "reference_date": null,
         "reference_type": null,
         "date_url": "https://www.3dmgame.com/news/201709/3689583.html",
-        "version_checked": "2026-12-20",
+        "version_checked": "2026-12-23",
         "timing": "newer_patch",
-        "timing_label": "汉化更新较晚"
+        "timing_label": "汉化更新较晚",
+        "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
       },
       {
         "name": "《蒸汽世界：挖掘2》作者合集版",
@@ -49001,8 +48813,8 @@
       }
     ],
     "status": "局部或旧版",
-    "note": "发布说明写明文本取自官方中文，3DM 提供 PC 版适配。请先在游戏内检查语言设置。",
-    "checked": "2026-12-21",
+    "note": "小草监制，Setsuna 执行。该版沿用官方译文，在 PC 上适配。请先检查游戏内的语言设置。",
+    "checked": "2026-12-23",
     "published": "2017-09-23",
     "author": "3DM 汉化组、onezhazha",
     "sources": [
@@ -49010,10 +48822,11 @@
         "url": "https://www.3dmgame.com/news/201709/3689583.html",
         "label": "3DM",
         "title": "《蒸汽世界：挖掘2》PC 版汉化发布说明",
-        "link": "发布公告",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2017-09-23"
+        "by": "小草",
+        "role": "监制",
+        "link": "署名公告",
+        "source_date": "2017-09-23",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/571310",
@@ -49050,17 +48863,21 @@
     ],
     "year": 2017,
     "status": "局部或旧版",
-    "checked": "2026-12-19",
+    "checked": "2026-12-23",
     "published": "2017-05-27",
     "build_date": "2017-07-19",
     "author": "3DM 汉化组",
-    "note": "PC 独立简中发布，另有 CodeBay 繁中。现行构建兼容性待核。",
+    "note": "小草监制，Setsuna 执行。PC 旧版简中，另有 CodeBay 的繁中译本，现行版本兼容性待核。",
     "sources": [
       {
         "url": "https://www.3dmgame.com/news/201705/3658369.html",
         "label": "3DM",
         "title": "汉化发布或项目说明",
-        "link": "发布报道"
+        "by": "小草",
+        "role": "监制",
+        "link": "署名公告",
+        "source_date": "2017-05-27",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/493200",
@@ -49078,8 +48895,10 @@
     "name_basis": "目录用名",
     "build_id": "1944567",
     "scope": "PC 简中，另有繁中版本",
-    "section": "局部或旧版",
     "credit": "3DM 汉化组",
+    "source_review": "核对团队、制作名单和署名公告",
+    "date_type": "补丁发布",
+    "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/493200/",
     "build_checked": "2026-12-20",
     "release_date": "2017-05-27",
@@ -49092,11 +48911,11 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_type": "补丁发布",
     "date_url": "https://www.3dmgame.com/news/201705/3658369.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:439190",
@@ -49108,29 +48927,21 @@
     ],
     "year": 2016,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2018-10-07",
     "build_date": "2018-10-06",
     "author": "3DM 汉化组",
-    "note": "重制版用 3DM 汉化组的补丁。2016 年原版请查看轩辕汉化组的公告。",
+    "note": "重制版由小草监制，Setsuna 执行。另附 2016 年原版的轩辕汉化组公告，两种游戏版本请分开核对。",
     "sources": [
-      {
-        "url": "https://dl.3dmgame.com/patch/129370.html",
-        "label": "3DM",
-        "title": "《传说：命运之路》重制版简中补丁 v1.0",
-        "link": "重制版补丁",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2018-10-07"
-      },
       {
         "url": "https://www.3dmgame.com/news/201810/3746777.html",
         "label": "3DM",
-        "title": "3DM 重制版汉化说明",
-        "link": "重制版发布公告",
-        "by": "绿皮",
-        "role": "编辑",
-        "source_date": "2018-10-07"
+        "title": "《传说：命运之路》3DM 汉化组发布说明",
+        "by": "小草",
+        "role": "监制",
+        "link": "署名公告",
+        "source_date": "2018-10-07",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/439190/view/2447035533298986867",
@@ -49141,11 +48952,12 @@
       {
         "url": "https://www.3dmgame.com/news/201604/3559074.html",
         "label": "3DM",
-        "title": "3DM 轩辕汉化组的 2016 年原版完整汉化 v2.0",
+        "title": "2016 年原版轩辕汉化组公告",
         "link": "2016 原版",
         "by": "3DM 轩辕汉化组",
         "role": "发布",
-        "source_date": "2016-04-16"
+        "source_date": "2016-04-16",
+        "kind": "署名公告"
       }
     ],
     "platform": "Steam",
@@ -49156,10 +48968,10 @@
     "chinese": "传说：命运之路",
     "name_basis": "中文名称索引",
     "build_id": "3032916",
-    "scope": "2018 重制版 · 原版另见旧帖",
+    "scope": "2018 重制版 · 2016 原版另见旧公告",
     "credit": "3DM 汉化组",
-    "source_review": "按游戏版本分列",
-    "entry_url": "https://dl.3dmgame.com/patch/129370.html",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.3dmgame.com/news/201810/3746777.html",
     "citation_url": "https://www.3dmgame.com/news/201810/3746777.html",
     "date_type": "补丁发布",
     "updated": null,
@@ -49177,9 +48989,10 @@
     "reference_date": null,
     "reference_type": null,
     "date_url": "https://www.3dmgame.com/news/201810/3746777.html",
-    "version_checked": "2026-12-21",
+    "version_checked": "2026-12-23",
     "timing": "newer_patch",
-    "timing_label": "汉化更新较晚"
+    "timing_label": "汉化更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:409890",
@@ -49304,85 +49117,6 @@
     "name_basis": "汉化发布用名",
     "changelog_url": "https://store.steampowered.com/news/app/364390/",
     "build_checked": "2026-12-20"
-  },
-  {
-    "id": "steam:251270",
-    "appid": 251270,
-    "title": "尸体派对",
-    "english": "Corpse Party",
-    "aliases": [
-      "Corpse Party",
-      "Corpse Party（尸体派对）"
-    ],
-    "year": 2016,
-    "status": "局部或旧版",
-    "checked": "2026-12-21",
-    "published": "2016-04-28",
-    "build_date": "2017-12-19",
-    "author": "LMAO 汉化组",
-    "note": "LMAO 的旧补丁以菜单为主，移植作者反馈它已失效。另附集积地栖姬重做的 BC v0.905，沿用 2021 年版译文，新增文本用 DeepL 翻译。仍有少量错位、错字，领取方式待核。",
-    "sources": [
-      {
-        "url": "https://www.lmaoyx.com/pc/laomao/439",
-        "label": "老猫和一修",
-        "title": "《尸体派对》2016 年 PC 版菜单补丁",
-        "link": "团队汉化页",
-        "source_date": "2016-04-28",
-        "by": "LMAO 汉化组",
-        "role": "发布"
-      },
-      {
-        "url": "https://store.steampowered.com/news/app/251270",
-        "label": "Steam",
-        "title": "Steam 构建或开发者更新公告",
-        "link": "更新记录"
-      },
-      {
-        "url": "https://www.bilibili.com/video/BV1bqD2B3EDc/",
-        "label": "B 站",
-        "title": "Blood Covered 2016 年 PC 版汉化移植 v0.905",
-        "link": "移植作者视频",
-        "source_date": "2026-04-12",
-        "by": "集积地栖姬",
-        "role": "投稿"
-      },
-      {
-        "url": "https://www.xiaoheihe.cn/app/bbs/link/895c71c44047",
-        "label": "小黑盒",
-        "title": "唐年月華转告 BC 和 BS 两部的 PC 版汉化",
-        "link": "小黑盒转告",
-        "source_date": "2026-04-13",
-        "by": "唐年月華",
-        "role": "发布"
-      }
-    ],
-    "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/251270/",
-    "thumbnail": "covers/steam-251270.webp",
-    "thumbnail_width": 216,
-    "thumbnail_height": 101,
-    "chinese": "尸体派对",
-    "name_basis": "项目或社区用名",
-    "build_id": "2379839",
-    "scope": "2016 年 PC 版，主要翻译菜单",
-    "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/439",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/439",
-    "date_type": "补丁更新",
-    "updated": null,
-    "section": "局部或旧版",
-    "changelog_url": "https://store.steampowered.com/news/app/251270/",
-    "build_checked": "2026-12-20",
-    "release_date": "2016-04-26",
-    "patch_date": "2016-04-28",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/439",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
   },
   {
     "id": "steam:378610",
@@ -49779,17 +49513,20 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-19",
+    "checked": "2026-12-23",
     "published": "2019-12-05",
     "build_date": "2025-08-12",
     "author": "CodeBay",
-    "note": "按初代 Axiom Verge 核对的 PC 繁中模组发布。版本与 Steam 构建待核。",
+    "note": "初代 Axiom Verge 的繁中模组，翻译、技术和测试均由 nick.exe 署名。请核对作者列出的游戏版本。",
     "sources": [
       {
         "url": "https://www.codebay.in/2019/12/axiomverge-cht-mod.html",
         "label": "CodeBay",
         "title": "汉化发布或项目说明",
-        "link": "项目页"
+        "by": "nick.exe",
+        "role": "发布",
+        "link": "作者原文",
+        "source_date": "2019-12-05"
       },
       {
         "url": "https://store.steampowered.com/news/app/332200",
@@ -49807,8 +49544,10 @@
     "name_basis": "目录用名",
     "build_id": "19558419",
     "scope": "适用 v1.58 · Steam 繁中，其他版本另核",
+    "credit": "nick.exe",
+    "source_review": "按 CodeBay 原文的制作名单署名",
+    "date_type": "原帖发布",
     "section": "局部或旧版",
-    "credit": "CodeBay",
     "changelog_url": "https://store.steampowered.com/news/app/332200/",
     "build_checked": "2026-12-20",
     "release_date": "2015-05-14",
@@ -49822,9 +49561,8 @@
     "patch_date_type": null,
     "reference_date": "2019-12-05",
     "reference_type": "原帖发布",
-    "date_type": "原帖发布",
     "date_url": "https://www.codebay.in/2019/12/axiomverge-cht-mod.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "reference",
     "timing_label": "仅有资料日期"
   },
@@ -49840,20 +49578,22 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
-    "published": "2015-10-16",
+    "checked": "2026-12-23",
+    "published": "2015-10-14",
     "build_date": "2019-05-03",
     "author": "LMAO 汉化组",
-    "note": "团队页标注全文本汉化，当时的标题为 Assault Android Cactus。商店现用的 Cactus+ 包含新增内容，旧补丁能否支持尚未核实。",
+    "note": "ewordghost 发帖，与 kingdom827 一同监制。制作组声明已翻译当时的全部文本，Cactus+ 新增内容能否使用待核。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/259",
-        "label": "老猫和一修",
-        "title": "《卡图斯：进击的机器人》旧版汉化",
-        "link": "团队汉化页",
-        "source_date": "2015-10-16",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "url": "https://game.ali213.net/thread-5930878-1-1.html",
+        "label": "游侠论坛",
+        "title": "《卡图斯：进击的机器人》汉化补丁发布 · LMAO 汉化组",
+        "by": "ewordghost",
+        "role": "发帖",
+        "link": "汉化组原帖",
+        "source_date": "2015-10-14",
+        "kind": "团队原帖",
+        "protection_warning": true
       },
       {
         "url": "https://store.steampowered.com/news/app/250110",
@@ -49870,12 +49610,12 @@
     "chinese": "卡图斯：进击的机器人",
     "name_basis": "目录用名",
     "build_id": "3789944",
-    "scope": "2015 年 PC 初版，增强版新增内容待核",
+    "scope": "2015 年 PC 原版 · Cactus+ 内容待核",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/259",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/259",
-    "date_type": "补丁更新",
+    "source_review": "汉化组原帖、版本和制作名单",
+    "entry_url": "https://game.ali213.net/thread-5930878-1-1.html",
+    "citation_url": "https://game.ali213.net/thread-5930878-1-1.html",
+    "date_type": "原帖发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/250110/",
@@ -49886,14 +49626,15 @@
     "log_title": "Assault Android Cactus+",
     "log_version": null,
     "log_same_day": false,
-    "patch_date": "2015-10-16",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/259",
-    "version_checked": "2026-12-21",
-    "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2015-10-14",
+    "reference_type": "原帖发布",
+    "date_url": "https://game.ali213.net/thread-5930878-1-1.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:355970",
@@ -50061,29 +49802,21 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2015-12-19",
     "build_date": "2016-11-24",
     "author": "3DM 轩辕汉化组",
-    "note": "本条对应 3DM 轩辕汉化组的 PC 版。扑家另有翻译，两者安装文件请分开核对。",
+    "note": "轩辕版由柔软负责。另有扑家译本，安装文件请分开核对。",
     "sources": [
-      {
-        "url": "https://dl.3dmgame.com/patch/66770.html",
-        "label": "3DM",
-        "title": "《她的故事》3DM 轩辕简中补丁 v1.0",
-        "link": "独立补丁",
-        "by": "3DM 轩辕汉化组",
-        "role": "发布",
-        "source_date": "2015-12-19"
-      },
       {
         "url": "https://www.3dmgame.com/news/201512/3538288.html",
         "label": "3DM",
-        "title": "3DM 轩辕汉化发布说明与人员表",
-        "link": "发布公告",
+        "title": "《她的故事》3DM 轩辕汉化组发布说明",
         "by": "skylark",
-        "role": "编辑",
-        "source_date": "2015-12-19"
+        "role": "撰文",
+        "link": "署名公告",
+        "source_date": "2015-12-19",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/368370",
@@ -50102,8 +49835,8 @@
     "build_id": "1470325",
     "scope": "PC 轩辕版",
     "credit": "3DM 轩辕汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/66770.html",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.3dmgame.com/news/201512/3538288.html",
     "citation_url": "https://www.3dmgame.com/news/201512/3538288.html",
     "date_type": "补丁发布",
     "updated": null,
@@ -50121,9 +49854,10 @@
     "reference_date": null,
     "reference_type": null,
     "date_url": "https://www.3dmgame.com/news/201512/3538288.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:327220",
@@ -50136,17 +49870,21 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-19",
+    "checked": "2026-12-23",
     "published": "2017-08-19",
     "build_date": "2023-08-18",
     "author": "3DM 汉化组",
-    "note": "有旧版补丁发布及独立汉化提取记录。当前构建、译文覆盖和下载状态待核。",
+    "note": "小草监制，Setsuna 执行。对应旧版游戏，后续提取版与原包的关系待核。",
     "sources": [
       {
         "url": "https://www.3dmgame.com/news/201708/3681067.html",
         "label": "3DM",
         "title": "汉化发布或项目说明",
-        "link": "发布报道"
+        "by": "Deego",
+        "role": "撰文",
+        "link": "署名公告",
+        "source_date": "2017-08-19",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/327220",
@@ -50164,8 +49902,10 @@
     "name_basis": "目录用名",
     "build_id": "11935296",
     "scope": "适用 v1.1.0214 · 3DM 简中",
-    "section": "局部或旧版",
     "credit": "3DM 汉化组",
+    "source_review": "核对团队、制作名单和署名公告",
+    "date_type": "补丁发布",
+    "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/327220/",
     "build_checked": "2026-12-20",
     "release_date": "2015-07-02",
@@ -50179,11 +49919,11 @@
     "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
-    "date_type": "补丁发布",
     "date_url": "https://www.3dmgame.com/news/201708/3681067.html",
-    "version_checked": "2026-12-21",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:343780",
@@ -50337,29 +50077,21 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2015-05-20",
     "build_date": "2018-03-29",
     "author": "3DM 轩辕汉化组",
-    "note": "按 v1.064 制作。导演剪辑版与后续更新的适配情况待核。",
+    "note": "负责人不死鸟。公告同时列出制作名单和游戏版本，导演剪辑版及后来更新的适配情况待核。",
     "sources": [
-      {
-        "url": "https://dl.3dmgame.com/patch/59237.html",
-        "label": "3DM",
-        "title": "《彩度战队》轩辕汉化组独立补丁 v1.0",
-        "link": "补丁页",
-        "by": "3DM 轩辕汉化组",
-        "role": "发布",
-        "source_date": "2015-05-20"
-      },
       {
         "url": "https://www.3dmgame.com/news/201505/3500477.html",
         "label": "3DM",
-        "title": "3DM 轩辕汉化组发布完整汉化，列出制作名单",
-        "link": "发布公告",
-        "by": "skylark",
-        "role": "编辑",
-        "source_date": "2015-05-20"
+        "title": "《彩度战队》3DM 轩辕汉化组发布说明",
+        "by": "不死鸟",
+        "role": "负责人",
+        "link": "署名公告",
+        "source_date": "2015-05-20",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/251130",
@@ -50378,8 +50110,8 @@
     "build_id": "2645106",
     "scope": "游戏 v1.064 · PC 简中",
     "credit": "3DM 轩辕汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/59237.html",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.3dmgame.com/news/201505/3500477.html",
     "citation_url": "https://www.3dmgame.com/news/201505/3500477.html",
     "date_type": "补丁发布",
     "updated": null,
@@ -50398,9 +50130,10 @@
     "reference_date": null,
     "reference_type": null,
     "date_url": "https://www.3dmgame.com/news/201505/3500477.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:303210",
@@ -50423,7 +50156,9 @@
         "url": "https://keylol.com/t186780-1-1",
         "label": "其乐",
         "title": "汉化发布或项目说明",
-        "link": "原帖"
+        "by": "起源汉化组",
+        "role": "署名",
+        "link": "论坛帖"
       }
     ],
     "platform": "Steam",
@@ -50527,20 +50262,21 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2017-09-21",
     "build_date": null,
     "author": "3DM 汉化组",
-    "note": "3DM 补丁下载页已标“暂未上线”。可对照发布公告与其乐两次提取版分享，补档可用性待核。",
+    "note": "小草监制，Setsuna 执行。仅核到公告，之前的补丁页未提供可用下载。其乐另有两篇提取版分享，补档可用性待核。",
     "sources": [
       {
         "url": "https://www.3dmgame.com/news/201709/3689053.html",
         "label": "3DM",
         "title": "《桑塔与海盗的诅咒》汉化发布说明与制作名单",
-        "link": "汉化组公告",
-        "by": "3DM 汉化组",
-        "role": "发布",
-        "source_date": "2017-09-21"
+        "by": "小草",
+        "role": "监制",
+        "link": "署名公告",
+        "source_date": "2017-09-21",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/345820/view/423686857829358195",
@@ -50578,7 +50314,7 @@
     "release_date": "2015-04-24",
     "scope": "PC 正式版简中 · 下载待核",
     "credit": "3DM 汉化组",
-    "source_review": "制作方发布",
+    "source_review": "核对团队、制作名单和署名公告",
     "entry_url": "https://www.3dmgame.com/news/201709/3689053.html",
     "citation_url": "https://www.3dmgame.com/news/201709/3689053.html",
     "date_type": "补丁发布",
@@ -50596,9 +50332,10 @@
     "reference_date": null,
     "reference_type": null,
     "date_url": "https://www.3dmgame.com/news/201709/3689053.html",
-    "version_checked": "2026-12-20",
+    "version_checked": "2026-12-23",
     "timing": "incomplete",
-    "timing_label": "日期不足"
+    "timing_label": "日期不足",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:291650",
@@ -50732,29 +50469,21 @@
     ],
     "year": 2015,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2016-10-31",
     "build_date": "2021-03-19",
     "author": "3DM 轩辕汉化组",
-    "note": "轩辕汉化组制作，负责人柔软。发布公告注明支持正版。",
+    "note": "负责人柔软。公告列出校对、翻译和技术人员，适用于当时的 PC 正式版。",
     "sources": [
-      {
-        "url": "https://dl.3dmgame.com/patch/84421.html",
-        "label": "3DM",
-        "title": "《矛盾：找出骗子》3DM 轩辕汉化组补丁 v1.0",
-        "link": "汉化组发布页",
-        "by": "3DM 轩辕汉化组",
-        "role": "发布",
-        "source_date": "2016-10-31"
-      },
       {
         "url": "https://www.3dmgame.com/news/201610/3603974.html",
         "label": "3DM",
-        "title": "3DM 发布 v1.0 完整汉化与人员表",
-        "link": "发布公告",
-        "by": "liyunfei",
-        "role": "编辑",
-        "source_date": "2016-10-31"
+        "title": "《矛盾：找出骗子》3DM 轩辕汉化组发布说明",
+        "by": "柔软",
+        "role": "负责人",
+        "link": "署名公告",
+        "source_date": "2016-10-31",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/373390",
@@ -50773,10 +50502,10 @@
     "build_id": "6402204",
     "scope": "PC 完整版简中",
     "credit": "3DM 轩辕汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/84421.html",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.3dmgame.com/news/201610/3603974.html",
     "citation_url": "https://www.3dmgame.com/news/201610/3603974.html",
-    "date_type": "补丁更新",
+    "date_type": "补丁发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/373390/",
@@ -50788,13 +50517,14 @@
     "log_version": null,
     "log_same_day": false,
     "patch_date": "2016-10-31",
-    "patch_date_type": "补丁更新",
+    "patch_date_type": "补丁发布",
     "reference_date": null,
     "reference_type": null,
     "date_url": "https://www.3dmgame.com/news/201610/3603974.html",
-    "version_checked": "2026-12-21",
+    "version_checked": "2026-12-23",
     "timing": "newer_game",
-    "timing_label": "游戏更新较晚"
+    "timing_label": "游戏更新较晚",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:335000",
@@ -51048,20 +50778,21 @@
     ],
     "year": 2014,
     "status": "局部或旧版",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": "2014-09-26",
     "build_date": null,
     "author": "3DM 轩辕汉化组",
-    "note": "请先核对游戏名称与启动项。Redux 版需要另找匹配文件。",
+    "note": "负责人 Sead。公告公开的是较早的译本，不能用它核对后来修订的文件。Redux 版需要另找匹配资源。",
     "sources": [
       {
-        "url": "https://dl.3dmgame.com/patch/50654.html",
+        "url": "https://www.3dmgame.com/news/201409/3375505.html",
         "label": "3DM",
-        "title": "《伊森卡特的消失》原版独立补丁 v4.0",
-        "link": "汉化组发布页",
-        "by": "3DM 轩辕汉化组",
-        "role": "发布",
-        "source_date": "2014-09-26"
+        "title": "《伊森卡特的消失之谜》3DM 轩辕汉化组发布说明",
+        "by": "Sead",
+        "role": "负责人",
+        "link": "旧版公告",
+        "source_date": "2014-09-26",
+        "kind": "署名公告"
       }
     ],
     "platform": "Steam",
@@ -51073,12 +50804,12 @@
     "name_basis": "目录用名",
     "build_id": "481110",
     "release_date": "2014-09-26",
-    "scope": "PC 原版 · 不含 Redux",
+    "scope": "PC 原版 · 仅旧版公告，不含 Redux",
     "credit": "3DM 轩辕汉化组",
-    "source_review": "制作方发布",
-    "entry_url": "https://dl.3dmgame.com/patch/50654.html",
-    "citation_url": "https://dl.3dmgame.com/patch/50654.html",
-    "date_type": "页面整理",
+    "source_review": "换为可核实的早期公告",
+    "entry_url": "https://www.3dmgame.com/news/201409/3375505.html",
+    "citation_url": "https://www.3dmgame.com/news/201409/3375505.html",
+    "date_type": "公告发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/258520/",
@@ -51091,11 +50822,12 @@
     "patch_date": null,
     "patch_date_type": null,
     "reference_date": "2014-09-26",
-    "reference_type": "页面整理",
-    "date_url": "https://dl.3dmgame.com/patch/50654.html",
-    "version_checked": "2026-12-20",
+    "reference_type": "公告发布",
+    "date_url": "https://www.3dmgame.com/news/201409/3375505.html",
+    "version_checked": "2026-12-23",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:288120",
@@ -51108,17 +50840,21 @@
     ],
     "year": 2014,
     "status": "局部或旧版",
-    "checked": "2026-12-19",
+    "checked": "2026-12-23",
     "published": "2014-08-23",
     "build_date": "2025-10-08",
     "author": "3DM 轩辕汉化组",
-    "note": "Dungeonmans 的早期汉化，发布于 Steam 正式发行之前，现版兼容性待核。",
+    "note": "轩辕汉化组项目负责人 Ace。旧公告早于 Steam 正式发行，当前版本兼容性待核。",
     "sources": [
       {
         "url": "https://www.3dmgame.com/news/201408/3355828.html",
         "label": "3DM",
         "title": "汉化发布或项目说明",
-        "link": "发布报道"
+        "by": "Skipper",
+        "role": "撰文",
+        "link": "署名公告",
+        "source_date": "2014-08-23",
+        "kind": "署名公告"
       },
       {
         "url": "https://store.steampowered.com/news/app/288120",
@@ -51136,9 +50872,10 @@
     "name_basis": "目录用名",
     "build_id": "20296537",
     "scope": "早期汉化 · 早于正式发行",
-    "date_type": "资料日期",
-    "section": "局部或旧版",
     "credit": "3DM 轩辕汉化组",
+    "source_review": "核对团队、制作名单和署名公告",
+    "date_type": "公告发布",
+    "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/288120/",
     "build_checked": "2026-12-20",
     "release_date": "2014-12-10",
@@ -51150,10 +50887,11 @@
     "patch_date": null,
     "patch_date_type": null,
     "reference_date": "2014-08-23",
-    "reference_type": "资料日期",
-    "version_checked": "2026-12-21",
+    "reference_type": "公告发布",
+    "version_checked": "2026-12-23",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "3DM 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:251470",
@@ -51415,20 +51153,21 @@
     ],
     "year": 2014,
     "status": "局部或旧版",
-    "checked": "2026-12-21",
+    "checked": "2026-12-23",
     "published": "2014-03-21",
     "build_date": null,
     "author": "LMAO 汉化组",
-    "note": "LMAO 发布说明与游侠同期公告都指向 PC 版《斑鸠》。团队页写明为完整汉化，未找到对后来更新的适配说明。",
+    "note": "2014 年 3 月的公告注明项目编号 hh-296，负责人为 ewordghost 和 kingdom827。团队标注完整汉化，后续更新适配情况待核。",
     "sources": [
       {
-        "url": "https://www.lmaoyx.com/pc/laomao/599",
-        "label": "老猫和一修",
-        "title": "《斑鸠》旧版汉化",
-        "link": "团队汉化页",
+        "url": "https://www.ali213.net/news/html/2014-3/99771.html",
+        "label": "游侠网",
+        "title": "《斑鸠》游侠 LMAO 汉化组发布说明 · hh-296",
+        "by": "ewordghost、kingdom827",
+        "role": "负责人",
+        "link": "署名公告",
         "source_date": "2014-03-21",
-        "by": "LMAO 汉化组",
-        "role": "发布"
+        "kind": "署名公告"
       }
     ],
     "platform": "Steam",
@@ -51440,12 +51179,12 @@
     "name_basis": "目录用名",
     "build_id": "354142",
     "release_date": "2014-02-19",
-    "scope": "2014 年 3 月 PC 汉化，后续构建待核",
+    "scope": "2014 年 PC 旧版 · 作品 hh-296",
     "credit": "LMAO 汉化组",
-    "source_review": "核对团队汉化页与游戏版本，未试装",
-    "entry_url": "https://www.lmaoyx.com/pc/laomao/599",
-    "citation_url": "https://www.lmaoyx.com/pc/laomao/599",
-    "date_type": "补丁更新",
+    "source_review": "改用署名公告",
+    "entry_url": "https://www.ali213.net/news/html/2014-3/99771.html",
+    "citation_url": "https://www.ali213.net/news/html/2014-3/99771.html",
+    "date_type": "公告发布",
     "updated": null,
     "section": "局部或旧版",
     "changelog_url": "https://store.steampowered.com/news/app/253750/",
@@ -51456,14 +51195,15 @@
     "log_version": null,
     "log_same_day": false,
     "log_build_match": true,
-    "patch_date": "2014-03-21",
-    "patch_date_type": "补丁更新",
-    "reference_date": null,
-    "reference_type": null,
-    "date_url": "https://www.lmaoyx.com/pc/laomao/599",
-    "version_checked": "2026-12-21",
-    "timing": "incomplete",
-    "timing_label": "日期不足"
+    "patch_date": null,
+    "patch_date_type": null,
+    "reference_date": "2014-03-21",
+    "reference_type": "公告发布",
+    "date_url": "https://www.ali213.net/news/html/2014-3/99771.html",
+    "version_checked": "2026-12-23",
+    "timing": "reference",
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 旧资料仅供查证。避开广告和高速下载，遇到捆绑安装或修改主页的提示请退出。"
   },
   {
     "id": "steam:284390",
@@ -52552,7 +52292,7 @@
     ],
     "year": 2021,
     "status": "官方中文",
-    "checked": "2026-12-18",
+    "checked": "2026-12-23",
     "published": null,
     "build_date": "2026-12-16",
     "author": null,
@@ -52562,8 +52302,8 @@
         "url": "https://store.steampowered.com/app/1734320/Brutal_Orchestra/",
         "label": "Steam",
         "title": "Brutal Orchestra Steam 商店",
-        "by": "开发团队",
-        "role": "公告",
+        "by": "Talia bob Mair、Nicolás Delgado",
+        "role": "开发者",
         "link": "商店语言"
       },
       {
@@ -52581,6 +52321,7 @@
     "chinese": "残烈管弦",
     "name_basis": "目录别名",
     "scope": "简中界面及字幕，社区参与翻译",
+    "source_review": "商店开发者署名与官方中文说明",
     "section": "官方中文",
     "credit": "",
     "changelog_url": "https://store.steampowered.com/news/app/1734320/",
@@ -52605,7 +52346,7 @@
     ],
     "year": 2018,
     "status": "官方中文",
-    "checked": "2026-12-20",
+    "checked": "2026-12-23",
     "published": null,
     "build_date": "2022-07-14",
     "author": null,
@@ -52615,8 +52356,8 @@
         "url": "https://store.steampowered.com/news/app/932850/view/2985305741744887257",
         "label": "Steam",
         "title": "Steam 开发者公告",
-        "by": "开发团队",
-        "role": "公告",
+        "by": "Sokpop Collective",
+        "role": "开发者",
         "link": "更新公告"
       }
     ],
@@ -52628,6 +52369,7 @@
     "chinese": "西米岛",
     "name_basis": "目录别名",
     "scope": "主菜单切换，商店语言表有差异",
+    "source_review": "商店开发者署名与官方中文说明",
     "section": "官方中文",
     "credit": "",
     "changelog_url": "https://store.steampowered.com/news/app/932850/",
@@ -53179,7 +52921,10 @@
             "url": "https://www.xiaoheihe.cn/app/bbs/link/171428316",
             "label": "小黑盒",
             "title": "小黑盒作者帖",
-            "link": "原帖"
+            "by": "Rico_Se7en",
+            "role": "署名",
+            "link": "署名原帖",
+            "source_date": "2025-12-25"
           }
         ],
         "published": "2025-12-25",
@@ -53209,7 +52954,10 @@
         "url": "https://www.xiaoheihe.cn/app/bbs/link/171428316",
         "label": "小黑盒",
         "title": "小黑盒作者帖",
-        "link": "原帖"
+        "by": "Rico_Se7en",
+        "role": "署名",
+        "link": "署名原帖",
+        "source_date": "2025-12-25"
       }
     ],
     "thumbnail": "covers/steam-692850.webp",
@@ -54122,6 +53870,83 @@
     "build_checked": "2026-12-20"
   },
   {
+    "id": "steam:3238670",
+    "appid": 3238670,
+    "title": "征服黑暗",
+    "english": "Conquest Dark",
+    "year": 2025,
+    "aliases": [
+      "Conquest Dark",
+      "征服黑暗"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/3238670/",
+    "build_date": "2026-12-21",
+    "build_id": "27551633",
+    "release_date": "2025-04-30",
+    "official": "",
+    "projects": [
+      {
+        "name": "Conquest Dark 汉化 MOD",
+        "kind": "本体汉化",
+        "status": "来源待核",
+        "author": "Fight Me、个外后生",
+        "note": "Fight Me 与个外后生的独立指南。简介仍写 0.17.3，正文 2026 年 9 月的更新对应游戏 0.21.1、补丁 2.3.0，主要覆盖界面。公共索引有移除提示，链接当前可见性和后续版本适配待核。",
+        "published": "2025-06-14",
+        "sources": [
+          {
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498933974",
+            "label": "Steam 社区",
+            "title": "Conquest Dark 汉化补丁 · Steam 指南",
+            "by": "Fight Me、个外后生",
+            "role": "指南",
+            "link": "作者指南",
+            "source_date": "2025-06-14"
+          }
+        ],
+        "id": "guide-3238670-3498933974",
+        "checked": "2026-12-23",
+        "scope": "游戏 0.21.1 · 主要界面，指南当前可见性待核",
+        "credit": "Fight Me、个外后生",
+        "source_review": "核对 Steam 指南署名及正文更新说明",
+        "date_type": "指南发布",
+        "section": "来源待核",
+        "target_version": "0.21.1",
+        "patch_date": "2026-09-20",
+        "patch_date_type": "补丁更新",
+        "reference_date": "2025-06-14",
+        "reference_type": "指南发布",
+        "date_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498933974",
+        "version_checked": "2026-12-23",
+        "timing": "newer_game",
+        "timing_label": "游戏更新较晚"
+      }
+    ],
+    "status": "来源待核",
+    "note": "Fight Me 与个外后生的独立指南。简介仍写 0.17.3，正文 2026 年 9 月的更新对应游戏 0.21.1、补丁 2.3.0，主要覆盖界面。公共索引有移除提示，链接当前可见性和后续版本适配待核。",
+    "checked": "2026-12-23",
+    "published": "2025-06-14",
+    "author": "Fight Me、个外后生",
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498933974",
+        "label": "Steam 社区",
+        "title": "Conquest Dark 汉化补丁 · Steam 指南",
+        "by": "Fight Me、个外后生",
+        "role": "指南",
+        "link": "作者指南",
+        "source_date": "2025-06-14"
+      }
+    ],
+    "thumbnail": "covers/steam-3238670.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "征服黑暗",
+    "name_basis": "汉化发布用名",
+    "changelog_url": "https://store.steampowered.com/news/app/3238670/",
+    "build_checked": "2026-12-21"
+  },
+  {
     "id": "steam:1532710",
     "appid": 1532710,
     "title": "露西之梦",
@@ -54225,12 +54050,21 @@
     ],
     "year": 2021,
     "status": "来源待核",
-    "checked": "2026-12-21",
-    "published": "2025-01-10",
+    "checked": "2026-12-23",
+    "published": "2022-02-23",
     "build_date": "2026-11-05",
     "author": "ST 苍韧雪",
-    "note": "苍韧雪的视频展示了 CoE 5 汉化。机核作者 Heftiness 署名原作者为 ST 苍韧雪，注明模组适用于游戏 5.15 起。",
+    "note": "作者视频只展示进度。Andrue 在其乐的转帖和 Heftiness 的机核说明可核对署名，尚未确认作者的正式发布页。",
     "sources": [
+      {
+        "url": "https://www.bilibili.com/video/BV16L4y1g7pC/",
+        "label": "B 站",
+        "title": "苍韧雪展示 CoE 5 汉化进度",
+        "link": "作者进度视频",
+        "source_date": "2022-02-23",
+        "by": "苍韧雪",
+        "role": "投稿"
+      },
       {
         "url": "https://keylol.com/t985197-1-1",
         "label": "其乐",
@@ -54245,15 +54079,6 @@
         "label": "Steam",
         "title": "Steam 构建或开发者更新公告",
         "link": "更新记录"
-      },
-      {
-        "url": "https://www.bilibili.com/video/BV16L4y1g7pC/",
-        "label": "B 站",
-        "title": "苍韧雪展示 CoE 5 的汉化进度",
-        "link": "进度演示",
-        "source_date": "2022-02-23",
-        "by": "苍韧雪",
-        "role": "投稿"
       },
       {
         "url": "https://www.gcores.com/talks/1016330",
@@ -54273,12 +54098,12 @@
     "chinese": "艾略西斯征服5",
     "name_basis": "汉化项目或社区用名",
     "build_id": "26458448",
-    "scope": "汉化模组 · 对应游戏 5.15 起",
+    "scope": "汉化模组 · 转载说明提到游戏 5.15 起",
     "credit": "ST 苍韧雪",
-    "source_review": "已查到作者进度视频和转发说明",
-    "entry_url": "https://keylol.com/t985197-1-1",
-    "citation_url": "https://keylol.com/t985197-1-1",
-    "date_type": "转载发帖",
+    "source_review": "作者进度视频与转载分列",
+    "entry_url": "https://www.bilibili.com/video/BV16L4y1g7pC/",
+    "citation_url": "https://www.bilibili.com/video/BV16L4y1g7pC/",
+    "date_type": "视频发布",
     "updated": null,
     "section": "来源待核",
     "changelog_url": "https://store.steampowered.com/news/app/1606340/",
@@ -54289,13 +54114,12 @@
     "log_title": "Conquest of Elysium 5.43",
     "log_version": "5.43",
     "log_same_day": true,
-    "target_version": "5.15 起",
     "patch_date": null,
     "patch_date_type": null,
-    "reference_date": "2025-01-10",
-    "reference_type": "转载发帖",
-    "date_url": "https://keylol.com/t985197-1-1",
-    "version_checked": "2026-12-21",
+    "reference_date": "2022-02-23",
+    "reference_type": "视频发布",
+    "date_url": "https://www.bilibili.com/video/BV16L4y1g7pC/",
+    "version_checked": "2026-12-23",
     "timing": "reference",
     "timing_label": "仅有资料日期"
   },
@@ -54346,7 +54170,8 @@
         "date_url": "https://www.xiaoheihe.cn/app/bbs/link/200294473",
         "version_checked": "2026-12-20",
         "timing": "reference",
-        "timing_label": "仅有资料日期"
+        "timing_label": "仅有资料日期",
+        "source_notice": "说明涉及安装包或独立程序。请核对发布者，遇到捆绑安装或要求关闭防护时请退出。"
       }
     ],
     "status": "来源待核",
@@ -54537,71 +54362,87 @@
     "build_checked": "2026-12-20"
   },
   {
-    "id": "steam:208750",
-    "appid": 208750,
-    "title": "亚普罗辛",
-    "english": "Apotheon",
+    "id": "steam:251270",
+    "appid": 251270,
+    "title": "尸体派对",
+    "english": "Corpse Party",
     "aliases": [
-      "Apotheon",
-      "亚普罗辛"
+      "Corpse Party",
+      "Corpse Party（尸体派对）"
     ],
-    "year": 2015,
+    "year": 2016,
     "status": "来源待核",
-    "checked": "2026-12-21",
-    "published": "2015-02-14",
-    "build_date": "2026-10-03",
-    "author": "游乐园汉化组",
-    "note": "游乐园汉化组的补丁适用游戏 v1.03，修正了早期译本无法开局的问题。3DM 为转载页。",
+    "checked": "2026-12-23",
+    "published": "2026-04-12",
+    "build_date": "2017-12-19",
+    "author": "集积地栖姬",
+    "note": "作者将 2021 年版译文移植到 2016 年 PC 版，新增内容用 DeepL 翻译，仍有错字和显示偏移。这个版本的领取方式待核。旧帖是 ewordghost 监制的菜单汉化，当前打开受限，移植作者称旧补丁已失效。",
     "sources": [
       {
-        "url": "https://dl.3dmgame.com/patch/55745.html",
-        "label": "3DM",
-        "title": "游乐园汉化组修正补丁 v2.1 的转载记录",
-        "link": "转载说明",
-        "by": "3DM",
-        "role": "转载",
-        "source_date": "2015-02-14"
+        "url": "https://www.bilibili.com/video/BV1bqD2B3EDc/",
+        "label": "B 站",
+        "title": "Blood Covered 2016 年 PC 版汉化移植 v0.905",
+        "by": "集积地栖姬",
+        "role": "投稿",
+        "link": "移植作者视频",
+        "source_date": "2026-04-12"
       },
       {
-        "url": "https://store.steampowered.com/news/app/208750/view/511492468638375802",
+        "url": "https://store.steampowered.com/news/app/251270",
         "label": "Steam",
         "title": "Steam 构建或开发者更新公告",
-        "link": "更新公告"
+        "link": "更新记录"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/895c71c44047",
+        "label": "小黑盒",
+        "title": "唐年月華转告 BC 和 BS 的 PC 版汉化",
+        "link": "小黑盒转告",
+        "source_date": "2026-04-13",
+        "by": "唐年月華",
+        "role": "发布"
+      },
+      {
+        "url": "https://game.ali213.net/thread-6041266-1-1.html",
+        "label": "游侠论坛",
+        "title": "2016 年 LMAO 汉化组首日菜单汉化",
+        "by": "ewordghost",
+        "role": "监制",
+        "link": "2016 年菜单汉化旧帖",
+        "source_date": "2016-04-27",
+        "kind": "团队原帖",
+        "protection_warning": true
       }
     ],
     "platform": "Steam",
-    "store_url": "https://store.steampowered.com/app/208750/",
-    "thumbnail": "covers/steam-208750.webp",
+    "store_url": "https://store.steampowered.com/app/251270/",
+    "thumbnail": "covers/steam-251270.webp",
     "thumbnail_width": 216,
     "thumbnail_height": 101,
-    "chinese": "亚普罗辛",
-    "name_basis": "目录用名",
-    "build_id": "25683655",
-    "scope": "PC v1.03 · 2 号升级档",
-    "credit": "游乐园汉化组",
-    "source_review": "已区分早期译本和修正版，团队首发待核",
-    "entry_url": "https://dl.3dmgame.com/patch/55745.html",
-    "citation_url": "https://dl.3dmgame.com/patch/55745.html",
-    "date_type": "转载页面",
+    "chinese": "尸体派对",
+    "name_basis": "项目或社区用名",
+    "build_id": "2379839",
+    "scope": "2016 年 PC 版 · BC 移植补丁 v0.905，领取方式待核",
+    "credit": "集积地栖姬",
+    "source_review": "优先移植作者说明",
+    "entry_url": "https://www.bilibili.com/video/BV1bqD2B3EDc/",
+    "citation_url": "https://www.bilibili.com/video/BV1bqD2B3EDc/",
+    "date_type": "视频发布",
     "updated": null,
     "section": "来源待核",
-    "changelog_url": "https://store.steampowered.com/news/app/208750/",
+    "changelog_url": "https://store.steampowered.com/news/app/251270/",
     "build_checked": "2026-12-20",
-    "release_date": "2015-02-04",
-    "log_date": "2016-02-22",
-    "log_timezone": "UTC",
-    "log_title": "1.3 Fixes",
-    "log_version": "1.3",
-    "log_same_day": false,
-    "target_version": "v1.03",
+    "release_date": "2016-04-26",
+    "target_version": "2016 年 PC 版",
     "patch_date": null,
     "patch_date_type": null,
-    "reference_date": "2015-02-14",
-    "reference_type": "转载页面",
-    "date_url": "https://dl.3dmgame.com/patch/55745.html",
-    "version_checked": "2026-12-21",
+    "reference_date": "2026-04-12",
+    "reference_type": "视频发布",
+    "date_url": "https://www.bilibili.com/video/BV1bqD2B3EDc/",
+    "version_checked": "2026-12-23",
     "timing": "reference",
-    "timing_label": "仅有资料日期"
+    "timing_label": "仅有资料日期",
+    "source_notice": "LMAO 原文曾提示关闭安全防护，请勿照做。仅供核对出处，未验证安装包。"
   },
   {
     "id": "steam:310060",

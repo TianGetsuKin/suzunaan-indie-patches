@@ -129,6 +129,10 @@ header p a { font-size:.91em; }
 .project .scope { margin:.4rem 0; font-size:.9rem; }
 .scope b { font-size:.83rem; color:var(--muted); margin-right:.35rem; }
 .project .language { font-size:.9rem; color:var(--accent); font-weight:600; }
+.links .source-notice { flex-basis:100%; margin:0 0 3px; padding:7px 9px; color:#744007; background:#fff2d9; border-left:3px solid #ba7411; border-radius:4px; font-size:.82rem; line-height:1.5; }
+@media (prefers-color-scheme:dark) {
+  .links .source-notice { color:#ffe0a8; background:#40301b; border-left-color:#eab461; }
+}
 .comparison { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); background:var(--bg); margin:.5rem 0 .36rem; border-radius:8px; padding:8px 0; }
 .comparison>div { padding:0 12px; min-width:0; }
 .comparison>div+div { border-left:1px solid var(--line); }
