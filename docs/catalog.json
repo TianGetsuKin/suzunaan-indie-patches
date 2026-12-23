@@ -7245,7 +7245,7 @@
     "chinese": "",
     "name_basis": "中文名待核",
     "changelog_url": "https://store.steampowered.com/news/app/1822060/",
-    "build_checked": "2026-12-22",
+    "build_checked": "2026-12-23",
     "log_date": "2026-04-14",
     "log_timezone": "UTC+8",
     "log_title": "Patch (v1.4.3): Small Bug Fixes, and A Big Thank You",
@@ -53162,6 +53162,107 @@
     "build_checked": "2026-12-20"
   },
   {
+    "id": "steam:560130",
+    "appid": 560130,
+    "title": "永恒之柱2：死亡之火",
+    "english": "Pillars of Eternity II: Deadfire",
+    "year": 2018,
+    "aliases": [
+      "Pillars of Eternity II: Deadfire",
+      "永恒之柱2：死亡之火",
+      "永恒之柱2：死火",
+      "永恒之柱 II：死火",
+      "永恆之柱 II：死亡之火",
+      "Pillars of Eternity 2: Deadfire"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/560130/",
+    "build_date": "2026-12-08",
+    "build_id": "27162692",
+    "release_date": "2018-05-09",
+    "official": "官中简体",
+    "projects": [
+      {
+        "name": "简繁中文译文修订",
+        "kind": "译文修订",
+        "status": "译文修订",
+        "note": "修订对白、地名和技能说明。登录 Nexus Mods，在 Main files 下载主文件，进游戏选简体中文或正体中文。两个可选文件供其他模组使用。2026 年 12 月 8 日游戏更新后未实测。",
+        "author": "ShrimpBallin",
+        "sources": [
+          {
+            "url": "https://www.nexusmods.com/pillarsofeternity2/mods/518",
+            "label": "Nexus Mods",
+            "title": "Chinese Translation and Fixes for PoE2",
+            "by": "ShrimpBallin",
+            "role": "上传",
+            "link": "模组页",
+            "source_date": "2026-11-22"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/87b573085775",
+            "label": "小黑盒",
+            "title": "永恒之柱2：死亡之火 · 中文介绍",
+            "by": "CHENSTUDIOS",
+            "role": "分享",
+            "link": "中文介绍"
+          }
+        ],
+        "published": "2026-11-22",
+        "date_type": "补丁上传",
+        "id": "deadfire-chinese-fixes-shrimpballin",
+        "checked": "2026-12-23",
+        "scope": "Steam · 推测适用 v5.1.0.0（按上传日期）",
+        "credit": "ShrimpBallin",
+        "source_review": "作者发布页",
+        "section": "译文修订",
+        "patch_date": "2026-11-22",
+        "patch_date_type": "补丁上传",
+        "reference_date": null,
+        "reference_type": null,
+        "date_url": "https://www.nexusmods.com/pillarsofeternity2/mods/518",
+        "version_checked": "2026-12-23",
+        "timing": "newer_game",
+        "timing_label": "游戏更新较晚"
+      }
+    ],
+    "status": "译文修订",
+    "note": "修订对白、地名和技能说明。登录 Nexus Mods，在 Main files 下载主文件，进游戏选简体中文或正体中文。两个可选文件供其他模组使用。2026 年 12 月 8 日游戏更新后未实测。",
+    "checked": "2026-12-23",
+    "published": "2026-11-22",
+    "author": "ShrimpBallin",
+    "sources": [
+      {
+        "url": "https://www.nexusmods.com/pillarsofeternity2/mods/518",
+        "label": "Nexus Mods",
+        "title": "Chinese Translation and Fixes for PoE2",
+        "by": "ShrimpBallin",
+        "role": "上传",
+        "link": "模组页",
+        "source_date": "2026-11-22"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/87b573085775",
+        "label": "小黑盒",
+        "title": "永恒之柱2：死亡之火 · 中文介绍",
+        "by": "CHENSTUDIOS",
+        "role": "分享",
+        "link": "中文介绍"
+      }
+    ],
+    "thumbnail": "covers/steam-560130.jpg",
+    "thumbnail_width": 231,
+    "thumbnail_height": 87,
+    "chinese": "永恒之柱2：死亡之火",
+    "name_basis": "汉化项目或社区用名",
+    "changelog_url": "https://store.steampowered.com/news/app/560130/",
+    "build_checked": "2026-12-23",
+    "log_date": "2026-11-18",
+    "log_timezone": "UTC+8",
+    "log_title": "PC Controller Support Is Now Live for Pillars of Eternity and Deadfire!",
+    "log_version": "5.1.0.0",
+    "log_same_day": false
+  },
+  {
     "id": "steam:524220",
     "appid": 524220,
     "title": "尼尔：机械纪元",
@@ -53259,6 +53360,102 @@
     "log_title": "Bug Fix Notice",
     "log_version": null,
     "log_same_day": true
+  },
+  {
+    "id": "steam:418340",
+    "appid": 418340,
+    "title": "RWBY：戮兽之蚀",
+    "english": "RWBY: Grimm Eclipse",
+    "year": 2016,
+    "aliases": [
+      "RWBY: Grimm Eclipse",
+      "RWBY：戮兽之蚀",
+      "RWBY 戮兽之蚀",
+      "红白黑黄"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/418340/",
+    "build_date": "2020-12-11",
+    "build_id": "5951204",
+    "release_date": "2016-07-06",
+    "official": "官中简体",
+    "projects": [
+      {
+        "name": "简体中文校订补丁",
+        "kind": "译文修订",
+        "status": "译文修订",
+        "note": "修订角色对白、技能说明和章节名。只需下载文件名含 Chinese-Patch 的 EXE，放在 rwby-ge.exe 旁边。退出游戏后打开，选「汉化」或「还原」。同页的 CT 文件不用下载。",
+        "author": "Sagiri_（CLF184）",
+        "sources": [
+          {
+            "url": "https://github.com/CLF184/rwby-grimm-eclipse-mods/releases",
+            "label": "GitHub",
+            "title": "RWBY: Grimm Eclipse 简体中文校订补丁",
+            "by": "CLF184",
+            "role": "仓库",
+            "link": "发布列表",
+            "source_date": "2026-11-26"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/849272e059f4",
+            "label": "小黑盒",
+            "title": "RWBY：戮兽之蚀 · 作者原帖",
+            "by": "Sagiri_",
+            "role": "发布",
+            "link": "作者原帖"
+          }
+        ],
+        "published": "2026-11-26",
+        "date_type": "GitHub Release",
+        "id": "rwby-grimm-eclipse-clf184",
+        "checked": "2026-12-23",
+        "scope": "Windows · Steam Build 5951204",
+        "credit": "Sagiri_（CLF184）",
+        "source_review": "作者仓库",
+        "section": "译文修订",
+        "target_build": "5951204",
+        "build_match": true,
+        "patch_date": "2026-11-26",
+        "patch_date_type": "补丁发布",
+        "reference_date": null,
+        "reference_type": null,
+        "date_url": "https://github.com/CLF184/rwby-grimm-eclipse-mods/releases",
+        "version_checked": "2026-12-23",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "译文修订",
+    "note": "修订角色对白、技能说明和章节名。只需下载文件名含 Chinese-Patch 的 EXE，放在 rwby-ge.exe 旁边。退出游戏后打开，选「汉化」或「还原」。同页的 CT 文件不用下载。",
+    "checked": "2026-12-23",
+    "published": "2026-11-26",
+    "author": "Sagiri_（CLF184）",
+    "sources": [
+      {
+        "url": "https://github.com/CLF184/rwby-grimm-eclipse-mods/releases",
+        "label": "GitHub",
+        "title": "RWBY: Grimm Eclipse 简体中文校订补丁",
+        "by": "CLF184",
+        "role": "仓库",
+        "link": "发布列表",
+        "source_date": "2026-11-26"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/849272e059f4",
+        "label": "小黑盒",
+        "title": "RWBY：戮兽之蚀 · 作者原帖",
+        "by": "Sagiri_",
+        "role": "发布",
+        "link": "作者原帖"
+      }
+    ],
+    "thumbnail": "covers/steam-418340.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "RWBY：戮兽之蚀",
+    "name_basis": "汉化项目或社区用名",
+    "changelog_url": "https://store.steampowered.com/news/app/418340/",
+    "build_checked": "2026-12-23"
   },
   {
     "id": "steam:292030",

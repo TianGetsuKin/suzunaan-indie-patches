@@ -1,6 +1,6 @@
 # 铃奈庵 · 独立游戏汉化补丁库
 
-截至 2026-12-23，共整理 **691 个游戏版本**、**722 条中文支持记录**。这里收录汉化原帖与后续适配，补丁请到原发布页获取。
+截至 2026-12-23，共整理 **693 个游戏版本**、**724 条中文支持记录**。这里收录汉化原帖与后续适配，补丁请到原发布页获取。
 
 [**打开在线目录**](https://tiangetsukin.github.io/suzunaan-indie-patches/) · [复核明细 CSV](docs/verification.csv) · [目录 JSON](docs/catalog.json) · [纠错与补充](#纠错与补充)
 
@@ -25,7 +25,7 @@
 
 </details>
 
-[民间汉化 468](#民间汉化) · [局部或旧版 213](#局部或旧版) · [译文修订 13](#译文修订) · [模组汉化 8](#模组汉化) · [官方中文 7](#官方中文) · [来源待核 13](#来源待核)
+[民间汉化 468](#民间汉化) · [局部或旧版 213](#局部或旧版) · [译文修订 15](#译文修订) · [模组汉化 8](#模组汉化) · [官方中文 7](#官方中文) · [来源待核 13](#来源待核)
 
 ## 民间汉化
 
@@ -743,6 +743,8 @@
 | <a href="https://store.steampowered.com/app/2299900/"><img src="docs/covers/steam-2299900.webp" alt="费尔维代克 封面" width="96"><br>2299900</a> | <strong>费尔维代克</strong><br>Felvidek | [润色版](https://www.bilibili.com/video/BV1jr421c7dL/) | [B 站 · tt\_君](https://www.bilibili.com/video/BV1jr421c7dL/) | 机翻润色版 | [游&#8288;戏&nbsp;2025&#8209;06&#8209;03](https://store.steampowered.com/news/app/2299900/)<br>Build&nbsp;18709219<br>视&#8288;频&nbsp;2024&#8209;06&#8209;07 |
 | <a href="https://store.steampowered.com/app/582010/"><img src="docs/covers/steam-582010.jpg" alt="怪物猎人：世界 封面" width="96"><br>582010</a> | <strong>怪物猎人：世界</strong><br>Monster Hunter: World | [模组](https://www.nexusmods.com/monsterhunterworld/mods/3294) | [Nexus Mods · 署名 evalyy（上传：evalyyy）](https://www.nexusmods.com/monsterhunterworld/mods/3294) | 《冰原》译文修订 | [游&#8288;戏&nbsp;2024&#8209;10&#8209;07](https://store.steampowered.com/news/app/582010/)<br>Build&nbsp;15539686<br>编&#8288;辑&nbsp;2024&#8209;10&#8209;07 |
 | <a href="https://store.steampowered.com/app/524220/"><img src="docs/covers/steam-524220.jpg" alt="尼尔：机械纪元 封面" width="96"><br>524220</a> | <strong>尼尔：机械纪元</strong><br>NieR:Automata | [仓库](https://gitee.com/WLongWLong/nier_chinese) | [Gitee · WLongWLong · 署名 WLong（Gitee账号：WLongWLong）](https://gitee.com/WLongWLong/nier_chinese) | 龙版汉化 · 中文补译 | [游&#8288;戏&nbsp;2026&#8209;11&#8209;09](https://store.steampowered.com/news/app/524220/)<br>Build&nbsp;26534214<br>补丁日期待核 |
+| <a href="https://store.steampowered.com/app/560130/"><img src="docs/covers/steam-560130.jpg" alt="永恒之柱2：死亡之火 封面" width="96"><br>560130</a> | <strong>永恒之柱2：死亡之火</strong><br>Pillars of Eternity II: Deadfire | [模组](https://www.nexusmods.com/pillarsofeternity2/mods/518) | [Nexus Mods · 上传 ShrimpBallin](https://www.nexusmods.com/pillarsofeternity2/mods/518) | Steam · 推测适用 v5.1.0.0（按上传日期） | [游&#8288;戏&nbsp;2026&#8209;12&#8209;08](https://store.steampowered.com/news/app/560130/)<br>Build&nbsp;27162692<br>上&#8288;传&nbsp;2026&#8209;11&#8209;22 |
+| <a href="https://store.steampowered.com/app/418340/"><img src="docs/covers/steam-418340.jpg" alt="RWBY：戮兽之蚀 封面" width="96"><br>418340</a> | <strong>RWBY：戮兽之蚀</strong><br>RWBY: Grimm Eclipse | [发布列表](https://github.com/CLF184/rwby-grimm-eclipse-mods/releases) | [GitHub · CLF184 · 署名 Sagiri\_（CLF184）](https://github.com/CLF184/rwby-grimm-eclipse-mods/releases) | Windows · Steam Build 5951204 | [游&#8288;戏&nbsp;2020&#8209;12&#8209;11](https://store.steampowered.com/news/app/418340/)<br>补&#8288;丁&nbsp;2026&#8209;11&#8209;26<br>构建号一致 |
 | <a href="https://store.steampowered.com/app/814380/"><img src="docs/covers/steam-814380.jpg" alt="只狼：影逝二度 封面" width="96"><br>814380</a> | <strong>只狼：影逝二度</strong><br>Sekiro: Shadows Die Twice | [模组](https://www.nexusmods.com/sekiro/mods/2902) | [Nexus Mods · 署名 Etsoncius](https://www.nexusmods.com/sekiro/mods/2902) | 本体简中校订 | [游&#8288;戏&nbsp;2020&#8209;11&#8209;20](https://store.steampowered.com/news/app/814380/)<br>Build&nbsp;5794815<br>编&#8288;辑&nbsp;2026&#8209;10&#8209;27 |
 | <a href="https://store.steampowered.com/app/292030/"><img src="docs/covers/steam-292030.jpg" alt="巫师3：狂猎 封面" width="96"><br>292030</a> | <strong>巫师3：狂猎</strong><br>The Witcher 3: Wild Hunt | [模组](https://www.nexusmods.com/witcher3/mods/12805)<br>[工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3856239552) | [Nexus Mods · 署名 Mr. CiWei（Steam：CiWeiSonic）](https://www.nexusmods.com/witcher3/mods/12805) | 中英双语字幕与文本修订 | [游&#8288;戏&nbsp;2026&#8209;11&#8209;26](https://store.steampowered.com/news/app/292030/)<br>日志 v5.02<br>编&#8288;辑&nbsp;2026&#8209;11&#8209;28 |
 
