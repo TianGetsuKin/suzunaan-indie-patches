@@ -31147,6 +31147,105 @@
     "build_checked": "2026-12-21"
   },
   {
+    "id": "steam:625980",
+    "appid": 625980,
+    "title": "深夜廻",
+    "english": "Yomawari: Midnight Shadows",
+    "year": 2017,
+    "aliases": [
+      "Yomawari: Midnight Shadows",
+      "深夜廻",
+      "深夜迴",
+      "深夜回",
+      "夜廻2",
+      "夜廻二",
+      "Yomawari 2"
+    ],
+    "platform": "Steam",
+    "store_url": "https://store.steampowered.com/app/625980/",
+    "build_date": "2017-10-31",
+    "build_id": "2241072",
+    "release_date": "2017-10-25",
+    "official": "",
+    "projects": [
+      {
+        "name": "Steam 简体中文校订版",
+        "kind": "本体汉化",
+        "status": "民间汉化",
+        "note": "剧情、物品和日记对照日文校订，地图和手写字也换成了中文。下载见视频简介。把 yomawari2-chs 文件夹放到 yomawari2.exe 旁，打开「安装补丁.bat」，进游戏选 English。标题和制作人员表保留英文。",
+        "author": "鲨鱼子saba（校订）",
+        "sources": [
+          {
+            "url": "https://www.bilibili.com/video/BV1Y1U7zLEmr/",
+            "label": "B 站",
+            "title": "《深夜廻》汉化补丁：文本与字体校对、地图日记贴图全汉化（附安装教程）",
+            "by": "单推还是当dd",
+            "role": "发布",
+            "link": "视频简介",
+            "source_date": "2026-12-20"
+          },
+          {
+            "url": "https://www.xiaoheihe.cn/app/bbs/link/8533730528da",
+            "label": "小黑盒",
+            "title": "《深夜廻》汉化补丁分享",
+            "by": "鲨鱼子saba",
+            "role": "校订",
+            "link": "校订说明",
+            "source_date": "2026-12-19"
+          }
+        ],
+        "published": "2026-12-20",
+        "date_type": "补丁上传",
+        "id": "yomawari-midnight-shadows-font-chs",
+        "checked": "2026-12-24",
+        "scope": "Windows · Steam，按分享时间推测适用 Build 2241072",
+        "credit": "鲨鱼子saba（校订）",
+        "source_review": "校订说明、视频与分享文件",
+        "section": "民间汉化",
+        "patch_date": "2026-12-20",
+        "patch_date_type": "补丁上传",
+        "reference_date": null,
+        "reference_type": null,
+        "date_url": "https://www.bilibili.com/video/BV1Y1U7zLEmr/",
+        "version_checked": "2026-12-24",
+        "timing": "newer_patch",
+        "timing_label": "汉化更新较晚"
+      }
+    ],
+    "status": "民间汉化",
+    "note": "剧情、物品和日记对照日文校订，地图和手写字也换成了中文。下载见视频简介。把 yomawari2-chs 文件夹放到 yomawari2.exe 旁，打开「安装补丁.bat」，进游戏选 English。标题和制作人员表保留英文。",
+    "checked": "2026-12-24",
+    "published": "2026-12-20",
+    "author": "鲨鱼子saba（校订）",
+    "sources": [
+      {
+        "url": "https://www.bilibili.com/video/BV1Y1U7zLEmr/",
+        "label": "B 站",
+        "title": "《深夜廻》汉化补丁：文本与字体校对、地图日记贴图全汉化（附安装教程）",
+        "by": "单推还是当dd",
+        "role": "发布",
+        "link": "视频简介",
+        "source_date": "2026-12-20"
+      },
+      {
+        "url": "https://www.xiaoheihe.cn/app/bbs/link/8533730528da",
+        "label": "小黑盒",
+        "title": "《深夜廻》汉化补丁分享",
+        "by": "鲨鱼子saba",
+        "role": "校订",
+        "link": "校订说明",
+        "source_date": "2026-12-19"
+      }
+    ],
+    "thumbnail": "covers/steam-625980.jpg",
+    "thumbnail_width": 460,
+    "thumbnail_height": 215,
+    "chinese": "深夜廻",
+    "name_basis": "汉化项目或社区用名",
+    "changelog_url": "https://store.steampowered.com/news/app/625980/",
+    "build_checked": "2026-12-23"
+  },
+  {
     "id": "steam:386620",
     "appid": 386620,
     "title": "烹调，上菜，美味！2",

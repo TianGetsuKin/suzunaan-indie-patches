@@ -1,6 +1,6 @@
 # 铃奈庵 · 独立游戏汉化补丁库
 
-截至 2026-12-23，共整理 **693 个游戏版本**、**724 条中文支持记录**。这里收录汉化原帖与后续适配，补丁请到原发布页获取。
+截至 2026-12-24，共整理 **694 个游戏版本**、**725 条中文支持记录**。这里收录汉化原帖与后续适配，补丁请到原发布页获取。
 
 [**打开在线目录**](https://tiangetsukin.github.io/suzunaan-indie-patches/) · [复核明细 CSV](docs/verification.csv) · [目录 JSON](docs/catalog.json) · [纠错与补充](#纠错与补充)
 
@@ -25,7 +25,7 @@
 
 </details>
 
-[民间汉化 468](#民间汉化) · [局部或旧版 213](#局部或旧版) · [译文修订 15](#译文修订) · [模组汉化 8](#模组汉化) · [官方中文 7](#官方中文) · [来源待核 13](#来源待核)
+[民间汉化 469](#民间汉化) · [局部或旧版 213](#局部或旧版) · [译文修订 15](#译文修订) · [模组汉化 8](#模组汉化) · [官方中文 7](#官方中文) · [来源待核 13](#来源待核)
 
 ## 民间汉化
 
@@ -490,6 +490,7 @@
 | <a href="https://store.steampowered.com/app/2006140/"><img src="docs/covers/steam-2006140.jpg" alt="凋零密室 封面" width="96"><br>2006140</a> | <strong>凋零密室</strong><br>Withering Rooms | [工坊模组](https://steamcommunity.com/sharedfiles/filedetails/?id=3794536154)<br>[另一旧版](https://www.bilibili.com/opus/921040528180510742) | [Steam 社区 · AlwaysFine](https://steamcommunity.com/sharedfiles/filedetails/?id=3794536154) | 繁中模组，经人工校对 | [游&#8288;戏&nbsp;2024&#8209;05&#8209;13](https://store.steampowered.com/news/app/2006140/)<br>日志 v1.25<br>补丁日期待核 |
 | <a href="https://store.steampowered.com/app/5033980/"><img src="docs/covers/steam-5033980.jpg" alt="WoundWake 封面" width="96"><br>5033980</a> | <strong>—</strong><br>WoundWake | [视频简介](https://www.bilibili.com/video/BV1XiC2zjEBo/) | [B 站 · aaaewawea](https://www.bilibili.com/video/BV1XiC2zjEBo/) | AI 汉化 · 游戏本体 | [游&#8288;戏&nbsp;2026&#8209;11&#8209;21](https://store.steampowered.com/news/app/5033980/)<br>Build&nbsp;26820389<br>视&#8288;频&nbsp;2026&#8209;12&#8209;13 |
 | <a href="https://store.steampowered.com/app/3217970/"><img src="docs/covers/steam-3217970.webp" alt="Yet Another Killing Game 封面" width="96"><br>3217970</a> | <strong>—</strong><br>Yet Another Killing Game | [视频](https://www.bilibili.com/video/BV1ybGw65E71/) | [B 站 · 新人搬剪人](https://www.bilibili.com/video/BV1ybGw65E71/) | 见发布视频 | [游&#8288;戏&nbsp;2026&#8209;02&#8209;21](https://store.steampowered.com/news/app/3217970/)<br>日志 v1.3.2<br>视&#8288;频&nbsp;2026&#8209;07&#8209;31 |
+| <a href="https://store.steampowered.com/app/625980/"><img src="docs/covers/steam-625980.jpg" alt="深夜廻 封面" width="96"><br>625980</a> | <strong>深夜廻</strong><br>Yomawari: Midnight Shadows | [视频简介](https://www.bilibili.com/video/BV1Y1U7zLEmr/) | [B 站 · 单推还是当dd · 署名 鲨鱼子saba（校订）](https://www.bilibili.com/video/BV1Y1U7zLEmr/) | Windows · Steam，按分享时间推测适用 Build 2241072 | [游&#8288;戏&nbsp;2017&#8209;10&#8209;31](https://store.steampowered.com/news/app/625980/)<br>Build&nbsp;2241072<br>上&#8288;传&nbsp;2026&#8209;12&#8209;20 |
 | <a href="https://store.steampowered.com/app/3161920/"><img src="docs/covers/steam-3161920.jpg" alt="禁足惊魂夜 封面" width="96"><br>3161920</a> | <strong>禁足惊魂夜</strong><br>You Are Grounded | [作者视频](https://www.bilibili.com/video/BV1rtWi6AEu2/) | [B 站 · 我的无神论](https://www.bilibili.com/video/BV1rtWi6AEu2/) | Steam 本体，游戏版本未注明 | [游&#8288;戏&nbsp;2024&#8209;12&#8209;07](https://store.steampowered.com/news/app/3161920/)<br>Build&nbsp;16665975<br>视&#8288;频&nbsp;2026&#8209;11&#8209;13 |
 | <a href="https://store.steampowered.com/app/4122860/"><img src="docs/covers/steam-4122860.webp" alt="Z.A.T.O. // 我爱这世界与世间万物 封面" width="96"><br>4122860</a> | <strong>Z.A.T.O. // 我爱这世界与世间万物</strong><br>Z.A.T.O. // I Love the World and Everything In It | [指南](https://steamcommunity.com/sharedfiles/filedetails/?id=3614810823) | [Steam 社区 · 卧室剪果苗](https://steamcommunity.com/sharedfiles/filedetails/?id=3614810823) | 适用游戏 v1.0 · 简中脚本及双语对照 | [游&#8288;戏&nbsp;2025&#8209;11&#8209;28](https://store.steampowered.com/news/app/4122860/)<br>Build&nbsp;20970455<br>指&#8288;南&nbsp;2025&#8209;11&#8209;29 |
 | <a href="https://store.steampowered.com/app/4122860/"><img src="docs/covers/steam-4122860.webp" alt="Z.A.T.O. // 我爱这世界与世间万物 封面" width="96"><br>4122860</a> | <strong>Z.A.T.O. // 我爱这世界与世间万物</strong><br>Z.A.T.O. // I Love the World and Everything In It | [仓库](https://github.com/fanquanpp/zato-cn)<br>[中文脚本](https://github.com/fanquanpp/zato-cn/tree/main/tl/chinese) | [GitHub · fanquanpp](https://github.com/fanquanpp/zato-cn) | 适用游戏 v1.0 · 简中脚本及双语对照 | [游&#8288;戏&nbsp;2025&#8209;11&#8209;28](https://store.steampowered.com/news/app/4122860/)<br>Build&nbsp;20970455<br>提&#8288;交&nbsp;2026&#8209;09&#8209;08 |
