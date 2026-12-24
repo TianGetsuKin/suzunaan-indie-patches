@@ -1461,8 +1461,8 @@
     ],
     "platform": "Steam",
     "store_url": "https://store.steampowered.com/app/1635500/",
-    "build_date": "2026-12-20",
-    "build_id": "27547206",
+    "build_date": "2026-12-24",
+    "build_id": "27628613",
     "release_date": "2026-12-09",
     "official": "",
     "projects": [
@@ -1517,7 +1517,7 @@
         "name": "TianGetsuKin · 中文修订版",
         "kind": "译文修订",
         "status": "译文修订",
-        "note": "只想玩中文，选中文覆盖版，在游戏里选 English。想保留英、德文，选 Windows 三语言测试版，在游戏里选「简体中文」。两版译文相同，装一个即可。",
+        "note": "覆盖版在游戏里选 English。Steam Deck 请用 Proton 运行 Windows 版。想保留英、德文，可下载 Windows 三语言测试版并选「简体中文」。两版译文相同，装一个即可。",
         "author": "TianGetsuKin",
         "sources": [
           {
@@ -1527,33 +1527,33 @@
             "by": "TianGetsuKin",
             "role": "仓库",
             "link": "发布列表",
-            "source_date": "2026-12-21"
+            "source_date": "2026-12-24"
           }
         ],
-        "published": "2026-12-21",
+        "published": "2026-12-24",
         "id": "elements-destiny-zh",
-        "checked": "2026-12-21",
-        "scope": "游戏 1.0.36 · 中文覆盖版（推荐）／三语言测试版",
+        "checked": "2026-12-24",
+        "scope": "游戏 1.0.37 · 中文覆盖版（推荐）／三语言测试版",
         "credit": "aaaewawea（原汉化）／TianGetsuKin（修订）",
         "source_review": "作者仓库",
         "date_type": "GitHub Release",
         "section": "译文修订",
-        "target_version": "1.0.36",
-        "target_build": "27547206",
+        "target_version": "1.0.37",
+        "target_build": "27628613",
         "build_match": true,
-        "patch_date": "2026-12-21",
+        "patch_date": "2026-12-24",
         "patch_date_type": "补丁发布",
         "reference_date": null,
         "reference_type": null,
         "date_url": "https://github.com/TianGetsuKin/elements-destiny-zh/releases",
-        "version_checked": "2026-12-21",
-        "timing": "newer_patch",
-        "timing_label": "汉化更新较晚"
+        "version_checked": "2026-12-24",
+        "timing": "same_day",
+        "timing_label": "同日更新"
       }
     ],
     "status": "民间汉化",
     "note": "从视频简介打开作者的补丁分享，按游戏版本选包。",
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "published": "2026-12-09",
     "author": "aaaewawea、aaaewawea（原汉化）／TianGetsuKin（修订）",
     "sources": [
@@ -1573,7 +1573,7 @@
         "by": "TianGetsuKin",
         "role": "仓库",
         "link": "发布列表",
-        "source_date": "2026-12-21"
+        "source_date": "2026-12-24"
       }
     ],
     "thumbnail": "covers/steam-1635500.webp",
@@ -1582,7 +1582,12 @@
     "chinese": "元素命运",
     "name_basis": "参考译名",
     "changelog_url": "https://store.steampowered.com/news/app/1635500/",
-    "build_checked": "2026-12-21"
+    "build_checked": "2026-12-24",
+    "log_date": "2026-12-23",
+    "log_timezone": "UTC+8",
+    "log_title": "Patch 1.0.37 is live!",
+    "log_version": "1.0.37",
+    "log_same_day": false
   },
   {
     "id": "steam:2684630",
